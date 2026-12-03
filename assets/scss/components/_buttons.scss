@@ -4,3 +4,33 @@
 body {
   --nm--border-radius-button: var(--jd-radius-button);
 }
+
+// Keep Savoy's loading and all-products-loaded states in control of visibility.
+.home #nm-shop-browse-wrap:not(.all-products-loaded) .nm-infload-controls.button-mode .nm-infload-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 200px;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 30px;
+  border: 1px solid #111;
+  border-radius: var(--jd-radius-button);
+  background: #111;
+  color: #fff;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color .18s ease, border-color .18s ease;
+
+  &:hover { background: #333; border-color: #333; color: #fff; }
+  &:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
+}
+
+.home #nm-shop .nm-infload-controls.button-mode { overflow: visible; }
+.home #nm-shop .nm-infload-controls.button-mode .nm-infload-controls-button {
+  --nm--spinner-border-color: #fff #fff transparent transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home #nm-shop .nm-infload-btn { transition: none; }
+}
