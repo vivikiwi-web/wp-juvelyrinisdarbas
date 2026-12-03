@@ -1,0 +1,210 @@
+{
+    "date": "2026-12-02",
+    "status": "drafts only",
+    "source_sha256": "28efd043a15553145a7e3d2c012656a2fbdf810add43bd132a3f5b90877cc298",
+    "new_category_ids": {
+        "remontas": 68,
+        "vestuviniai-ziedai": 69,
+        "suzadetuviu-ziedai": 70,
+        "ziedai": 71,
+        "auskarai": 72,
+        "pakabukai": 73
+    },
+    "drafts": {
+        "/paslaugos/juvelyriniu-dirbiniu-taisymas/": {
+            "id": 1607,
+            "type": "page",
+            "title": "Juvelyrinių dirbinių taisymas",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1607&action=edit",
+            "proposed_path": "/paslaugos/juvelyriniu-dirbiniu-taisymas/",
+            "content_sha256": "06010f04e9cfb3d63acf8bb3aae8ba144cebc57641b6418dcf306918914bfaa5"
+        },
+        "/paslaugos/ziedo-dydzio-keitimas/": {
+            "id": 1608,
+            "type": "page",
+            "title": "Žiedo dydžio keitimas",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1608&action=edit",
+            "proposed_path": "/paslaugos/ziedo-dydzio-keitimas/",
+            "content_sha256": "1fa7faaf7b64bc677428ee139f4910507bcb5115b60cb7b2f7dcaac1ba4f17fe"
+        },
+        "/paslaugos/akiniu-remeliu-taisymas/": {
+            "id": 1609,
+            "type": "page",
+            "title": "Akinių rėmelių taisymas",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1609&action=edit",
+            "proposed_path": "/paslaugos/akiniu-remeliu-taisymas/",
+            "content_sha256": "cfe97e6774e39cd5a90a8f7824d8b58e2a4da4568705406d97da3076a47a9e5e"
+        },
+        "/paslaugos/individuali-gamyba/": {
+            "id": 1610,
+            "type": "page",
+            "title": "Individuali juvelyrinių dirbinių gamyba",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1610&action=edit",
+            "proposed_path": "/paslaugos/individuali-gamyba/",
+            "content_sha256": "a31007e212d73c1bb6913d087bd4aad4e81c931622a5f08199e8f09b8d8d0e5d"
+        },
+        "/paslaugos/mikroplazminis-suvirinimas/": {
+            "id": 1611,
+            "type": "page",
+            "title": "Mikroplazminis suvirinimas",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1611&action=edit",
+            "proposed_path": "/paslaugos/mikroplazminis-suvirinimas/",
+            "content_sha256": "1c0453ff9ee46506d870c9fa7569a50cdfbd34daea93d2d6722b337814d19d24"
+        },
+        "R1": {
+            "id": 1612,
+            "type": "post",
+            "title": "Nutrūko grandinėlė: ką daryti?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1612&action=edit",
+            "proposed_path": "/patarimai/nutruko-grandinele-ka-daryti/",
+            "content_sha256": "176b5effcd6ab993d65bdd9e5b452f302c07098302ae00145f105ea5dd681cd3"
+        },
+        "R2": {
+            "id": 1613,
+            "type": "post",
+            "title": "Žiedo mažinimas ir didinimas: kada tai įmanoma?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1613&action=edit",
+            "proposed_path": "/patarimai/ziedo-mazinimas-ir-didinimas/",
+            "content_sha256": "3e434dc06b5efb11b63b241a030f35d87109c5c7492850db664f70b8597fc01c"
+        },
+        "R3": {
+            "id": 1614,
+            "type": "post",
+            "title": "Nuo ko priklauso papuošalų remonto kaina?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1614&action=edit",
+            "proposed_path": "/patarimai/papuosalu-remonto-kaina/",
+            "content_sha256": "02121854c2e5c5d330398b70751d6cbef75efe3687901529046c0568de205674"
+        },
+        "R4": {
+            "id": 1615,
+            "type": "post",
+            "title": "Sugedo auskaro užsegimas: ką daryti?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1615&action=edit",
+            "proposed_path": "/patarimai/auskaro-uzsegimo-taisymas/",
+            "content_sha256": "9a6e9c7c28d2b790237ba0f8a4836c5c76e19d0ccfec5316a2a449fd88b970ef"
+        },
+        "R5": {
+            "id": 1616,
+            "type": "post",
+            "title": "Juda ar iškrito žiedo akmuo: ką daryti?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1616&action=edit",
+            "proposed_path": "/patarimai/juda-ar-iskrito-ziedo-akmuo/",
+            "content_sha256": "0bae40fae16946be76f5012b096ae7625ae85f460cb81cefe1da6501a4b33265"
+        },
+        "R6": {
+            "id": 1617,
+            "type": "post",
+            "title": "Sulūžo metaliniai akinių rėmeliai: ar galima sutaisyti?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1617&action=edit",
+            "proposed_path": "/patarimai/metaliniu-akiniu-remeliu-taisymas/",
+            "content_sha256": "0cb8ea9690ba39d0b293274a70911fbcee82ca65993dd180745bdeaaf17b31cc"
+        },
+        "W1": {
+            "id": 1618,
+            "type": "post",
+            "title": "Kaip išsirinkti vestuvinius žiedus?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1618&action=edit",
+            "proposed_path": "/patarimai/kaip-issirinkti-vestuvinius-ziedus/",
+            "content_sha256": "31b735ee14258076dd5ae9b098e3580824d451a5f761a7f0673ebfb465a39342"
+        },
+        "W2": {
+            "id": 1619,
+            "type": "post",
+            "title": "Nuo ko priklauso vestuvinių žiedų kaina?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1619&action=edit",
+            "proposed_path": "/patarimai/vestuviniu-ziedu-kaina/",
+            "content_sha256": "b0842e6dde6c253c285c9ef9e6207add6038b95c3a1c8791d2b5e0b65238c434"
+        },
+        "E1": {
+            "id": 1620,
+            "type": "post",
+            "title": "Kaip išsirinkti sužadėtuvių žiedą?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1620&action=edit",
+            "proposed_path": "/patarimai/kaip-issirinkti-suzadetuviu-zieda/",
+            "content_sha256": "143089cb0cf8c8aa4c0f1529fe8b1f05ab27edbcb4e4e30068ec59661c5fdf90"
+        },
+        "E2": {
+            "id": 1621,
+            "type": "post",
+            "title": "Kaip derinti sužadėtuvių ir vestuvinį žiedą?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1621&action=edit",
+            "proposed_path": "/patarimai/suzadetuviu-ir-vestuvinio-ziedo-derinimas/",
+            "content_sha256": "8cc3e579ec1c7f97839a03bada7d5603eb6f8470831a4288cd1475785d694a65"
+        },
+        "Z1": {
+            "id": 1622,
+            "type": "post",
+            "title": "Kaip sužinoti žiedo dydį?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1622&action=edit",
+            "proposed_path": "/patarimai/kaip-suzinoti-ziedo-dydi/",
+            "content_sha256": "7bf1d2c617e9e75d5a0468fa1a1c75eab133555d0689cf0f24845469a497d8db"
+        },
+        "Z2": {
+            "id": 1623,
+            "type": "post",
+            "title": "Žiedas pagal užsakymą: ką aptarti su juvelyru?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1623&action=edit",
+            "proposed_path": "/patarimai/ziedas-pagal-uzsakyma/",
+            "content_sha256": "387e9c866cbbdcdec7d1607fbc7adf3ee936df61af45267cde8e1975563cc8ab"
+        },
+        "A1": {
+            "id": 1624,
+            "type": "post",
+            "title": "Auskarų užsegimai: kaip pasirinkti?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1624&action=edit",
+            "proposed_path": "/patarimai/auskaru-uzsegimai/",
+            "content_sha256": "43ee98650a268b190005ea33fff967d1ea22ed8591f0a2d4957c4f8381c40cc0"
+        },
+        "A2": {
+            "id": 1625,
+            "type": "post",
+            "title": "Auskarai pagal užsakymą: nuo idėjos iki gaminio",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1625&action=edit",
+            "proposed_path": "/patarimai/auskarai-pagal-uzsakyma/",
+            "content_sha256": "b2508495662e4fd68dbccaf4c40d35efa181e09d28b55ef382d707d96bd09c35"
+        },
+        "P1": {
+            "id": 1626,
+            "type": "post",
+            "title": "Kaip pasirinkti grandinėlę pakabukui?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1626&action=edit",
+            "proposed_path": "/patarimai/grandinele-pakabukui/",
+            "content_sha256": "b47c187bc67d5b4b56b3f8681fd2f3a28cc16b327ea016edc97c4354a3d71f79"
+        },
+        "P2": {
+            "id": 1627,
+            "type": "post",
+            "title": "Individualus pakabukas: ką aptarti su juvelyru?",
+            "status": "draft",
+            "edit_url": "http://juvelyrinisdarbas.local/wp-admin/post.php?post=1627&action=edit",
+            "proposed_path": "/patarimai/individualus-pakabukas/",
+            "content_sha256": "57e27367665e4f4d44635e104750876cb0ffae129901259797faeefe7c50cea3"
+        }
+    },
+    "publications": 0,
+    "verified_drafts": 21,
+    "verified_categories": 6,
+    "images": "Not added. No generated image is presented as an actual repair or workshop photograph.",
+    "url_note": "Proposed paths are stored for the publication stage. Existing public URLs, Blog title/slug and permalink settings are unchanged.",
+    "pilot_restore_verified": true
+}

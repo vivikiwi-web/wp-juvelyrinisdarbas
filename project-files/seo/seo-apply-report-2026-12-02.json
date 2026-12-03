@@ -1,0 +1,1662 @@
+{
+  "date": "2026-12-02",
+  "stage": "approved existing-object metadata",
+  "objects": 97,
+  "checks": {
+    "dry_run_fields": 289,
+    "pilot_objects": 4,
+    "pilot_restore_verified": true,
+    "db_verify_objects": 97,
+    "repeat_apply_changed_objects": 0,
+    "utility_pages_excluded_from_sitemap": true
+  },
+  "backup": "/Users/vitalijvirsulo/Local Sites/juvelyrinisdarbas/backups/seo-2026-12-02/before.json",
+  "results": [
+    {
+      "id": 1294,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-darna-jd-0001/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-darna-jd-0001/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Darna“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-darna-jd-0001/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1329,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-takai-jd-0002/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-takai-jd-0002/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Takai“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-takai-jd-0002/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1331,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-penki-spinduliai-jd-0003/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-penki-spinduliai-jd-0003/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Penki spinduliai“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-penki-spinduliai-jd-0003/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1333,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tekme-jd-0004/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tekme-jd-0004/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Tėkmė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tekme-jd-0004/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1335,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-giria-jd-0005/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-giria-jd-0005/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Giria“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-giria-jd-0005/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1337,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-lapija-jd-0006/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-lapija-jd-0006/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Lapija“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-lapija-jd-0006/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1339,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-derme-jd-0007/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-derme-jd-0007/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Dermė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-derme-jd-0007/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1341,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretes-jd-0008/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretes-jd-0008/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Lygiagretės“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretes-jd-0008/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1343,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-dvilypis-jd-0009/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-dvilypis-jd-0009/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Dvilypis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-dvilypis-jd-0009/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1345,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-ramybe-jd-0010/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-ramybe-jd-0010/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Ramybė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-ramybe-jd-0010/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1347,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-zara-jd-0011/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-zara-jd-0011/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Žara“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-zara-jd-0011/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1349,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-vienybe-jd-0012/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-vienybe-jd-0012/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Vienybė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-vienybe-jd-0012/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1351,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artuma-jd-0013/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artuma-jd-0013/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Artuma“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artuma-jd-0013/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1353,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lajus-jd-0014/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lajus-jd-0014/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Lajus“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lajus-jd-0014/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1355,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-briaunos-jd-0015/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-briaunos-jd-0015/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Briaunos“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-briaunos-jd-0015/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1357,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-santarve-jd-0016/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-santarve-jd-0016/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Santarvė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-santarve-jd-0016/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1359,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-spindesys-jd-0017/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-spindesys-jd-0017/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Spindesys“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-spindesys-jd-0017/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1361,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-mozaika-jd-0018/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-mozaika-jd-0018/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Mozaika“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-mozaika-jd-0018/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1363,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-kvadratas-jd-0019/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-kvadratas-jd-0019/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Kvadratas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-kvadratas-jd-0019/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1365,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-horizontas-jd-0020/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-horizontas-jd-0020/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Horizontas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-horizontas-jd-0020/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1367,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-juosta-jd-0021/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-juosta-jd-0021/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Juosta“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-juosta-jd-0021/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1369,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-istrizaine-jd-0022/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-istrizaine-jd-0022/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Įstrižainė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-istrizaine-jd-0022/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1371,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-trilogija-jd-0023/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-trilogija-jd-0023/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Trilogija“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-trilogija-jd-0023/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1373,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-duetas-jd-0024/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-duetas-jd-0024/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Duetas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-duetas-jd-0024/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1375,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-atzala-jd-0025/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-atzala-jd-0025/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Atžala“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-atzala-jd-0025/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1377,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-akimirkos-jd-0026/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-akimirkos-jd-0026/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Trys akimirkos“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-akimirkos-jd-0026/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1379,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-pazadas-jd-0027/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-pazadas-jd-0027/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Pažadas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-pazadas-jd-0027/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1381,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-amzinybe-jd-0028/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-amzinybe-jd-0028/",
+      "status": 200,
+      "title": [
+        "Auksiniai vestuviniai žiedai „Amžinybė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-amzinybe-jd-0028/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1383,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-sandura-jd-0029/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-sandura-jd-0029/",
+      "status": 200,
+      "title": [
+        "Vestuvinis žiedas „Sandūra“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-sandura-jd-0029/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1385,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-saskambis-jd-0030/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-saskambis-jd-0030/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Sąskambis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-saskambis-jd-0030/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1387,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-takai-jd-0031/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-takai-jd-0031/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Trys takai“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trys-takai-jd-0031/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1389,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-viltis-jd-0032/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-viltis-jd-0032/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Viltis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-viltis-jd-0032/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1296,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ausra-jd-0033/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ausra-jd-0033/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Aušra“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ausra-jd-0033/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1391,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-zvaigzdynas-jd-0034/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-zvaigzdynas-jd-0034/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Žvaigždynas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-zvaigzdynas-jd-0034/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1393,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-akimirka-jd-0035/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-akimirka-jd-0035/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Akimirka“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-akimirka-jd-0035/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1395,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-apkabinti-jd-0036/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-apkabinti-jd-0036/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Apkabinti“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-apkabinti-jd-0036/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1397,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-pavasaris-jd-0037/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-pavasaris-jd-0037/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Pavasaris“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-pavasaris-jd-0037/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1399,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sodas-jd-0038/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sodas-jd-0038/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Sodas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sodas-jd-0038/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1401,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ziedlapis-jd-0039/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ziedlapis-jd-0039/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Žiedlapis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ziedlapis-jd-0039/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1403,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesa-jd-0040/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesa-jd-0040/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Šviesa“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesa-jd-0040/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1298,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-banga-jd-0041/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-banga-jd-0041/",
+      "status": 200,
+      "title": [
+        "Žiedas „Banga“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-banga-jd-0041/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1405,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-lasas-jd-0042/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-lasas-jd-0042/",
+      "status": 200,
+      "title": [
+        "Žiedas „Lašas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-lasas-jd-0042/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1407,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-zvilgsnis-jd-0043/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-zvilgsnis-jd-0043/",
+      "status": 200,
+      "title": [
+        "Žiedas „Žvilgsnis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-zvilgsnis-jd-0043/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1409,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-laguna-jd-0044/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-laguna-jd-0044/",
+      "status": 200,
+      "title": [
+        "Žiedas „Lagūna“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-laguna-jd-0044/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1411,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-sakele-jd-0045/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-sakele-jd-0045/",
+      "status": 200,
+      "title": [
+        "Žiedas „Šakelė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-sakele-jd-0045/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1413,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-trijule-jd-0046/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-trijule-jd-0046/",
+      "status": 200,
+      "title": [
+        "Žiedas „Trijulė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-trijule-jd-0046/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1415,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-liutas-jd-0047/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-liutas-jd-0047/",
+      "status": 200,
+      "title": [
+        "Žiedas „Liūtas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-liutas-jd-0047/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1417,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-svajone-jd-0048/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-svajone-jd-0048/",
+      "status": 200,
+      "title": [
+        "Žiedas „Svajonė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-svajone-jd-0048/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1419,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-prizme-jd-0049/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-prizme-jd-0049/",
+      "status": 200,
+      "title": [
+        "Žiedas „Prizmė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-prizme-jd-0049/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1421,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-kibirkstis-jd-0050/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-kibirkstis-jd-0050/",
+      "status": 200,
+      "title": [
+        "Žiedas „Kibirkštis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-kibirkstis-jd-0050/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1423,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-zodis-jd-0051/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-zodis-jd-0051/",
+      "status": 200,
+      "title": [
+        "Žiedas „Žodis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-zodis-jd-0051/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1300,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-pusmenulis-jd-0052/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-pusmenulis-jd-0052/",
+      "status": 200,
+      "title": [
+        "Auskarai „Pusmėnulis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-pusmenulis-jd-0052/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1425,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-pyne-jd-0053/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-pyne-jd-0053/",
+      "status": 200,
+      "title": [
+        "Auskarai „Pynė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-pyne-jd-0053/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1302,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-a-jd-0054/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-a-jd-0054/",
+      "status": 200,
+      "title": [
+        "Auksinis pakabukas „Raidė A“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-a-jd-0054/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1427,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-ritmas-jd-0055/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-ritmas-jd-0055/",
+      "status": 200,
+      "title": [
+        "Auskarai „Ritmas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-ritmas-jd-0055/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1429,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-globa-jd-0056/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-globa-jd-0056/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Globa“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-globa-jd-0056/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1431,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-tinklelis-jd-0057/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-tinklelis-jd-0057/",
+      "status": 200,
+      "title": [
+        "Auskarai „Tinklelis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-tinklelis-jd-0057/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1433,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-nefertite-jd-0058/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-nefertite-jd-0058/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Nefertitė“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-nefertite-jd-0058/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1435,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-v-jd-0059/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-v-jd-0059/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Raidė V“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-raide-v-jd-0059/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1437,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-vakaro-zara-jd-0060/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-vakaro-zara-jd-0060/",
+      "status": 200,
+      "title": [
+        "Auskarai „Vakaro žara“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-vakaro-zara-jd-0060/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1439,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-uoga-jd-0061/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-uoga-jd-0061/",
+      "status": 200,
+      "title": [
+        "Auskarai „Uoga“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-uoga-jd-0061/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1441,
+      "url": "http://juvelyrinisdarbas.local/produktas/vardiniai-pakabukai-vardas-jd-0062/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vardiniai-pakabukai-vardas-jd-0062/",
+      "status": 200,
+      "title": [
+        "Vardiniai pakabukai „Vardas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vardiniai-pakabukai-vardas-jd-0062/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1443,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-jungtis-jd-0063/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-jungtis-jd-0063/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Jungtis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-jungtis-jd-0063/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1445,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-skliautas-jd-0064/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-skliautas-jd-0064/",
+      "status": 200,
+      "title": [
+        "Auskarai „Skliautas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-skliautas-jd-0064/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1564,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-nakties-lasai-jd-0065/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-nakties-lasai-jd-0065/",
+      "status": 200,
+      "title": [
+        "Auskarai „Nakties lašai“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-nakties-lasai-jd-0065/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1574,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-melynas-vakaras-jd-0066/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/auskarai-melynas-vakaras-jd-0066/",
+      "status": 200,
+      "title": [
+        "Auskarai „Mėlynas vakaras“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/auskarai-melynas-vakaras-jd-0066/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1566,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-saules-ratas-jd-0067/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-saules-ratas-jd-0067/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Saulės ratas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-saules-ratas-jd-0067/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1576,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raides-vingis-jd-0068/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raides-vingis-jd-0068/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Raidės vingis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-raides-vingis-jd-0068/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1578,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-vardo-istorija-jd-0069/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-vardo-istorija-jd-0069/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Vardo istorija“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-vardo-istorija-jd-0069/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1580,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-avietes-sviesa-jd-0070/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-avietes-sviesa-jd-0070/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Avietės šviesa“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-avietes-sviesa-jd-0070/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1582,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-mazas-zenklas-jd-0071/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-mazas-zenklas-jd-0071/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Mažas ženklas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-mazas-zenklas-jd-0071/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1584,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-sviesos-taskas-jd-0072/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-sviesos-taskas-jd-0072/",
+      "status": 200,
+      "title": [
+        "Pakabukas „Šviesos taškas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/pakabukas-sviesos-taskas-jd-0072/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1568,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-spinduliu-juosta-jd-0073/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-spinduliu-juosta-jd-0073/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Spindulių juosta“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-spinduliu-juosta-jd-0073/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1586,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ryto-serksnas-jd-0074/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ryto-serksnas-jd-0074/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Ryto šerkšnas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ryto-serksnas-jd-0074/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1588,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-svelni-akimirka-jd-0075/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-svelni-akimirka-jd-0075/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Švelni akimirka“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-svelni-akimirka-jd-0075/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1590,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-artumo-pazadas-jd-0076/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-artumo-pazadas-jd-0076/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedas „Artumo pažadas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-artumo-pazadas-jd-0076/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1570,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-bendras-kelias-jd-0077/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-bendras-kelias-jd-0077/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Bendras kelias“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-bendras-kelias-jd-0077/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1592,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvieju-ritmas-jd-0078/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvieju-ritmas-jd-0078/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Dviejų ritmas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvieju-ritmas-jd-0078/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1594,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvi-kryptys-jd-0079/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvi-kryptys-jd-0079/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai „Dvi kryptys“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvi-kryptys-jd-0079/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1572,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-slaptas-takas-jd-0080/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-slaptas-takas-jd-0080/",
+      "status": 200,
+      "title": [
+        "Žiedas „Slaptas takas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-slaptas-takas-jd-0080/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1596,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-begalybes-link-jd-0081/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-begalybes-link-jd-0081/",
+      "status": 200,
+      "title": [
+        "Žiedas „Begalybės link“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-begalybes-link-jd-0081/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1598,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-sukurio-akis-jd-0082/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-sukurio-akis-jd-0082/",
+      "status": 200,
+      "title": [
+        "Žiedas „Sūkurio akis“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-sukurio-akis-jd-0082/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1600,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-violetinis-horizontas-jd-0083/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-violetinis-horizontas-jd-0083/",
+      "status": 200,
+      "title": [
+        "Žiedas „Violetinis horizontas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-violetinis-horizontas-jd-0083/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1602,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-tamsus-kvadratas-jd-0084/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-tamsus-kvadratas-jd-0084/",
+      "status": 200,
+      "title": [
+        "Žiedas „Tamsus kvadratas“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-tamsus-kvadratas-jd-0084/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 1604,
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-vakaro-atspindys-jd-0085/",
+      "effective_url": "http://juvelyrinisdarbas.local/produktas/ziedas-vakaro-atspindys-jd-0085/",
+      "status": 200,
+      "title": [
+        "Žiedas „Vakaro atspindys“ | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/produktas/ziedas-vakaro-atspindys-jd-0085/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 10,
+      "url": "http://juvelyrinisdarbas.local/",
+      "effective_url": "http://juvelyrinisdarbas.local/",
+      "status": 200,
+      "title": [
+        "Juvelyras Vilniuje: gamyba ir taisymas | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 20,
+      "url": "http://juvelyrinisdarbas.local/kategorija/vestuviniai-ziedai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/vestuviniai-ziedai/",
+      "status": 200,
+      "title": [
+        "Vestuviniai žiedai Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/vestuviniai-ziedai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 28,
+      "url": "http://juvelyrinisdarbas.local/kategorija/suzadetuviu-ziedai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/suzadetuviu-ziedai/",
+      "status": 200,
+      "title": [
+        "Sužadėtuvių žiedai Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/suzadetuviu-ziedai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 54,
+      "url": "http://juvelyrinisdarbas.local/kategorija/ziedai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/ziedai/",
+      "status": 200,
+      "title": [
+        "Žiedai pagal užsakymą Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/ziedai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 55,
+      "url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/auskarai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/auskarai/",
+      "status": 200,
+      "title": [
+        "Auskarai pagal užsakymą Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/auskarai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 56,
+      "url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/pakabukai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/pakabukai/",
+      "status": 200,
+      "title": [
+        "Juvelyriniai pakabukai Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/pakabukai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 30,
+      "url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/",
+      "status": 200,
+      "title": [
+        "Juvelyriniai dirbiniai Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kategorija/juvelyriniai-dirbiniai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 358,
+      "url": "http://juvelyrinisdarbas.local/apie-mus/",
+      "effective_url": "http://juvelyrinisdarbas.local/apie-mus/",
+      "status": 200,
+      "title": [
+        "Apie mus: juvelyrikos dirbtuvės | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/apie-mus/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 544,
+      "url": "http://juvelyrinisdarbas.local/kontaktai/",
+      "effective_url": "http://juvelyrinisdarbas.local/kontaktai/",
+      "status": 200,
+      "title": [
+        "Kontaktai: juvelyras Vilniuje | Juvelyrinis darbas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/kontaktai/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 758,
+      "url": "http://juvelyrinisdarbas.local/blog/",
+      "effective_url": "http://juvelyrinisdarbas.local/blog/",
+      "status": 200,
+      "title": [
+        "Juvelyro patarimai: pasirinkimas ir remontas"
+      ],
+      "description_count": 1,
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ],
+      "canonical": [
+        "http://juvelyrinisdarbas.local/blog/"
+      ],
+      "errors": []
+    },
+    {
+      "id": 21,
+      "url": "http://juvelyrinisdarbas.local/wishlist/",
+      "effective_url": "http://juvelyrinisdarbas.local/wishlist/",
+      "status": 200,
+      "title": [
+        "Norų sąrašas | Juvelyrinis darbas"
+      ],
+      "description_count": 0,
+      "robots": [
+        "noindex, follow"
+      ],
+      "canonical": [],
+      "errors": []
+    },
+    {
+      "id": 11,
+      "url": "http://juvelyrinisdarbas.local/cart/",
+      "effective_url": "http://juvelyrinisdarbas.local/cart/",
+      "status": 200,
+      "title": [
+        "Užklausos sąrašas | Juvelyrinis darbas"
+      ],
+      "description_count": 0,
+      "robots": [
+        "noindex, follow"
+      ],
+      "canonical": [],
+      "errors": []
+    }
+  ],
+  "errors": []
+}

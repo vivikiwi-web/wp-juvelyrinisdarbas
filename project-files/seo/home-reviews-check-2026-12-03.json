@@ -1,0 +1,24 @@
+[
+  {
+    "url": "/home/",
+    "status": 301,
+    "location": "http://juvelyrinisdarbas.local/"
+  },
+  {
+    "url": "/pagrindinio-atsiliepimai/",
+    "status": 301,
+    "location": "http://juvelyrinisdarbas.local/"
+  },
+  {
+    "url": "/",
+    "status": 200,
+    "reviews": 6,
+    "source_urls": false
+  },
+  {
+    "url": "/page-sitemap.xml",
+    "status": 200,
+    "reviews": 0,
+    "source_urls": false
+  }
+]
