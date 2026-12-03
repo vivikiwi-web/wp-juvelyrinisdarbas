@@ -1,0 +1,46 @@
+{
+    "date": "2026-12-03",
+    "reference": "Apie mus",
+    "services": {
+        "1607": {
+            "title": "Juvelyrinių dirbinių taisymas",
+            "url": "http://juvelyrinisdarbas.local/paslaugos/juvelyriniu-dirbiniu-taisymas/",
+            "status": "publish",
+            "image_id": 1630
+        },
+        "1610": {
+            "title": "Individuali juvelyrinių dirbinių gamyba",
+            "url": "http://juvelyrinisdarbas.local/paslaugos/individuali-gamyba/",
+            "status": "publish",
+            "image_id": 1640
+        },
+        "1608": {
+            "title": "Žiedo dydžio keitimas",
+            "url": "http://juvelyrinisdarbas.local/paslaugos/ziedo-dydzio-keitimas/",
+            "status": "publish",
+            "image_id": 1636
+        },
+        "1609": {
+            "title": "Akinių rėmelių taisymas",
+            "url": "http://juvelyrinisdarbas.local/paslaugos/akiniu-remeliu-taisymas/",
+            "status": "publish",
+            "image_id": 1638
+        },
+        "1611": {
+            "title": "Mikroplazminis suvirinimas",
+            "url": "http://juvelyrinisdarbas.local/paslaugos/mikroplazminis-suvirinimas/",
+            "status": "publish",
+            "image_id": 1642
+        }
+    },
+    "last_check": {
+        "mode": "apply",
+        "service_pages": 5,
+        "changed_services": 0,
+        "reference_unchanged": true
+    },
+    "pilot_restore_verified": true,
+    "parent_id": 1677,
+    "parent_url": "http://juvelyrinisdarbas.local/paslaugos/",
+    "menu_item_id": 1683
+}

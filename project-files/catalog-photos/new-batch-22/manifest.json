@@ -1,0 +1,568 @@
+{
+  "batch": "new-batch-22",
+  "stage": "batch_processed_for_owner_review",
+  "source_directory": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products",
+  "tool": "built-in image_gen",
+  "originals_unchanged": true,
+  "items": [
+    {
+      "source_filename": "SAM_0904.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_0904.JPG",
+      "source_sha256": "8107d10a7235eb3ac5b1d1bef1333a254fd005636ad8a17cc7f6593944578a49",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "trial_style_approved",
+      "planned_output": "edited/SAM_0904-edited-v1.png",
+      "review_notes": "",
+      "output": "edited/SAM_0904-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "2793fd85dfe6d90b257203a926386594c63d70e3739a31d00f1f20bbe075d720",
+      "style_reference": "../edited/juvelyriniai-dirbiniai/Cream Pearl Crescent Earrings-3.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "webp": "webp/SAM_0904-edited-v1.webp",
+      "webp_sha256": "d70e5240aaf83852ca1af03b8621af58601641c0a75de7864a7f2d1247525901",
+      "webp_bytes": 47086,
+      "review_original": "review-originals/SAM_0904.jpg"
+    },
+    {
+      "source_filename": "SAM_0911.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_0911.JPG",
+      "source_sha256": "865b9402051740861156073d4d731e0499289a77a32e7a23082401f0b16ba445",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_0911-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_0904-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_0911-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "a04efd5f559555ed5a91b416c5e03006c1ead985124bec6b255b5a8164fcf139",
+      "webp": "webp/SAM_0911-edited-v1.webp",
+      "webp_sha256": "bdb0e4da4d0a7bfbb0ad4b5ad3419df383ba1cc05719f6daa7210ad9870e1f90",
+      "webp_bytes": 53406,
+      "review_original": "review-originals/SAM_0911.jpg"
+    },
+    {
+      "source_filename": "SAM_1084.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1084.JPG",
+      "source_sha256": "b3290e118b47c5d41666948ac3a36dabd7b95e651f1fe4b973b37c1a340a7823",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1084-edited-v1.png",
+      "review_notes": "Мелкие внутренние клейма/метки неразборчивы: символы не восстанавливались; сверить по оригиналу.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1084-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "2573ac142f56ec9b0e30df4da05c9b1789a85a5778a3f36d59874bfd7c29c4ac",
+      "webp": "webp/SAM_1084-edited-v1.webp",
+      "webp_sha256": "1f4239971013397195621f9ee7f218a6389669cb250ea8fc988e885010e87387",
+      "webp_bytes": 57138,
+      "review_original": "review-originals/SAM_1084.jpg"
+    },
+    {
+      "source_filename": "SAM_1110.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1110.JPG",
+      "source_sha256": "79fff16c586cb79a2cb32cd08b903e1af13e379c81e6abab0eb91a91c3e562ad",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1110-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1110-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "d08602f63400c7c141e896aa2eb89162403c69bacceac988135b174df5c34d80",
+      "webp": "webp/SAM_1110-edited-v1.webp",
+      "webp_sha256": "622c2f125f858937d4ab3be1247888d09061ccba7f3b73fb66cbd5325ade9a43",
+      "webp_bytes": 42790,
+      "review_original": "review-originals/SAM_1110.jpg"
+    },
+    {
+      "source_filename": "SAM_1715.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1715.JPG",
+      "source_sha256": "a91ff622a8dacbfa9a550ff3a80f2d0c4392a46a307ef20f13c36d1e8daa2e3c",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1715-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1715-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "5a89f9c310239b99299dd941b96d70321dc6f0355d94d2400079ecbe9f07822f",
+      "webp": "webp/SAM_1715-edited-v1.webp",
+      "webp_sha256": "32f28d9d169cfcc1e5f2bcb142ecd10c9d542cf2084bdc4e2f778e5b35532842",
+      "webp_bytes": 39408,
+      "review_original": "review-originals/SAM_1715.jpg"
+    },
+    {
+      "source_filename": "SAM_1723.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1723.JPG",
+      "source_sha256": "ef4155d2a2050318754f8b385ae76ee25e2f33f2ab67490d95340832d682aee7",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1723-edited-v1.png",
+      "review_notes": "Мелкие внутренние клейма/метки неразборчивы: символы не восстанавливались; сверить по оригиналу.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1723-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "dd4ab4767c064b375df5413c0fd4099c93802ff0a95a5705972c039b5734ffc0",
+      "webp": "webp/SAM_1723-edited-v1.webp",
+      "webp_sha256": "ccf363748a5a2a67de884ba7d4cc65f8e0aa078d546924bab5f9471589939e0d",
+      "webp_bytes": 51606,
+      "review_original": "review-originals/SAM_1723.jpg"
+    },
+    {
+      "source_filename": "SAM_1725.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1725.JPG",
+      "source_sha256": "3b8ca9f0c19ef170c433f864c4e26c5b14a1d94935c7a91a1ce4f3c3e438f1f2",
+      "source_size": [
+        1616,
+        1200
+      ],
+      "inspected": true,
+      "status": "trial_style_approved",
+      "planned_output": "edited/SAM_1725-edited-v1.png",
+      "review_notes": "Внутреннее клеймо видно, но символы неразборчивы. Не восстанавливать по догадке; проверить сохранение фактуры.",
+      "output": "edited/SAM_1725-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "f4398275d783bb5af23aae675f27692a846a5fb034b87388d4dec39d7a2e3253",
+      "style_reference": "../edited/vestuviniai-ziedai/Two polished yellow gold bands-3.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "webp": "webp/SAM_1725-edited-v1.webp",
+      "webp_sha256": "27c1834a2f6c047d7bbda329592fc6dab2452e67e94a81114c63d45bc947f9dc",
+      "webp_bytes": 80006,
+      "review_original": "review-originals/SAM_1725.jpg"
+    },
+    {
+      "source_filename": "SAM_1727.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1727.JPG",
+      "source_sha256": "fd1fb081a5c30ddf34560c379c81f75e81c7dbb6a56ff5051a3df139a30d6cad",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "trial_style_approved",
+      "planned_output": "edited/SAM_1727-edited-v1.png",
+      "review_notes": "",
+      "output": "edited/SAM_1727-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "3479e62fe569b9afc30663c2362c32141ffb400434c5b06e5581489608c9b099",
+      "style_reference": "../edited/juvelyriniai-dirbiniai/Oval rose gold Mary medallion-3.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "webp": "webp/SAM_1727-edited-v1.webp",
+      "webp_sha256": "7a62aee51767fcff42f6ccd8ac564e3a94fb1cf72c803b26833dff620dd6ab84",
+      "webp_bytes": 73022,
+      "review_original": "review-originals/SAM_1727.jpg"
+    },
+    {
+      "source_filename": "SAM_1729.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1729.JPG",
+      "source_sha256": "33e9a1f47f5b7f9297cb49462a3a268b517f56f07f66c98e32f27191d4aa9a50",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1729-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1729-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "de53618b27d81a36bcf8db5e8639320f158ba2b1e5d0b4de193afc727b9c4277",
+      "webp": "webp/SAM_1729-edited-v1.webp",
+      "webp_sha256": "c318720f68d6a2753cd940ca63390ebd57cc31375363aeecca5031ec08e770e2",
+      "webp_bytes": 58790,
+      "review_original": "review-originals/SAM_1729.jpg"
+    },
+    {
+      "source_filename": "SAM_1732.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1732.JPG",
+      "source_sha256": "5b7aa1b85a1b38ba8f02c51f6dbe4e01bcbd790cb84503a4772cb7518116132c",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1732-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_0904-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1732-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "6c32c78599484f755e45c7a45f61ea5ac1b73a4f3721c7da60eebddbb1f50937",
+      "webp": "webp/SAM_1732-edited-v1.webp",
+      "webp_sha256": "8f2d0ea3274577be83b47ab87c5919c12f232618b79647b825a20d6db9cb015f",
+      "webp_bytes": 47768,
+      "review_original": "review-originals/SAM_1732.jpg"
+    },
+    {
+      "source_filename": "SAM_1739.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1739.JPG",
+      "source_sha256": "1f2c6f7124b334ddc2e6a98808f49b4864398b4025798a1a6555df364e99dd1b",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1739-edited-v1.png",
+      "review_notes": "Цепочка обрезана уже в оригинале: сохранён выход за границы кадра, невидимые концы и замок не дорисованы. Подвеска видна целиком; кадр требует проверки владельцем.",
+      "style_reference": "edited/SAM_1727-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1739-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "c299eee011b806081090fa4408f11968cec32c6d42617e082dc24023874a7aee",
+      "webp": "webp/SAM_1739-edited-v1.webp",
+      "webp_sha256": "96cf759e93aae21fa70675534ba2a91fac58e0001633f108dee32625d6be0d49",
+      "webp_bytes": 60236,
+      "review_original": "review-originals/SAM_1739.jpg"
+    },
+    {
+      "source_filename": "SAM_1741.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1741.JPG",
+      "source_sha256": "5eccd6c5d2319b012855a2a89d902853bceff0829897964810752905e505145f",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1741-edited-v1.png",
+      "review_notes": "Проверить точное сохранение двух именных надписей и петель.",
+      "style_reference": "edited/SAM_1727-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1741-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "d2edee0fc96df025d2b34784a0f03550f852e71e6c3ed46a62284dacef1dee77",
+      "webp": "webp/SAM_1741-edited-v1.webp",
+      "webp_sha256": "5d71205c21af228840254feab5238af321ca388d3487842bc53a86acc2b26d69",
+      "webp_bytes": 70560,
+      "review_original": "review-originals/SAM_1741.jpg"
+    },
+    {
+      "source_filename": "SAM_1744.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1744.JPG",
+      "source_sha256": "0757920328f06999365f70ac2136c8971dcf695f46f854a7d4226b42a8b30729",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1744-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1727-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1744-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "8560f61dab5984ded37335a0d6d0a1353286592f4973b682bfabd8934189c8a1",
+      "webp": "webp/SAM_1744-edited-v1.webp",
+      "webp_sha256": "162efcef8a32c56920fc35d10eaa7990ff95a880a171e25533fa6da804d784bf",
+      "webp_bytes": 45778,
+      "review_original": "review-originals/SAM_1744.jpg"
+    },
+    {
+      "source_filename": "SAM_1749.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1749.JPG",
+      "source_sha256": "22f47c112b45069b264b7a6a2424daed547a0bef3ef6b0d018f18dab2add7e06",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1749-edited-v1.png",
+      "review_notes": "Мелкие внутренние клейма/метки неразборчивы: символы не восстанавливались; сверить по оригиналу.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1749-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "6d437ec388b1452fd7f85bc059b352ecc67c47bf2887dd3f77f40348abd500c7",
+      "webp": "webp/SAM_1749-edited-v1.webp",
+      "webp_sha256": "6010ebb10dbf23cfdbb2ecc6b6c64598a0450d72c3432ac17d019ca1e9b6368b",
+      "webp_bytes": 57922,
+      "review_original": "review-originals/SAM_1749.jpg"
+    },
+    {
+      "source_filename": "SAM_1755.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1755.JPG",
+      "source_sha256": "941e45cbd52078b77e80b6470b8a884d42d3588eeab9bf71955b0894c7e2de18",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1755-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1755-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "e1c2e5bc631a0203a8669aec1e44ab33dc120524f501cdc2c55d23a75ccd2a2e",
+      "webp": "webp/SAM_1755-edited-v1.webp",
+      "webp_sha256": "68d5c352509195b3859f716f995e874599be29bbe9cde3f7fc1c4b12c10079e7",
+      "webp_bytes": 58644,
+      "review_original": "review-originals/SAM_1755.jpg"
+    },
+    {
+      "source_filename": "SAM_1767.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1767.JPG",
+      "source_sha256": "f3e06d8effcd172ee0ac9da512e51b8f7a4f514aa0ef930e13dcfe321a30d6d0",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1767-edited-v1.png",
+      "review_notes": "Мелкие внутренние клейма/метки неразборчивы: символы не восстанавливались; сверить по оригиналу.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1767-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "9773c1f3a3f6f77ff9499186ae3c7f7aedf38f56c1600a45f39e3ecacc21bfb0",
+      "webp": "webp/SAM_1767-edited-v1.webp",
+      "webp_sha256": "ead8a9e66685d94385663a47d0591c90d687c84e9a682ed154c47e2801252bfe",
+      "webp_bytes": 49160,
+      "review_original": "review-originals/SAM_1767.jpg"
+    },
+    {
+      "source_filename": "SAM_1776.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1776.JPG",
+      "source_sha256": "5009531eb9faa02ad21e1200a8dac0699578a7d2f88e6f50b94a4d8edacab612",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1776-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1776-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "5c25c366da3912ce02e4950d5e39eee66cb03b4c29a2ddc1dd583493cd296ed3",
+      "webp": "webp/SAM_1776-edited-v1.webp",
+      "webp_sha256": "76bcebe625116d9411beb6677e42a8e1f20d2e84511d3972c618c3b5b4dce252",
+      "webp_bytes": 35982,
+      "review_original": "review-originals/SAM_1776.jpg"
+    },
+    {
+      "source_filename": "SAM_1780.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1780.JPG",
+      "source_sha256": "d9e253a7460754679121ca10d7db8b635f6e968b5ea92b4f101749d7264aa8ef",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1780-edited-v1.png",
+      "review_notes": "",
+      "style_reference": "edited/SAM_1727-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1780-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "973ecd82dd95e9b7a971ef47640705dd128c0a20622a33682208877b35340bdf",
+      "webp": "webp/SAM_1780-edited-v1.webp",
+      "webp_sha256": "2174fa5b95deac36fe325098c4d30d462a9fcc90c7c8cfd3daea8c460043e624",
+      "webp_bytes": 28134,
+      "review_original": "review-originals/SAM_1780.jpg"
+    },
+    {
+      "source_filename": "SAM_1782.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1782.JPG",
+      "source_sha256": "76cee8a407b57f5bb7d298b13daec273e38dea2a075368032361c5d552e292b5",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1782-edited-v1.png",
+      "review_notes": "Мелкие внутренние клейма/метки неразборчивы: символы не восстанавливались; сверить по оригиналу.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1782-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "95a5545fd0bfc19dad6ae5f1b8f9586bb21d61deb8a31b602e015d8f17af6bb9",
+      "webp": "webp/SAM_1782-edited-v1.webp",
+      "webp_sha256": "87c7262de297d8e47d5f61e15fceb440614f7b4b80507d1decebcfddb9f60048",
+      "webp_bytes": 34868,
+      "review_original": "review-originals/SAM_1782.jpg"
+    },
+    {
+      "source_filename": "SAM_1785.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1785.JPG",
+      "source_sha256": "0429736ea8857fc60bdec2026e5a6939b1b81cc44d75bc3ef45c1d2729d7058d",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1785-edited-v1.png",
+      "review_notes": "Цепочка обрезана уже в оригинале: сохранён выход за границы кадра, невидимые концы и замок не дорисованы. Подвеска видна целиком; кадр требует проверки владельцем.",
+      "style_reference": "edited/SAM_1727-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1785-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "a5bb92d8410be2d888b1950cdb865b9186ad8af61103ede808b655f445a6bac8",
+      "webp": "webp/SAM_1785-edited-v1.webp",
+      "webp_sha256": "50ca310d3923009c9dbd29e5b4690102439df8112583b2d887edc3f0f0554ec8",
+      "webp_bytes": 34844,
+      "review_original": "review-originals/SAM_1785.jpg"
+    },
+    {
+      "source_filename": "SAM_1819.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1819.JPG",
+      "source_sha256": "988c5b85b8bed21f0d74ae6f6ca58a2abd04e907455f5528e60fae938f616258",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1819-edited-v1.png",
+      "review_notes": "Удалить бумажную бирку и нить. Надписи на бирке не являются подтверждёнными характеристиками.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1819-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "3bda7ac3c467d1eb87f73b60340d879cd4f4e41af2e84e47463a6c5d5f9e6880",
+      "webp": "webp/SAM_1819-edited-v1.webp",
+      "webp_sha256": "eac5b0d66e9522d3b0019267fca1ea18262633d0d0f829c4a5d7db71182d8f25",
+      "webp_bytes": 36630,
+      "review_original": "review-originals/SAM_1819.jpg"
+    },
+    {
+      "source_filename": "SAM_1824.JPG",
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/SAM_1824.JPG",
+      "source_sha256": "fc96bb6d9eb005ea9d96c89e806dec9a641fd75894ce51907442fa3259679c0c",
+      "source_size": [
+        2592,
+        1944
+      ],
+      "inspected": true,
+      "status": "processed_for_owner_review",
+      "planned_output": "edited/SAM_1824-edited-v1.png",
+      "review_notes": "Удалить бумажную бирку и нить. Надписи на бирке не являются подтверждёнными характеристиками.",
+      "style_reference": "edited/SAM_1725-edited-v1.png",
+      "technical_normalization": "Центральная обрезка 1 px с каждой стороны: 1122×1402 → 1120×1400, без изменения изделия.",
+      "output": "edited/SAM_1824-edited-v1.png",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "output_sha256": "f0fc1cfd65be98b730c23932dde4a42f8074a71805cee10372cc431d21ad6c14",
+      "webp": "webp/SAM_1824-edited-v1.webp",
+      "webp_sha256": "777073e4c736a3ec261a0e7af6fccd33ad553ab0286077bc6b1b12bf2d15993a",
+      "webp_bytes": 37032,
+      "review_original": "review-originals/SAM_1824.jpg"
+    }
+  ],
+  "trial_style_approved": true,
+  "webp_export": {
+    "quality": 92,
+    "method": 6,
+    "size": [
+      1120,
+      1400
+    ]
+  }
+}

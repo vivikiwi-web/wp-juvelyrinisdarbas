@@ -44,6 +44,8 @@ WP_CLI::add_command( 'jd catalog setup', function () {
  * Import simple catalog drafts. Default is read-only dry-run.
  *
  * ## OPTIONS
+ * [--manifest=<path>]
+ * : Theme-relative JSON inside project-files/catalog-import. Defaults to products.json.
  * [--only=<skus>]
  * : Comma-separated SKUs; required for a test apply.
  * [--apply]
@@ -54,7 +56,11 @@ WP_CLI::add_command( 'jd catalog setup', function () {
  * : Write a JSON report outside the public catalog.
  */
 WP_CLI::add_command( 'jd catalog import', function ( $args, $assoc ) {
-    $path = get_stylesheet_directory() . '/project-files/catalog-import/products.json';
+    $manifest_root = realpath( get_stylesheet_directory() . '/project-files/catalog-import' );
+    $path = realpath( get_stylesheet_directory() . '/' . ( $assoc['manifest'] ?? 'project-files/catalog-import/products.json' ) );
+    if ( ! $path || ! $manifest_root || 0 !== strpos( $path, $manifest_root . DIRECTORY_SEPARATOR ) || 'json' !== pathinfo( $path, PATHINFO_EXTENSION ) ) {
+        WP_CLI::error( 'Manifest must be a JSON file inside project-files/catalog-import.' );
+    }
     $manifest = json_decode( file_get_contents( $path ), true );
     if ( ! is_array( $manifest ) || empty( $manifest['products'] ) ) {
         WP_CLI::error( 'Invalid catalog manifest.' );

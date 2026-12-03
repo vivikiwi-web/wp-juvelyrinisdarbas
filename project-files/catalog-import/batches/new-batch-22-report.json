@@ -1,0 +1,450 @@
+{
+  "batch": "new-batch-22",
+  "mode": "verify",
+  "existing_products_unchanged": 64,
+  "items": [
+    {
+      "sku": "JD-0065",
+      "product_id": 1564,
+      "name": "Auskarai „Nakties lašai“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-nakties-lasai-jd-0065/",
+      "image_id": "1562",
+      "gallery_image_ids": [
+        1563
+      ],
+      "category_ids": [
+        55,
+        30
+      ]
+    },
+    {
+      "sku": "JD-0066",
+      "product_id": 1574,
+      "name": "Auskarai „Mėlynas vakaras“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-melynas-vakaras-jd-0066/",
+      "image_id": "1573",
+      "gallery_image_ids": [],
+      "category_ids": [
+        55,
+        30
+      ]
+    },
+    {
+      "sku": "JD-0067",
+      "product_id": 1566,
+      "name": "Pakabukas „Saulės ratas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-saules-ratas-jd-0067/",
+      "image_id": "1565",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0068",
+      "product_id": 1576,
+      "name": "Pakabukas „Raidės vingis“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-raides-vingis-jd-0068/",
+      "image_id": "1575",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0069",
+      "product_id": 1578,
+      "name": "Pakabukas „Vardo istorija“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-vardo-istorija-jd-0069/",
+      "image_id": "1577",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0070",
+      "product_id": 1580,
+      "name": "Pakabukas „Avietės šviesa“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-avietes-sviesa-jd-0070/",
+      "image_id": "1579",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0071",
+      "product_id": 1582,
+      "name": "Pakabukas „Mažas ženklas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-mazas-zenklas-jd-0071/",
+      "image_id": "1581",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0072",
+      "product_id": 1584,
+      "name": "Pakabukas „Šviesos taškas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-sviesos-taskas-jd-0072/",
+      "image_id": "1583",
+      "gallery_image_ids": [],
+      "category_ids": [
+        30,
+        56
+      ]
+    },
+    {
+      "sku": "JD-0073",
+      "product_id": 1568,
+      "name": "Sužadėtuvių žiedas „Spindulių juosta“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-spinduliu-juosta-jd-0073/",
+      "image_id": "1567",
+      "gallery_image_ids": [],
+      "category_ids": [
+        28
+      ]
+    },
+    {
+      "sku": "JD-0074",
+      "product_id": 1586,
+      "name": "Sužadėtuvių žiedas „Ryto šerkšnas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-ryto-serksnas-jd-0074/",
+      "image_id": "1585",
+      "gallery_image_ids": [],
+      "category_ids": [
+        28
+      ]
+    },
+    {
+      "sku": "JD-0075",
+      "product_id": 1588,
+      "name": "Sužadėtuvių žiedas „Švelni akimirka“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-svelni-akimirka-jd-0075/",
+      "image_id": "1587",
+      "gallery_image_ids": [],
+      "category_ids": [
+        28
+      ]
+    },
+    {
+      "sku": "JD-0076",
+      "product_id": 1590,
+      "name": "Sužadėtuvių žiedas „Artumo pažadas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-artumo-pazadas-jd-0076/",
+      "image_id": "1589",
+      "gallery_image_ids": [],
+      "category_ids": [
+        28
+      ]
+    },
+    {
+      "sku": "JD-0077",
+      "product_id": 1570,
+      "name": "Vestuviniai žiedai „Bendras kelias“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-bendras-kelias-jd-0077/",
+      "image_id": "1569",
+      "gallery_image_ids": [],
+      "category_ids": [
+        20
+      ]
+    },
+    {
+      "sku": "JD-0078",
+      "product_id": 1592,
+      "name": "Vestuviniai žiedai „Dviejų ritmas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvieju-ritmas-jd-0078/",
+      "image_id": "1591",
+      "gallery_image_ids": [],
+      "category_ids": [
+        20
+      ]
+    },
+    {
+      "sku": "JD-0079",
+      "product_id": 1594,
+      "name": "Vestuviniai žiedai „Dvi kryptys“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-dvi-kryptys-jd-0079/",
+      "image_id": "1593",
+      "gallery_image_ids": [],
+      "category_ids": [
+        20
+      ]
+    },
+    {
+      "sku": "JD-0080",
+      "product_id": 1572,
+      "name": "Žiedas „Slaptas takas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-slaptas-takas-jd-0080/",
+      "image_id": "1571",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    },
+    {
+      "sku": "JD-0081",
+      "product_id": 1596,
+      "name": "Žiedas „Begalybės link“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-begalybes-link-jd-0081/",
+      "image_id": "1595",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    },
+    {
+      "sku": "JD-0082",
+      "product_id": 1598,
+      "name": "Žiedas „Sūkurio akis“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-sukurio-akis-jd-0082/",
+      "image_id": "1597",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    },
+    {
+      "sku": "JD-0083",
+      "product_id": 1600,
+      "name": "Žiedas „Violetinis horizontas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-violetinis-horizontas-jd-0083/",
+      "image_id": "1599",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    },
+    {
+      "sku": "JD-0084",
+      "product_id": 1602,
+      "name": "Žiedas „Tamsus kvadratas“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-tamsus-kvadratas-jd-0084/",
+      "image_id": "1601",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    },
+    {
+      "sku": "JD-0085",
+      "product_id": 1604,
+      "name": "Žiedas „Vakaro atspindys“",
+      "status": "publish",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-vakaro-atspindys-jd-0085/",
+      "image_id": "1603",
+      "gallery_image_ids": [],
+      "category_ids": [
+        54
+      ]
+    }
+  ],
+  "errors": [],
+  "published_count": 85,
+  "http_checks": [
+    {
+      "sku": "JD-0065",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0066",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0067",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0068",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0069",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0070",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0071",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0072",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0073",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0074",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0075",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0076",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0077",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0078",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0079",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0080",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0081",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0082",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0083",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0084",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    },
+    {
+      "sku": "JD-0085",
+      "http": 200,
+      "title_sku_and_inquiry_present": true
+    }
+  ],
+  "repeat_import": {
+    "skipped": 21,
+    "created_products": 0,
+    "created_attachments": 0,
+    "errors": []
+  },
+  "backup": "/private/tmp/juvelyrinisdarbas-before-batch22-20261202.sql",
+  "date": "2026-12-02",
+  "created_products": [
+    1564,
+    1566,
+    1568,
+    1570,
+    1572,
+    1574,
+    1576,
+    1578,
+    1580,
+    1582,
+    1584,
+    1586,
+    1588,
+    1590,
+    1592,
+    1594,
+    1596,
+    1598,
+    1600,
+    1602,
+    1604
+  ],
+  "created_attachments": [
+    1562,
+    1563,
+    1565,
+    1567,
+    1569,
+    1571,
+    1573,
+    1575,
+    1577,
+    1579,
+    1581,
+    1583,
+    1585,
+    1587,
+    1589,
+    1591,
+    1593,
+    1595,
+    1597,
+    1599,
+    1601,
+    1603
+  ],
+  "created_terms": [],
+  "checks": {
+    "dry_run": {
+      "would_create": 21,
+      "errors": []
+    },
+    "test_batch": {
+      "products": 5,
+      "images": 6,
+      "validated": true
+    },
+    "source_and_media_sha256": "all 22 match in assigned order",
+    "unknown_price_and_attributes": "left empty",
+    "confirmed_availability": "not assigned",
+    "old_products": "64 CRUD/meta/category fingerprints unchanged",
+    "browser_visual_check": "not performed; product layout code unchanged"
+  }
+}

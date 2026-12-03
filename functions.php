@@ -34,6 +34,10 @@ require_once get_stylesheet_directory() . '/inc/inquiry.php';
 require_once get_stylesheet_directory() . '/inc/inquiry-email.php';
 require_once get_stylesheet_directory() . '/inc/page-sections.php';
 require_once get_stylesheet_directory() . '/inc/hero-banner.php';
+require_once get_stylesheet_directory() . '/inc/editorial-images.php';
+require_once get_stylesheet_directory() . '/inc/service-directory.php';
+require_once get_stylesheet_directory() . '/inc/home-reviews.php';
+require_once get_stylesheet_directory() . '/inc/content-source-pages.php';
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
     require_once get_stylesheet_directory() . '/inc/catalog-cli.php';
 }
