@@ -1,0 +1,257 @@
+{
+  "batch": "batch-2026-12-03",
+  "products": [
+    {
+      "id": 1691,
+      "sku": "JD-0086",
+      "title": "Auskarai „Trys apskritimai“",
+      "image_id": "1690",
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-trys-apskritimai-jd-0086/",
+      "http_status": 200,
+      "seo_title": "Auskarai „Trys apskritimai“ | Juvelyrinis darbas",
+      "meta_description": "Auskarai lankeliai „Trys apskritimai“ – trijų dydžių modelio pavyzdžiai. Peržiūrėkite nuotrauką ir pateikite užklausą juvelyrui Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/auskarai-trys-apskritimai-jd-0086/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1693,
+      "sku": "JD-0087",
+      "title": "Sužadėtuvių žiedas „Šviesos lapas“",
+      "image_id": "1692",
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-lapas-jd-0087/",
+      "http_status": 200,
+      "seo_title": "Sužadėtuvių žiedas „Šviesos lapas“ | Juvelyrinis darbas",
+      "meta_description": "Sužadėtuvių žiedas „Šviesos lapas“ su smailėjančiu šviesiu motyvu ir skaidriu akcentu. Aptarkite norimą dydį ir individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-lapas-jd-0087/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1695,
+      "sku": "JD-0088",
+      "title": "Vestuviniai žiedai „Komfortas“",
+      "image_id": "1694",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-komfortas-jd-0088/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Komfortas“ | Juvelyrinis darbas",
+      "meta_description": "Klasikiniai vestuviniai žiedai „Komfortas“ – lygi, suapvalinta žiedų pora. Peržiūrėkite modelį ir aptarkite dydžius bei gamybą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-komfortas-jd-0088/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1697,
+      "sku": "JD-0089",
+      "title": "Vestuviniai žiedai „Aiški linija“",
+      "image_id": "1696",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-aiski-linija-jd-0089/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Aiški linija“ | Juvelyrinis darbas",
+      "meta_description": "Plokšti vestuviniai žiedai „Aiški linija“ su siaurais nuožulniais kraštais. Susipažinkite su poros dizainu ir pateikite užklausą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-aiski-linija-jd-0089/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1699,
+      "sku": "JD-0090",
+      "title": "Vestuviniai žiedai „Artumo banga“",
+      "image_id": "1698",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artumo-banga-jd-0090/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Artumo banga“ | Juvelyrinis darbas",
+      "meta_description": "Vestuviniai žiedai „Artumo banga“ – dviejų atspalvių bangos motyvas ir mažas skaidrus akcentas. Dėl šios poros gamybos kreipkitės Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artumo-banga-jd-0090/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1701,
+      "sku": "JD-0091",
+      "title": "Vestuviniai žiedai „Tylus susiliejimas“",
+      "image_id": "1700",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tylus-susiliejimas-jd-0091/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Tylus susiliejimas“ | Juvelyrinis darbas",
+      "meta_description": "Dviejų atspalvių vestuviniai žiedai „Tylus susiliejimas“ su vingiuojančia linija. Peržiūrėkite porą ir aptarkite individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tylus-susiliejimas-jd-0091/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1703,
+      "sku": "JD-0092",
+      "title": "Vestuviniai žiedai „Trikampių dermė“",
+      "image_id": "1702",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trikampiu-derme-jd-0092/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Trikampių dermė“ | Juvelyrinis darbas",
+      "meta_description": "Vestuviniai žiedai „Trikampių dermė“ su geometriniu raštu ir vienu skaidriu akcentu. Sužinokite daugiau apie modelį ir užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trikampiu-derme-jd-0092/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1705,
+      "sku": "JD-0093",
+      "title": "Vestuviniai žiedai „Lygiagretūs keliai“",
+      "image_id": "1704",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretus-keliai-jd-0093/",
+      "http_status": 200,
+      "seo_title": "Vestuviniai žiedai „Lygiagretūs keliai“ | Juvelyrinis darbas",
+      "meta_description": "Vestuviniai žiedai „Lygiagretūs keliai“ su kontrastingomis lygiagrečiomis juostomis. Peržiūrėkite porą ir kreipkitės dėl gamybos Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretus-keliai-jd-0093/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1707,
+      "sku": "JD-0094",
+      "title": "Vestuvinis žiedas „Viena kryptis“",
+      "image_id": "1706",
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-viena-kryptis-jd-0094/",
+      "http_status": 200,
+      "seo_title": "Vestuvinis žiedas „Viena kryptis“ | Juvelyrinis darbas",
+      "meta_description": "Vestuvinis žiedas „Viena kryptis“ – platus profilis ir siaura kontrastinga juosta. Aptarkite norimą dydį bei individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-viena-kryptis-jd-0094/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1709,
+      "sku": "JD-0095",
+      "title": "Žiedas „Mėlyna gelmė“",
+      "image_id": "1708",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-melyna-gelme-jd-0095/",
+      "http_status": 200,
+      "seo_title": "Žiedas „Mėlyna gelmė“ | Juvelyrinis darbas",
+      "meta_description": "Žiedas „Mėlyna gelmė“ su tamsiai mėlynu ovaliu akcentu ir šviesiu įrėminimu. Peržiūrėkite dizainą ir pateikite užklausą juvelyrui Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/ziedas-melyna-gelme-jd-0095/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1711,
+      "sku": "JD-0096",
+      "title": "Žiedas „Avietinis ovalas“",
+      "image_id": "1710",
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-avietinis-ovalas-jd-0096/",
+      "http_status": 200,
+      "seo_title": "Žiedas „Avietinis ovalas“ | Juvelyrinis darbas",
+      "meta_description": "Žiedas „Avietinis ovalas“ su ryškiu ovaliu akcentu ir tiesiomis šoninėmis detalėmis. Aptarkite šį modelį bei jo individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/ziedas-avietinis-ovalas-jd-0096/",
+      "h1_count": 1,
+      "image_http_status": 200
+    }
+  ],
+  "created_products": [
+    1691,
+    1693,
+    1695,
+    1697,
+    1699,
+    1701,
+    1703,
+    1705,
+    1707,
+    1709,
+    1711
+  ],
+  "created_attachments": [
+    1690,
+    1692,
+    1694,
+    1696,
+    1698,
+    1700,
+    1702,
+    1704,
+    1706,
+    1708,
+    1710
+  ],
+  "published_new": 11,
+  "published_total": 96,
+  "existing_products_unchanged": 131,
+  "repeat_import": {
+    "mode": "apply",
+    "created_products": [],
+    "created_attachments": [],
+    "created_terms": [],
+    "items": [
+      {
+        "sku": "JD-0086",
+        "action": "skip_existing",
+        "product_id": 1691,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/auskarai-trys-apskritimai-jd-0086/?preview=true"
+      },
+      {
+        "sku": "JD-0087",
+        "action": "skip_existing",
+        "product_id": 1693,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-lapas-jd-0087/?preview=true"
+      },
+      {
+        "sku": "JD-0088",
+        "action": "skip_existing",
+        "product_id": 1695,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-komfortas-jd-0088/?preview=true"
+      },
+      {
+        "sku": "JD-0089",
+        "action": "skip_existing",
+        "product_id": 1697,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-aiski-linija-jd-0089/?preview=true"
+      },
+      {
+        "sku": "JD-0090",
+        "action": "skip_existing",
+        "product_id": 1699,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-artumo-banga-jd-0090/?preview=true"
+      },
+      {
+        "sku": "JD-0091",
+        "action": "skip_existing",
+        "product_id": 1701,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-tylus-susiliejimas-jd-0091/?preview=true"
+      },
+      {
+        "sku": "JD-0092",
+        "action": "skip_existing",
+        "product_id": 1703,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-trikampiu-derme-jd-0092/?preview=true"
+      },
+      {
+        "sku": "JD-0093",
+        "action": "skip_existing",
+        "product_id": 1705,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-lygiagretus-keliai-jd-0093/?preview=true"
+      },
+      {
+        "sku": "JD-0094",
+        "action": "skip_existing",
+        "product_id": 1707,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-viena-kryptis-jd-0094/?preview=true"
+      },
+      {
+        "sku": "JD-0095",
+        "action": "skip_existing",
+        "product_id": 1709,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/ziedas-melyna-gelme-jd-0095/?preview=true"
+      },
+      {
+        "sku": "JD-0096",
+        "action": "skip_existing",
+        "product_id": 1711,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/ziedas-avietinis-ovalas-jd-0096/?preview=true"
+      }
+    ],
+    "errors": []
+  },
+  "all_new_urls_in_sitemap": true,
+  "webp_total_bytes": 543992,
+  "confirmed_owner_updates": [
+    "JD-0088"
+  ]
+}

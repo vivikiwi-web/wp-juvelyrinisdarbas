@@ -1,0 +1,137 @@
+{
+  "items": [
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/auskarai/SAM_8920.JPG",
+      "source_sha256": "409bba9d92b5d04d5f01aab69d60a2a22d49eab9d4909a16dac0c3938311b140",
+      "number": "8920",
+      "folder": "auskarai",
+      "source_size": [
+        2448,
+        1632
+      ],
+      "output": "edited/SAM_8920-edited-v1.png",
+      "output_sha256": "20713d911fd56c8feca0bc881e577abb9fa37cb8f8afaeee7b63b70e3e1bc827",
+      "webp": "webp/SAM_8920-edited-v1.webp",
+      "webp_sha256": "841a2ff09fc6fbd155abdc9ad750756376bd57c719eb9475c7844ef34748fdab",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 49566
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/pakabukai/SAM_1359.JPG",
+      "source_sha256": "38badd6bb8394e02255661a9af315d7c8116bffbe67c57d329246ae32996af78",
+      "number": "1359",
+      "folder": "pakabukai",
+      "source_size": [
+        5152,
+        3864
+      ],
+      "output": "edited/SAM_1359-edited-v1.png",
+      "output_sha256": "f3966ef3e01a8d58faceb4e86b87177fa151dbba4bebcabf467e32b202911587",
+      "webp": "webp/SAM_1359-edited-v1.webp",
+      "webp_sha256": "406427d0e7b037c2801d46fb3114480dbfb432e160fa4286337fd6d4a6090439",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 97630
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/pakabukai/SAM_1372.JPG",
+      "source_sha256": "c1f8e45a94180ca41eb7669bad9e824e249c8278e7fb3bea7d9383e6229136f9",
+      "number": "1372",
+      "folder": "pakabukai",
+      "source_size": [
+        5152,
+        3864
+      ],
+      "output": "edited/SAM_1372-edited-v1.png",
+      "output_sha256": "1eb11427407132039cc43f14bf48973ad1a1076c437e353225f0c75260a742be",
+      "webp": "webp/SAM_1372-edited-v1.webp",
+      "webp_sha256": "1569b97324cdb29421da41d282231852b97a744c593043970fc8815a8d4a8f8d",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 86234
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/suzadietuviu-ziedai/SAM_1291.JPG",
+      "source_sha256": "a4c59e0970c325380025d94c480634ecf053c217b5402ab151b742a15d2e86e8",
+      "number": "1291",
+      "folder": "suzadietuviu-ziedai",
+      "source_size": [
+        5152,
+        3864
+      ],
+      "output": "edited/SAM_1291-edited-v1.png",
+      "output_sha256": "cdcbf1df3a8d47cae5ae3b4b02457aa8768126593269e4ecb61b4b4303937f84",
+      "webp": "webp/SAM_1291-edited-v1.webp",
+      "webp_sha256": "e14f525703d1741f373114b2c30d64bf0bedd57470d6e2cd5db4db11cfa97dec",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 44762
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_1837.JPG",
+      "source_sha256": "e63d1fc796d6dab5c6a6d43d210b2a66981f7316594de9b3f4353d515cdc6975",
+      "number": "1837",
+      "folder": "ziedai",
+      "source_size": [
+        5152,
+        3864
+      ],
+      "output": "edited/SAM_1837-edited-v1.png",
+      "output_sha256": "8321de4bc1a43bc1bbd285292e698a15071da4643827f3db8e40727696f5c6d0",
+      "webp": "webp/SAM_1837-edited-v1.webp",
+      "webp_sha256": "135983372613a641b96096f4eae8d268fe3f22d733d2ac7e103555029175b024",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 53310
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_8924.JPG",
+      "source_sha256": "70eb7aecef25401489d424f54ab12b612c4d58b287c59b7c6b9d0a8e47fe9cdd",
+      "number": "8924",
+      "folder": "ziedai",
+      "source_size": [
+        2448,
+        1632
+      ],
+      "output": "edited/SAM_8924-edited-v1.png",
+      "output_sha256": "3306ef2452008795f355d510f2e9ca18f56167e88828125401b54c00015482c9",
+      "webp": "webp/SAM_8924-edited-v1.webp",
+      "webp_sha256": "904f125b5916c1cccc81d9e6e0505e41cd389006fc69f577546810a9cf302df0",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 53898
+    },
+    {
+      "source_path": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_8932.JPG",
+      "source_sha256": "354691c558e349ff145f85bc664be4a2466174cec87e29c51457b2c460334213",
+      "number": "8932",
+      "folder": "ziedai",
+      "source_size": [
+        2448,
+        1632
+      ],
+      "output": "edited/SAM_8932-edited-v1.png",
+      "output_sha256": "5d44b0b644e8992f43109194569e795f3ddbbc50ab16acee36c9992ccc985eb6",
+      "webp": "webp/SAM_8932-edited-v1.webp",
+      "webp_sha256": "898c60c8c0c64801a75859f314f7dbcfeef489386b4700e8d4e89dd8517bd381",
+      "output_size": [
+        1120,
+        1400
+      ],
+      "webp_bytes": 40308
+    }
+  ]
+}

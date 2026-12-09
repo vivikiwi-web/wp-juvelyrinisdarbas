@@ -56,6 +56,8 @@ WP_CLI::add_command( 'jd catalog setup', function () {
  * : Write a JSON report outside the public catalog.
  */
 WP_CLI::add_command( 'jd catalog import', function ( $args, $assoc ) {
+    // Import manifests describe original models; translated copies share SKU/UUID.
+    do_action( 'wpml_switch_language', apply_filters( 'wpml_default_language', 'lt' ) );
     $manifest_root = realpath( get_stylesheet_directory() . '/project-files/catalog-import' );
     $path = realpath( get_stylesheet_directory() . '/' . ( $assoc['manifest'] ?? 'project-files/catalog-import/products.json' ) );
     if ( ! $path || ! $manifest_root || 0 !== strpos( $path, $manifest_root . DIRECTORY_SEPARATOR ) || 'json' !== pathinfo( $path, PATHINFO_EXTENSION ) ) {
@@ -82,7 +84,7 @@ WP_CLI::add_command( 'jd catalog import', function ( $args, $assoc ) {
             }
             $fingerprint = hash( 'sha256', wp_json_encode( $record ) );
             $ids = get_posts( array( 'post_type' => 'product', 'post_status' => 'any', 'numberposts' => 2, 'fields' => 'ids',
-                'meta_key' => '_jd_catalog_id', 'meta_value' => $record['id'] ) );
+                'meta_key' => '_jd_catalog_id', 'meta_value' => $record['id'], 'suppress_filters' => false ) );
             if ( count( $ids ) > 1 ) {
                 throw new Exception( 'Duplicate stable catalog IDs in WordPress.' );
             }
@@ -129,7 +131,7 @@ WP_CLI::add_command( 'jd catalog import', function ( $args, $assoc ) {
             require_once ABSPATH . 'wp-admin/includes/media.php';
             require_once ABSPATH . 'wp-admin/includes/image.php';
             foreach ( $record['images'] as $asset ) {
-                $found = get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'numberposts' => 2, 'fields' => 'ids', 'meta_key' => '_jd_asset_id', 'meta_value' => $asset['id'] ) );
+                $found = get_posts( array( 'post_type' => 'attachment', 'post_status' => 'inherit', 'numberposts' => 2, 'fields' => 'ids', 'meta_key' => '_jd_asset_id', 'meta_value' => $asset['id'], 'suppress_filters' => false ) );
                 if ( count( $found ) > 1 ) { throw new Exception( 'Duplicate asset IDs.' ); }
                 if ( $found ) {
                     if ( get_post_meta( $found[0], '_jd_asset_sha256', true ) !== $asset['webp_sha256'] ) { throw new Exception( 'Existing media differs; explicit review required.' ); }

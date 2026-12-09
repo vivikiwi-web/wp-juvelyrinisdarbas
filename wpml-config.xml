@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<wpml-config>
+  <custom-fields>
+    <custom-field action="copy">_jd_catalog_id</custom-field>
+    <custom-field action="copy">_jd_import_fingerprint</custom-field>
+    <custom-field action="copy">_jd_custom_request</custom-field>
+    <custom-field action="copy">_jd_is_ring</custom-field>
+    <custom-field action="copy">_jd_is_pair</custom-field>
+    <custom-field action="copy">_jd_preference_fields</custom-field>
+    <custom-field action="copy">_jd_reviews_local_mockup</custom-field>
+    <custom-field action="translate">_jd_editorial_image</custom-field>
+  </custom-fields>
+  <shortcodes>
+    <shortcode><tag>jd_cta</tag><attributes><attribute>eyebrow</attribute><attribute>title</attribute><attribute>text</attribute><attribute>button_title</attribute><attribute type="link">link</attribute></attributes></shortcode>
+    <shortcode><tag>nm_banner</tag><attributes><attribute>title</attribute><attribute>subtitle</attribute><attribute>jd_eyebrow</attribute><attribute>shop_link_title</attribute><attribute type="link">shop_link</attribute></attributes></shortcode>
+  </shortcodes>
+</wpml-config>

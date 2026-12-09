@@ -1,0 +1,11 @@
+// Reserve space for markers inside text columns, with aligned wrapped lines.
+.wpb_text_column ul:not([class]),
+.entry-content ul:not([class]),
+.woocommerce-Tabs-panel--description ul:not([class]) {
+  margin-inline-start: 0;
+  padding-inline-start: 1.25em;
+
+  > li {
+    list-style-position: outside;
+  }
+}

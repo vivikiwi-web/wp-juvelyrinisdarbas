@@ -18,7 +18,7 @@
       previous.disabled = page === 0;
       next.disabled = page === positions.length - 1;
       [...dots.children].forEach((dot, i) => dot.setAttribute('aria-current', String(i === page)));
-      status.textContent = `Puslapis ${page + 1} iš ${positions.length}`;
+      status.textContent = document.documentElement.lang.startsWith('ru') ? `Страница ${page + 1} из ${positions.length}` : `Puslapis ${page + 1} iš ${positions.length}`;
     }
     function go(index) {
       index = Math.max(0, Math.min(positions.length - 1, index));
@@ -37,7 +37,7 @@
         const dot = document.createElement('button');
         dot.type = 'button';
         dot.className = 'jd-reviews__dot';
-        dot.setAttribute('aria-label', `Rodyti atsiliepimų puslapį ${i + 1}`);
+        dot.setAttribute('aria-label', document.documentElement.lang.startsWith('ru') ? `Показать страницу отзывов ${i + 1}` : `Rodyti atsiliepimų puslapį ${i + 1}`);
         dot.setAttribute('aria-controls', track.id);
         dot.addEventListener('click', () => go(i));
         dots.append(dot);

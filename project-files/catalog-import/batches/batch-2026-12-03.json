@@ -1,0 +1,567 @@
+{
+  "batch": "batch-2026-12-03",
+  "local_publication_authorized": true,
+  "products": [
+    {
+      "id": "a81b227c-b63b-58d4-bdbb-c2eef21a0960",
+      "sku": "JD-0086",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Auskarai „Trys apskritimai“",
+      "slug": "auskarai-trys-apskritimai-jd-0086",
+      "short_description_lt": "Skirtingo dydžio ploni apskriti auskarai. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Auskarai „Trys apskritimai“. Nuotraukoje pateiktos trys skirtingo dydžio apskritų auskarų poros. Plonas apvalus profilis ir lygus paviršius išlaiko lengvą, aiškų siluetą.</p><p>Ši kortelė pristato vieną modelių grupę. Užklausoje nurodykite, kuri auskarų pora ir koks dydis jus domina.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Aprašykite pageidaujamą auskarų dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "auskarai",
+      "source_folder": "auskarai",
+      "is_ring": false,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Auskarai „Trys apskritimai“ | Juvelyrinis darbas",
+        "description": "Auskarai lankeliai „Trys apskritimai“ – trijų dydžių modelio pavyzdžiai. Peržiūrėkite nuotrauką ir pateikite užklausą juvelyrui Vilniuje.",
+        "focus": "auskarai lankeliai"
+      },
+      "images": [
+        {
+          "id": "7ed51a0d-dfd6-50cb-ba0c-90e1b375cbe3",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/auskarai/SAM_1869.JPG",
+          "source_sha256": "67bf45f21492ae43a9ab5c01e48bb4d398ad24702d2def102c13293128470a9d",
+          "webp": "project-files/catalog-import/webp/auskarai/auskarai-trys-apskritimai-jd-0086.webp",
+          "webp_sha256": "34b6f22e4a13dd45e9090baa90fbd16e5277511b557ba53eac7bd82a601dfe94",
+          "alt_lt": "Auskarai „Trys apskritimai“ – skirtingo dydžio ploni apskriti auskarai",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 79098
+        }
+      ]
+    },
+    {
+      "id": "fbaafb10-b1f4-510d-8237-2081fae4fce0",
+      "sku": "JD-0087",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Sužadėtuvių žiedas „Šviesos lapas“",
+      "slug": "suzadetuviu-ziedas-sviesos-lapas-jd-0087",
+      "short_description_lt": "Smailėjantis šviesus motyvas su mažu skaidriu akcentu. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Sužadėtuvių žiedas „Šviesos lapas“. Šilto atspalvio lankelį papildo šviesesnis, į lapą panašus motyvas. Nedidelis apvalus skaidrus akcentas įkomponuotas jo centre, o lenktos linijos pereina į žiedo šonus.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "suzadetuviu-ziedai",
+      "source_folder": "suzadietuviu-ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Sužadėtuvių žiedas „Šviesos lapas“ | Juvelyrinis darbas",
+        "description": "Sužadėtuvių žiedas „Šviesos lapas“ su smailėjančiu šviesiu motyvu ir skaidriu akcentu. Aptarkite norimą dydį ir individualų užsakymą Vilniuje.",
+        "focus": "sužadėtuvių žiedas su šviesiu akcentu"
+      },
+      "images": [
+        {
+          "id": "e4184d60-c8cb-513e-ba7d-5d905fac8b0e",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/suzadietuviu-ziedai/SAM_1861.JPG",
+          "source_sha256": "2798a4aa2d62368d190d7a2bab65cf266e2dc7637cb33bd300ea2e5747ff7235",
+          "webp": "project-files/catalog-import/webp/suzadetuviu-ziedai/suzadetuviu-ziedas-sviesos-lapas-jd-0087.webp",
+          "webp_sha256": "655e5b656f83344ac12d5ad11c25591855b856fb40261134f3a5d4d2407238fc",
+          "alt_lt": "Sužadėtuvių žiedas „Šviesos lapas“ – smailėjantis šviesus motyvas su mažu skaidriu akcentu",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 33424
+        }
+      ]
+    },
+    {
+      "id": "3089efba-2c45-5659-9f59-f4210889b700",
+      "sku": "JD-0088",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Rami pradžia“",
+      "slug": "vestuviniai-ziedai-rami-pradzia-jd-0088",
+      "short_description_lt": "Lygių suapvalintų žiedų pora. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Rami pradžia“. Abiejų žiedų išorė lygi, švelniai išgaubta ir be papildomo rašto. Suapvalintas profilis bei šilti atspindžiai pabrėžia paprastą, vientisą poros formą.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Rami pradžia“ | Juvelyrinis darbas",
+        "description": "Klasikiniai vestuviniai žiedai „Rami pradžia“ – lygi, suapvalinta žiedų pora. Peržiūrėkite modelį ir aptarkite dydžius bei gamybą Vilniuje.",
+        "focus": "klasikiniai vestuviniai žiedai"
+      },
+      "images": [
+        {
+          "id": "4c04ff65-ce6e-5027-b5ec-d2226c4f63ce",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_1867.JPG",
+          "source_sha256": "265f3e7b3675a9d48ebe28262a6b1beb5dcdd84d0ab18c02470c9150acdf1359",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-rami-pradzia-jd-0088.webp",
+          "webp_sha256": "3de99a1ec6bb83389520a1ae4c31b7b0fb1f4ecf94f578f92dd0665c77a8b2a6",
+          "alt_lt": "Vestuviniai žiedai „Rami pradžia“ – lygių suapvalintų žiedų pora",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 46056
+        }
+      ]
+    },
+    {
+      "id": "20345219-88c2-5497-a7c0-8fadf607e8a6",
+      "sku": "JD-0089",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Aiški linija“",
+      "slug": "vestuviniai-ziedai-aiski-linija-jd-0089",
+      "short_description_lt": "Plokščio profilio žiedų pora su nuožulniais kraštais. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Aiški linija“. Plokščias išorinis paviršius ir siauri nuožulnūs kraštai suteikia žiedams aiškią geometriją. Poros dizainas santūrus: jo pagrindas – lygios plokštumos ir skirtingai krintanti šviesa.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Aiški linija“ | Juvelyrinis darbas",
+        "description": "Plokšti vestuviniai žiedai „Aiški linija“ su siaurais nuožulniais kraštais. Susipažinkite su poros dizainu ir pateikite užklausą Vilniuje.",
+        "focus": "plokšti vestuviniai žiedai"
+      },
+      "images": [
+        {
+          "id": "a0a66454-5096-520c-9723-2212def62bd0",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_2131.JPG",
+          "source_sha256": "a805ad5628a3c9f0d04758267faeb5afc900b710fee5afd95472d775196ab16f",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-aiski-linija-jd-0089.webp",
+          "webp_sha256": "8b2bb0c0457238068d256a30a472442abdc57cfe6bbbba70b1c20fe21ed5c6ac",
+          "alt_lt": "Vestuviniai žiedai „Aiški linija“ – plokščio profilio žiedų pora su nuožulniais kraštais",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 42984
+        }
+      ]
+    },
+    {
+      "id": "9224562d-f64a-5cc6-a0b9-d2793c9379df",
+      "sku": "JD-0090",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Artumo banga“",
+      "slug": "vestuviniai-ziedai-artumo-banga-jd-0090",
+      "short_description_lt": "Dviejų atspalvių bangos motyvas ir mažas skaidrus akcentas. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Artumo banga“. Per žiedų paviršių vingiuoja dviejų atspalvių juostos. Vieną poros žiedą papildo mažas apvalus skaidrus akcentas, o kitame paliktas vientisas bangos motyvas.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Artumo banga“ | Juvelyrinis darbas",
+        "description": "Vestuviniai žiedai „Artumo banga“ – dviejų atspalvių bangos motyvas ir mažas skaidrus akcentas. Dėl šios poros gamybos kreipkitės Vilniuje.",
+        "focus": "vestuviniai žiedai su bangos motyvu"
+      },
+      "images": [
+        {
+          "id": "9c023355-6d58-5be4-aec5-e2ba661121d2",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_2343.JPG",
+          "source_sha256": "23d94746c7041190f5f5723809df55792b3a709e2cf7517da18c65e463326750",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-artumo-banga-jd-0090.webp",
+          "webp_sha256": "c8f7e8026aa1aa88ed71960ef423b03ad2400c094e57c2e378c40ea40875b45b",
+          "alt_lt": "Vestuviniai žiedai „Artumo banga“ – dviejų atspalvių bangos motyvas ir mažas skaidrus akcentas",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 49300
+        }
+      ]
+    },
+    {
+      "id": "2dd4a216-a698-5dc5-81d2-fc58ec81135f",
+      "sku": "JD-0091",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Tylus susiliejimas“",
+      "slug": "vestuviniai-ziedai-tylus-susiliejimas-jd-0091",
+      "short_description_lt": "Lygios dviejų atspalvių juostos. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Tylus susiliejimas“. Dviejų atspalvių paviršius sujungia švelniai vingiuojanti linija. Abu žiedai be papildomų intarpų, todėl pagrindiniu dizaino elementu tampa pati spalvų sandūra.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Tylus susiliejimas“ | Juvelyrinis darbas",
+        "description": "Dviejų atspalvių vestuviniai žiedai „Tylus susiliejimas“ su vingiuojančia linija. Peržiūrėkite porą ir aptarkite individualų užsakymą Vilniuje.",
+        "focus": "dviejų atspalvių vestuviniai žiedai"
+      },
+      "images": [
+        {
+          "id": "a177827f-2d67-560f-bfe2-d283b68a15d7",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_3111.JPG",
+          "source_sha256": "259ac019ace835b9c4bd6182d62a15f1ea687dd62adae03ca23c9262c2efef19",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-tylus-susiliejimas-jd-0091.webp",
+          "webp_sha256": "9c98a9878bc12e8796ce2979ecad0c616ac63800df0eb5e36e50d4407ebc12f0",
+          "alt_lt": "Vestuviniai žiedai „Tylus susiliejimas“ – lygios dviejų atspalvių juostos",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 43420
+        }
+      ]
+    },
+    {
+      "id": "686388b8-910c-5553-9782-8e27a2cd1754",
+      "sku": "JD-0092",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Trikampių dermė“",
+      "slug": "vestuviniai-ziedai-trikampiu-derme-jd-0092",
+      "short_description_lt": "Geometrinis trikampių raštas ir vienas skaidrus akcentas. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Trikampių dermė“. Plačias žiedų juostas skaido pasikartojantys trikampiai ir įstrižos linijos. Vieno žiedo trikampėje dalyje matomas apvalus skaidrus akcentas; kito žiedo kompozicija išlaiko vien geometrinį ritmą.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Trikampių dermė“ | Juvelyrinis darbas",
+        "description": "Vestuviniai žiedai „Trikampių dermė“ su geometriniu raštu ir vienu skaidriu akcentu. Sužinokite daugiau apie modelį ir užsakymą Vilniuje.",
+        "focus": "vestuviniai žiedai su geometriniu raštu"
+      },
+      "images": [
+        {
+          "id": "26ecc71e-09e1-5bbb-b8df-296c2fbdfbe4",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_3599.JPG",
+          "source_sha256": "0caebc26c03ac5afdac205b31fec13add5a326a0352810a96a12869972eb4897",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-trikampiu-derme-jd-0092.webp",
+          "webp_sha256": "fc71fb55eec7ec88211ef98fe724ff5c82d250ac2e3b6bca8cc9e5440102ea93",
+          "alt_lt": "Vestuviniai žiedai „Trikampių dermė“ – geometrinis trikampių raštas ir vienas skaidrus akcentas",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 68534
+        }
+      ]
+    },
+    {
+      "id": "54ef4bdb-f70f-5dcd-89eb-5ce2e98678c9",
+      "sku": "JD-0093",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuviniai žiedai „Lygiagretūs keliai“",
+      "slug": "vestuviniai-ziedai-lygiagretus-keliai-jd-0093",
+      "short_description_lt": "Kontrastingos išilginės juostos aplink žiedus. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuviniai žiedai „Lygiagretūs keliai“. Šviesesnes žiedų paviršiaus juostas atskiria siauri šilto atspalvio krašteliai. Aplink visą lankelį einančios lygiagrečios linijos pabrėžia platesnį poros profilį.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": true,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuviniai žiedai „Lygiagretūs keliai“ | Juvelyrinis darbas",
+        "description": "Vestuviniai žiedai „Lygiagretūs keliai“ su kontrastingomis lygiagrečiomis juostomis. Peržiūrėkite porą ir kreipkitės dėl gamybos Vilniuje.",
+        "focus": "vestuviniai žiedai su juostomis"
+      },
+      "images": [
+        {
+          "id": "4aebea5f-2caa-5662-ae76-41002fd08fe1",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_5018.JPG",
+          "source_sha256": "f805ffacb007062984b50c7333a83413c09338ce87468aacc73f3d17f0d7a7fb",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuviniai-ziedai-lygiagretus-keliai-jd-0093.webp",
+          "webp_sha256": "55699a372c292e9fad6690204a68a152b22c7be7d93cce078ea705ba479e59ee",
+          "alt_lt": "Vestuviniai žiedai „Lygiagretūs keliai“ – kontrastingos išilginės juostos aplink žiedus",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 67914
+        }
+      ]
+    },
+    {
+      "id": "1b8b182c-7173-5933-beea-1c4cc4472b7e",
+      "sku": "JD-0094",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Vestuvinis žiedas „Viena kryptis“",
+      "slug": "vestuvinis-ziedas-viena-kryptis-jd-0094",
+      "short_description_lt": "Platus vestuvinis žiedas su siaura kontrastinga juosta. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Vestuvinis žiedas „Viena kryptis“. Šilto atspalvio plokščią žiedo paviršių kerta siaura šviesesnė juosta, paslinkta link vieno krašto. Nuotraukoje pateiktas vienas vestuvinis žiedas, leidžiantis aiškiai apžiūrėti šį linijinį motyvą.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "vestuviniai-ziedai",
+      "source_folder": "vestuviniai-ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Vestuvinis žiedas „Viena kryptis“ | Juvelyrinis darbas",
+        "description": "Vestuvinis žiedas „Viena kryptis“ – platus profilis ir siaura kontrastinga juosta. Aptarkite norimą dydį bei individualų užsakymą Vilniuje.",
+        "focus": "vestuvinis žiedas su juosta"
+      },
+      "images": [
+        {
+          "id": "7f19d54c-6fd2-5492-833a-d33bfb541b85",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/vestuviniai-ziedai/SAM_5022.JPG",
+          "source_sha256": "f9f4085bc54903131249aa2f71f5c99c940117a12c8eeec27bd2d6806e4564f5",
+          "webp": "project-files/catalog-import/webp/vestuviniai-ziedai/vestuvinis-ziedas-viena-kryptis-jd-0094.webp",
+          "webp_sha256": "3880d6dd403c819129b4350b98029438f77a572935f5a8d40fa41093f5de4a11",
+          "alt_lt": "Vestuvinis žiedas „Viena kryptis“ – platus vestuvinis žiedas su siaura kontrastinga juosta",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 34530
+        }
+      ]
+    },
+    {
+      "id": "7ca68c95-97c0-53be-b93e-ff515e730ef7",
+      "sku": "JD-0095",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Žiedas „Mėlyna gelmė“",
+      "slug": "ziedas-melyna-gelme-jd-0095",
+      "short_description_lt": "Tamsiai mėlynas ovalus akcentas šviesiame įrėminime. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Žiedas „Mėlyna gelmė“. Vertikaliai išdėstytą tamsiai mėlyną ovalų akcentą supa šviesesnis lygus įrėminimas. Abipus jo esančios stačiakampės detalės pereina į šilto atspalvio lankelį.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "ziedai",
+      "source_folder": "ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Žiedas „Mėlyna gelmė“ | Juvelyrinis darbas",
+        "description": "Žiedas „Mėlyna gelmė“ su tamsiai mėlynu ovaliu akcentu ir šviesiu įrėminimu. Peržiūrėkite dizainą ir pateikite užklausą juvelyrui Vilniuje.",
+        "focus": "žiedas su mėlynu akcentu"
+      },
+      "images": [
+        {
+          "id": "eec396e5-955a-5978-bb98-dc85934b6c89",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/ziedai/SAM_1862.JPG",
+          "source_sha256": "68e58e9d2eeee0db6f9063eb399363b667c6cedb53ca16c7819bcb942a7be997",
+          "webp": "project-files/catalog-import/webp/ziedai/ziedas-melyna-gelme-jd-0095.webp",
+          "webp_sha256": "d0f3f4b0cbe6d4d1c375430c97776db299da815c4d6374a62cbaca8be03a80f5",
+          "alt_lt": "Žiedas „Mėlyna gelmė“ – tamsiai mėlynas ovalus akcentas šviesiame įrėminime",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 36282
+        }
+      ]
+    },
+    {
+      "id": "3923a1ac-50b5-51d5-9ba7-4aa9bbf4ae49",
+      "sku": "JD-0096",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Žiedas „Avietinis ovalas“",
+      "slug": "ziedas-avietinis-ovalas-jd-0096",
+      "short_description_lt": "Avietinės spalvos ovalus akcentas ir tiesios šoninės detalės. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Žiedas „Avietinis ovalas“. Ryškus avietinės spalvos ovalus akcentas išsiskiria šviesesniame lygiame įrėminime. Tiesios stačiakampės šoninės detalės ir šilto atspalvio lankelis sukuria aiškų formų derinį.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "ziedai",
+      "source_folder": "ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Žiedas „Avietinis ovalas“ | Juvelyrinis darbas",
+        "description": "Žiedas „Avietinis ovalas“ su ryškiu ovaliu akcentu ir tiesiomis šoninėmis detalėmis. Aptarkite šį modelį bei jo individualų užsakymą Vilniuje.",
+        "focus": "žiedas su raudonu akcentu"
+      },
+      "images": [
+        {
+          "id": "7587390e-d7fd-50b5-8952-fcbdf3a97b43",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/ziedai/SAM_1865.JPG",
+          "source_sha256": "e138881dbb44425a400949629b8b92cffcf24d698038fe7b886b53a3fe6b0518",
+          "webp": "project-files/catalog-import/webp/ziedai/ziedas-avietinis-ovalas-jd-0096.webp",
+          "webp_sha256": "3200c510a53f58a5a6f063fa72e6956b747f8f3e66ea20efe25156b4103f0f14",
+          "alt_lt": "Žiedas „Avietinis ovalas“ – avietinės spalvos ovalus akcentas ir tiesios šoninės detalės",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 42450
+        }
+      ]
+    }
+  ]
+}

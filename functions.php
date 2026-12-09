@@ -26,6 +26,7 @@ function nm_child_theme_styles() {
 add_action( 'wp_enqueue_scripts', 'nm_child_theme_styles', 1000 );
 
 require_once get_stylesheet_directory() . '/inc/translations.php';
+require_once get_stylesheet_directory() . '/inc/multilingual.php';
 require_once get_stylesheet_directory() . '/inc/admin.php';
 require_once get_stylesheet_directory() . '/inc/preference-fields.php';
 require_once get_stylesheet_directory() . '/inc/catalog.php';

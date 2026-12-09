@@ -10,7 +10,8 @@
   const contact = holder.querySelector('.jd-inquiry-contact');
   const success = holder.querySelector('.jd-inquiry-success');
   let submitted = false;
-  const storageKey = 'jd-inquiry-v1';
+  const storageKey = 'jd-inquiry-v1-' + (cfg.language || 'lt');
+  const t = value => cfg.i18n?.[value] || value;
   const uuid = () => typeof window.crypto.randomUUID === 'function'
     ? window.crypto.randomUUID()
     : Array.from(window.crypto.getRandomValues(new Uint8Array(24)), value => value.toString(16).padStart(2, '0')).join('');
@@ -54,14 +55,14 @@
     try { sessionStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) { /* Optional recovery. */ }
   };
   const say = text => { message.textContent = text; };
-  const valueLabel = value => ({ gold: 'Auksas', silver: 'Sidabras', yellow: 'Geltonas', white: 'Baltas', red: 'Raudonas' }[value] || value);
+  const valueLabel = value => ({ gold: t('Auksas'), silver: t('Sidabras'), yellow: t('Geltonas'), white: t('Baltas'), red: t('Raudonas') }[value] || value);
   const render = () => {
     list.replaceChildren();
     success.hidden = !submitted;
     list.hidden = submitted;
     message.hidden = submitted;
     if (!state.items.length && !submitted) {
-      const empty = document.createElement('p'); empty.textContent = 'Užklausos sąrašas tuščias.'; list.append(empty);
+      const empty = document.createElement('p'); empty.textContent = t('Užklausos sąrašas tuščias.'); list.append(empty);
     }
     state.items.forEach((item, index) => {
       const row = document.createElement('article'); row.className = 'jd-inquiry-item';
@@ -69,7 +70,7 @@
       const text = document.createElement('div');
       const name = document.createElement('h4'); name.textContent = item.data.title;
       const code = document.createElement('p'); code.textContent = item.data.sku;
-      const type = document.createElement('p'); type.textContent = item.mode === 'custom' ? 'Pageidavimas kitokiam variantui' : 'Užklausa apie šį modelį';
+      const type = document.createElement('p'); type.textContent = item.mode === 'custom' ? t('Pageidavimas kitokiam variantui') : t('Užklausa apie šį modelį');
       text.append(name, code, type);
       Object.entries(item.preferences || {}).forEach(([key, value]) => {
         const field = item.data.fields?.[key];
@@ -78,7 +79,7 @@
         const line = document.createElement('p'); line.textContent = `${label}: ${field?.options?.[value] || valueLabel(value)}`; text.append(line);
       });
       const remove = document.createElement('button'); remove.type = 'button'; remove.className = 'jd-inquiry-remove';
-      remove.textContent = 'Pašalinti'; remove.disabled = busy;
+      remove.textContent = t('Pašalinti'); remove.disabled = busy;
       remove.addEventListener('click', () => {
         if (busy) return;
         state.items.splice(index, 1); state.token = uuid(); persist(); render(); say('');
@@ -155,13 +156,13 @@
   });
   const add = async (productId, mode, preferences, origin, status) => {
     if (busy) return;
-    if (state.items.length >= 10) { status.textContent = 'Vienoje užklausoje galima pateikti iki dešimties gaminių.'; return; }
-    origin.disabled = true; status.textContent = 'Pridedama…';
+    if (state.items.length >= 10) { status.textContent = t('Vienoje užklausoje galima pateikti iki dešimties gaminių.'); return; }
+    origin.disabled = true; status.textContent = t('Pridedama…');
     try {
-      const body = new URLSearchParams({ action: 'jd_catalog_item', nonce: cfg.nonce, product_id: productId });
+      const body = new URLSearchParams({ action: 'jd_catalog_item', nonce: cfg.nonce, product_id: productId, lang: cfg.language || 'lt' });
       const response = await fetch(cfg.ajaxUrl, { method: 'POST', credentials: 'same-origin', body });
       const result = await response.json();
-      if (!response.ok || !result.success) throw new Error(result.data?.message || 'Nepavyko pridėti gaminio. Atnaujinkite puslapį.');
+      if (!response.ok || !result.success) throw new Error(result.data?.message || t('Nepavyko pridėti gaminio. Atnaujinkite puslapį.'));
       const duplicate = state.items.some(i => i.product_id === result.data.product_id && i.mode === mode && JSON.stringify(i.preferences) === JSON.stringify(preferences));
       if (!duplicate) state.items.push({ product_id: result.data.product_id, mode, preferences, data: result.data });
       submitted = false;
@@ -169,7 +170,7 @@
       const fromPreferences = preferencesDialog?.contains(origin);
       if (fromPreferences) closePreferences();
       open(fromPreferences ? preferencesOrigin : origin);
-    } catch (error) { status.textContent = error.message || 'Ryšio klaida. Bandykite dar kartą.'; }
+    } catch (error) { status.textContent = error.message || t('Ryšio klaida. Bandykite dar kartą.'); }
     finally { origin.disabled = false; }
   };
   document.querySelectorAll('.jd-inquiry-add').forEach(button => button.addEventListener('click', () => add(button.dataset.productId, 'model', {}, button, button.parentElement.querySelector('.jd-inquiry-inline-status'))));
@@ -206,7 +207,7 @@
     // Preserve authenticated admin preview access when the CF7 REST endpoint runs.
     const rest = document.createElement('input'); rest.type = 'hidden'; rest.name = '_wpnonce'; rest.value = cfg.restNonce; cf7.append(rest);
     cf7.addEventListener('submit', event => {
-      if (!state.items.length) { event.preventDefault(); event.stopImmediatePropagation(); say('Pirmiausia pridėkite gaminį.'); return; }
+      if (!state.items.length) { event.preventDefault(); event.stopImmediatePropagation(); say(t('Pirmiausia pridėkite gaminį.')); return; }
       cf7.elements['jd-nonce'].value = cfg.nonce;
       cf7.elements['jd-request'].value = JSON.stringify({ token: state.token, items: state.items.map(({ product_id, mode, preferences }) => ({ product_id, mode, preferences })) });
     }, true);

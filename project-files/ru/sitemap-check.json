@@ -1,0 +1,30 @@
+{
+  "product": {
+    "locs": 190,
+    "ru": 95,
+    "ru_hreflang": 190,
+    "lt_hreflang": 190,
+    "unexpected": []
+  },
+  "page": {
+    "locs": 18,
+    "ru": 9,
+    "ru_hreflang": 18,
+    "lt_hreflang": 18,
+    "unexpected": []
+  },
+  "post": {
+    "locs": 34,
+    "ru": 17,
+    "ru_hreflang": 34,
+    "lt_hreflang": 34,
+    "unexpected": []
+  },
+  "product_cat": {
+    "locs": 12,
+    "ru": 6,
+    "ru_hreflang": 12,
+    "lt_hreflang": 12,
+    "unexpected": []
+  }
+}

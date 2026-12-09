@@ -1,0 +1,37 @@
+{
+  "JD-0088": {
+    "title_lt": "Vestuviniai žiedai „Komfortas“",
+    "slug": "vestuviniai-ziedai-komfortas-jd-0088",
+    "description_lt": "Vestuviniai žiedai „Komfortas“. Abiejų žiedų išorė lygi, švelniai išgaubta ir be papildomo rašto. Suapvalintas profilis bei šilti atspindžiai pabrėžia paprastą, vientisą poros formą.\r\n\r\nMedžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.\r\n\r\nNurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.\r\n\r\n<a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.",
+    "seo": {
+      "title": "Vestuviniai žiedai „Komfortas“ | Juvelyrinis darbas",
+      "description": "Klasikiniai vestuviniai žiedai „Komfortas“ – lygi, suapvalinta žiedų pora. Peržiūrėkite modelį ir aptarkite dydžius bei gamybą Vilniuje.",
+      "focus": "klasikiniai vestuviniai žiedai"
+    }
+  },
+  "JD-0086": {
+    "title_lt": "Auskarai „Rinkutės“",
+    "slug": "auskarai-rinkutes-jd-0086",
+    "description_lt": "<p>Auskarai „Rinkutės“. Nuotraukoje pateiktos trys skirtingo dydžio apskritų auskarų poros. Plonas apvalus profilis ir lygus paviršius išlaiko lengvą, aiškų siluetą.</p><p>Ši kortelė pristato vieną modelių grupę. Užklausoje nurodykite, kuri auskarų pora ir koks dydis jus domina.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Aprašykite pageidaujamą auskarų dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+    "short_description_lt": "Auskarai „Rinkutės“ – skirtingo dydžio ploni apskriti auskarai. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+    "seo": {
+      "title": "Auskarai „Rinkutės“ | Juvelyrinis darbas",
+      "description": "Auskarai „Rinkutės“ – ploni apskriti auskarai, nuotraukoje pateikti trijų dydžių pavyzdžiai. Aptarkite norimą dydį ir individualų užsakymą Vilniuje.",
+      "focus": "auskarai rinkutės"
+    },
+    "images": [
+      {
+        "id": "7ed51a0d-dfd6-50cb-ba0c-90e1b375cbe3",
+        "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.03/auskarai/SAM_1869.JPG",
+        "source_sha256": "67bf45f21492ae43a9ab5c01e48bb4d398ad24702d2def102c13293128470a9d",
+        "webp": "project-files/catalog-import/webp/auskarai/auskarai-trys-apskritimai-jd-0086.webp",
+        "webp_sha256": "34b6f22e4a13dd45e9090baa90fbd16e5277511b557ba53eac7bd82a601dfe94",
+        "alt_lt": "Auskarai „Rinkutės“ – skirtingo dydžio ploni apskriti auskarai",
+        "width": 1120,
+        "height": 1400,
+        "quality": 92,
+        "webp_bytes": 79098
+      }
+    ]
+  }
+}

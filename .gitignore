@@ -47,3 +47,6 @@ auth.json
 # Unedited source photos are kept locally for processing, outside Git history.
 /project-files/catalog-photos/originals/
 /project-files/catalog-import/reports/
+
+# Original camera photos used only by local before/after review pages.
+/project-files/catalog-photos/batch-*/review-originals/

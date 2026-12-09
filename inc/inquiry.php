@@ -2,7 +2,7 @@
 defined( 'ABSPATH' ) || exit;
 
 function jd_inquiry_form_id() {
-    return (int) get_option( 'jd_inquiry_form_id', 0 );
+    return jd_language_id( (int) get_option( 'jd_inquiry_form_id', 0 ), 'wpcf7_contact_form' );
 }
 
 function jd_validate_inquiry_items( $items ) {
@@ -143,6 +143,7 @@ function jd_create_inquiry_order( $items, $contact, $token ) {
         $order->set_billing_email( sanitize_email( $contact['email'] ) );
         $order->set_customer_note( sanitize_textarea_field( $contact['comment'] ?? '' ) );
         $order->update_meta_data( '_jd_inquiry', 'yes' );
+        $order->update_meta_data( 'wpml_language', jd_language() );
         $order->update_meta_data( '_jd_request_key', $key );
         $order->update_meta_data( '_jd_request_fingerprint', $fingerprint );
         $order->update_meta_data( '_jd_mail_state', 'pending' );
@@ -198,7 +199,7 @@ add_action( 'wpcf7_before_send_mail', function ( $form, &$abort, $submission ) {
     $data = strlen( $payload ) <= 30000 ? json_decode( $payload, true ) : null;
     if ( ! is_array( $data ) || ! wp_verify_nonce( (string) $submission->get_posted_data( 'jd-nonce' ), 'jd_catalog' ) ) {
         $abort = true;
-        $submission->set_response( 'Atnaujinkite puslapį ir patikrinkite užklausos duomenis.' );
+        $submission->set_response( jd_t( 'Atnaujinkite puslapį ir patikrinkite užklausos duomenis.' ) );
         return;
     }
     $contact = array( 'name' => (string) $submission->get_posted_data( 'jd-name' ), 'email' => (string) $submission->get_posted_data( 'jd-email' ),
@@ -210,11 +211,11 @@ add_action( 'wpcf7_before_send_mail', function ( $form, &$abort, $submission ) {
         return;
     }
     $GLOBALS['jd_current_inquiry_order'] = $order;
-    $summary = "\nUžklausa Nr. " . $order->get_order_number() . "\n";
+    $summary = "\n" . jd_t( 'Užklausa Nr. ' ) . $order->get_order_number() . "\n";
     foreach ( $order->get_items() as $line ) {
         $summary .= $line->get_name() . ' · ' . $line->get_meta( 'Modelio kodas' ) . "\n";
         foreach ( $line->get_formatted_meta_data( '_', true ) as $meta ) {
-            $summary .= wp_strip_all_tags( $meta->display_key . ': ' . $meta->display_value ) . "\n";
+            $summary .= wp_strip_all_tags( jd_t( $meta->display_key ) . ': ' . jd_t( $meta->display_value ) ) . "\n";
         }
     }
     $mail = $form->prop( 'mail' );
@@ -240,6 +241,7 @@ function jd_render_inquiry_panel() {
         return;
     }
     $GLOBALS['jd_inquiry_panel_rendered'] = true;
+    ob_start();
     ?>
     <div class="nm-cart-panel-holder jd-inquiry-holder" inert>
         <div id="nm-cart-panel" role="dialog" aria-modal="true" aria-labelledby="jd-inquiry-title" aria-hidden="true">
@@ -261,6 +263,7 @@ function jd_render_inquiry_panel() {
         </div><div class="nm-page-overlay nm-cart-panel-overlay jd-inquiry-overlay"></div>
     </div>
     <?php
+    echo jd_t( ob_get_clean() );
 }
 add_action( 'wp_footer', function () {
     if ( function_exists( 'is_product' ) && is_product() && jd_is_catalog_product() ) {
@@ -275,6 +278,6 @@ add_action( 'wp_enqueue_scripts', function () {
     if ( is_readable( $path ) ) {
         wp_enqueue_script( 'jd-inquiry', get_stylesheet_directory_uri() . '/assets/js/inquiry.js', array(), (string) filemtime( $path ), true );
         wp_localize_script( 'jd-inquiry', 'JD_INQUIRY', array( 'ajaxUrl' => admin_url( 'admin-ajax.php' ), 'nonce' => wp_create_nonce( 'jd_catalog' ),
-            'restNonce' => wp_create_nonce( 'wp_rest' ), 'formId' => jd_inquiry_form_id(), 'labels' => jd_preference_labels() ) );
+            'restNonce' => wp_create_nonce( 'wp_rest' ), 'formId' => jd_inquiry_form_id(), 'labels' => array_map( 'jd_t', jd_preference_labels() ), 'language' => jd_language(), 'i18n' => jd_language() === 'ru' ? jd_translated_dictionary() : array() ) );
     }
 }, 1100 );

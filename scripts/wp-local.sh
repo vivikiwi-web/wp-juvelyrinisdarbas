@@ -15,5 +15,5 @@ fi
 
 # Suppress only external CLI deprecations; PHP warnings/errors remain visible.
 exec env MYSQL_UNIX_PORT="$jd_run/mysql/mysqld.sock" PATH="$jd_mysql_bin:$PATH" \
-    "$jd_php" -d error_reporting=8191 -d "mysqli.default_socket=$jd_run/mysql/mysqld.sock" \
+    "$jd_php" -d error_reporting=8191 -d "memory_limit=${JD_WP_MEMORY_LIMIT:-512M}" -d "mysqli.default_socket=$jd_run/mysql/mysqld.sock" \
     /usr/local/bin/wp --path="$jd_wp_root" "$@"
