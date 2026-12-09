@@ -1,0 +1,324 @@
+{
+  "batch": "batch-2026-12-09",
+  "local_publication_authorized": true,
+  "products": [
+    {
+      "id": "7eaff973-49c5-5efb-beb5-84a0f1d0ecbb",
+      "sku": "JD-0097",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Auskarai „Švelnus švytėjimas“",
+      "slug": "auskarai-svelnus-svytejimas-jd-0097",
+      "short_description_lt": "Apvalūs auskarai su kreminės spalvos centru. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Auskarai „Švelnus švytėjimas“. Apvalų kreminės spalvos centrą supa lygus šilto atspalvio apvadas. Dalį jo paviršiaus puošia netaisyklinga reljefinė tekstūra, suteikianti auskarams subtilaus kontrasto.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Aprašykite pageidaujamus matmenis ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "auskarai",
+      "source_folder": "auskarai",
+      "is_ring": false,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Auskarai „Švelnus švytėjimas“ | Juvelyrinis darbas",
+        "description": "Apvalūs auskarai „Švelnus švytėjimas“ su kreminės spalvos centru ir faktūriniu apvadu. Peržiūrėkite modelį ir pateikite užklausą Vilniuje.",
+        "focus": "apvalūs auskarai"
+      },
+      "images": [
+        {
+          "id": "76ec9f77-836c-5093-ab69-0e36b47b4d48",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/auskarai/SAM_8920.JPG",
+          "source_sha256": "409bba9d92b5d04d5f01aab69d60a2a22d49eab9d4909a16dac0c3938311b140",
+          "webp": "project-files/catalog-import/webp/auskarai/auskarai-svelnus-svytejimas-jd-0097.webp",
+          "webp_sha256": "841a2ff09fc6fbd155abdc9ad750756376bd57c719eb9475c7844ef34748fdab",
+          "alt_lt": "Auskarai „Švelnus švytėjimas“ – apvalūs auskarai su kreminės spalvos centru",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 49566
+        }
+      ]
+    },
+    {
+      "id": "85fce27b-fdd6-5f4b-898c-1b5dfee1b193",
+      "sku": "JD-0098",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Pakabukas „Žaliasis kryželis“",
+      "slug": "pakabukas-zaliasis-kryzelis-jd-0098",
+      "short_description_lt": "Dekoratyvus kryželio formos pakabukas su žaliais akcentais. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Pakabukas „Žaliasis kryželis“. Kryželio formą išryškina išplatėjantys galai ir smulkus ažūrinis ornamentas. Keturis žalius akcentus jungia šviesus centrinis akcentas, o šiltesnis kraštų atspalvis kontrastuoja su šviesesne priekine dalimi.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Aprašykite pageidaujamus matmenis ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "pakabukai",
+      "source_folder": "pakabukai",
+      "is_ring": false,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Pakabukas „Žaliasis kryželis“ | Juvelyrinis darbas",
+        "description": "Pakabukas „Žaliasis kryželis“ su ažūriniu ornamentu ir žaliais akcentais. Apžiūrėkite abu to paties modelio vaizdus ir kreipkitės Vilniuje.",
+        "focus": "pakabukas kryželis"
+      },
+      "images": [
+        {
+          "id": "9651ceeb-4eb5-5742-93c5-fdad70bdc75a",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/pakabukai/SAM_1359.JPG",
+          "source_sha256": "38badd6bb8394e02255661a9af315d7c8116bffbe67c57d329246ae32996af78",
+          "webp": "project-files/catalog-import/webp/pakabukai/pakabukas-zaliasis-kryzelis-jd-0098.webp",
+          "webp_sha256": "406427d0e7b037c2801d46fb3114480dbfb432e160fa4286337fd6d4a6090439",
+          "alt_lt": "Pakabukas „Žaliasis kryželis“ – dekoratyvus kryželio formos pakabukas su žaliais akcentais",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 97630
+        },
+        {
+          "id": "84ce7ba1-117c-5805-a426-fa45ea73b6cc",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/pakabukai/SAM_1372.JPG",
+          "source_sha256": "c1f8e45a94180ca41eb7669bad9e824e249c8278e7fb3bea7d9383e6229136f9",
+          "webp": "project-files/catalog-import/webp/pakabukai/pakabukas-zaliasis-kryzelis-jd-0098-galerija.webp",
+          "webp_sha256": "1569b97324cdb29421da41d282231852b97a744c593043970fc8815a8d4a8f8d",
+          "alt_lt": "Pakabukas „Žaliasis kryželis“ – dekoratyvus kryželio formos pakabukas su žaliais akcentais (kitas vaizdas)",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 86234
+        }
+      ]
+    },
+    {
+      "id": "20cfbb24-7bb7-5928-b24f-56dd5a853f46",
+      "sku": "JD-0099",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Sužadėtuvių žiedas „Šviesos tiltas“",
+      "slug": "suzadetuviu-ziedas-sviesos-tiltas-jd-0099",
+      "short_description_lt": "Atviras dviejų linijų siluetas su skaidriu akcentu. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Sužadėtuvių žiedas „Šviesos tiltas“. Dvi plačios, švelniai lenktos linijos sudaro atvirą žiedo viršaus kompoziciją. Tarp jų įkomponuotas nedidelis apvalus skaidrus akcentas, o kampuoti perėjimai į lankelį pabrėžia aiškią formą.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "suzadetuviu-ziedai",
+      "source_folder": "suzadietuviu-ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Sužadėtuvių žiedas „Šviesos tiltas“ | Juvelyrinis darbas",
+        "description": "Sužadėtuvių žiedas „Šviesos tiltas“ su atviru dviejų linijų siluetu ir skaidriu akcentu. Aptarkite norimą dydį ir individualų užsakymą Vilniuje.",
+        "focus": "sužadėtuvių žiedas su skaidriu akcentu"
+      },
+      "images": [
+        {
+          "id": "b6723084-2033-58fc-a131-b04c3adfedfc",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/suzadietuviu-ziedai/SAM_1291.JPG",
+          "source_sha256": "a4c59e0970c325380025d94c480634ecf053c217b5402ab151b742a15d2e86e8",
+          "webp": "project-files/catalog-import/webp/suzadetuviu-ziedai/suzadetuviu-ziedas-sviesos-tiltas-jd-0099.webp",
+          "webp_sha256": "e14f525703d1741f373114b2c30d64bf0bedd57470d6e2cd5db4db11cfa97dec",
+          "alt_lt": "Sužadėtuvių žiedas „Šviesos tiltas“ – atviras dviejų linijų siluetas su skaidriu akcentu",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 44762
+        }
+      ]
+    },
+    {
+      "id": "35965fe9-9968-5e00-ac4d-98854c5b92a2",
+      "sku": "JD-0100",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Žiedas „Mėlynas žvilgsnis“",
+      "slug": "ziedas-melynas-zvilgsnis-jd-0100",
+      "short_description_lt": "Mėlynas apvalus akcentas ir du maži šviesūs akcentai. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Žiedas „Mėlynas žvilgsnis“. Asimetrišką šviesesnę viršutinę dalį puošia apvalus mėlynas akcentas ir greta išdėstyti du mažesni šviesūs akcentai. Platesnis šilto atspalvio lankelis ir kampuoti šonai suteikia modeliui geometrinio aiškumo.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "ziedai",
+      "source_folder": "ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Žiedas „Mėlynas žvilgsnis“ | Juvelyrinis darbas",
+        "description": "Žiedas „Mėlynas žvilgsnis“ su mėlynu centru, dviem šviesiais akcentais ir kampuotais šonais. Peržiūrėkite modelį ir kreipkitės į juvelyrą Vilniuje.",
+        "focus": "žiedas su mėlynu akcentu"
+      },
+      "images": [
+        {
+          "id": "2da1caad-14ce-54f2-b334-1b0f5c727f77",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_1837.JPG",
+          "source_sha256": "e63d1fc796d6dab5c6a6d43d210b2a66981f7316594de9b3f4353d515cdc6975",
+          "webp": "project-files/catalog-import/webp/ziedai/ziedas-melynas-zvilgsnis-jd-0100.webp",
+          "webp_sha256": "135983372613a641b96096f4eae8d268fe3f22d733d2ac7e103555029175b024",
+          "alt_lt": "Žiedas „Mėlynas žvilgsnis“ – mėlynas apvalus akcentas ir du maži šviesūs akcentai",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 53310
+        }
+      ]
+    },
+    {
+      "id": "056ab329-77d7-52de-a7ee-aa2637ef18f3",
+      "sku": "JD-0101",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Žiedas „Mažos pėdutės“",
+      "slug": "ziedas-mazos-pedutes-jd-0101",
+      "short_description_lt": "Dviejų mažų pėdučių motyvas. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Žiedas „Mažos pėdutės“. Žiedo viršų sudaro dvi viena į kitą pasuktos mažų pėdučių formos. Lygus paviršius, suapvalinti kontūrai ir tarp motyvų paliktas tarpelis išlaiko lengvą, atpažįstamą kompoziciją.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "ziedai",
+      "source_folder": "ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Žiedas „Mažos pėdutės“ | Juvelyrinis darbas",
+        "description": "Žiedas „Mažos pėdutės“ su dviejų pėdučių motyvu ir lygiu šilto atspalvio lankeliu. Aptarkite norimą dydį bei individualų užsakymą Vilniuje.",
+        "focus": "žiedas su pėdutėmis"
+      },
+      "images": [
+        {
+          "id": "d1af12df-9566-5bbf-85a5-703fd28447dc",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_8924.JPG",
+          "source_sha256": "70eb7aecef25401489d424f54ab12b612c4d58b287c59b7c6b9d0a8e47fe9cdd",
+          "webp": "project-files/catalog-import/webp/ziedai/ziedas-mazos-pedutes-jd-0101.webp",
+          "webp_sha256": "904f125b5916c1cccc81d9e6e0505e41cd389006fc69f577546810a9cf302df0",
+          "alt_lt": "Žiedas „Mažos pėdutės“ – dviejų mažų pėdučių motyvas",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 53898
+        }
+      ]
+    },
+    {
+      "id": "c3b398e5-f189-527a-948a-b47ea348ad61",
+      "sku": "JD-0102",
+      "type": "simple",
+      "status": "draft",
+      "title_lt": "Žiedas „Kreminė šviesa“",
+      "slug": "ziedas-kremine-sviesa-jd-0102",
+      "short_description_lt": "Apvalus kreminės spalvos centras reljefiniame įrėminime. Dėl dydžio ir individualaus užsakymo kviečiame pateikti užklausą.",
+      "description_lt": "<p>Žiedas „Kreminė šviesa“. Apvalus išgaubtas kreminės spalvos centras iškyla virš suapvalinto įrėminimo. Netaisyklinga jo paviršiaus faktūra dera su lygiu šilto atspalvio lankeliu ir pabrėžia švelnią centrinę formą.</p><p>Medžiagą, tikslius matmenis, kainą ir galimybę pagaminti pasirinktą modelį patikslinsime atsakydami į jūsų užklausą. Nuotrauka pristato modelio išvaizdą.</p><p>Nurodykite pageidaujamą žiedo dydį ir jums svarbius pakeitimus. Individualaus gaminio detales aptarsite su juvelyru Vilniuje.</p><p><a href=\"/paslaugos/individuali-gamyba/\">Daugiau apie individualią papuošalų gamybą</a>.</p>",
+      "category": "ziedai",
+      "source_folder": "ziedai",
+      "is_ring": true,
+      "is_pair": false,
+      "regular_price": null,
+      "price_is_example": false,
+      "availability": "unconfirmed",
+      "confirmed_specs": {
+        "material": null,
+        "fineness": null,
+        "gold_color": null,
+        "weight_g": null,
+        "ring_size_mm": null,
+        "stone_type": null,
+        "stone_weight_ct": null,
+        "stone_color": null,
+        "stone_clarity": null,
+        "certificate": null
+      },
+      "custom_request_enabled": true,
+      "review_status": "owner_authorized_local_publication",
+      "review_notes": [],
+      "seo": {
+        "title": "Žiedas „Kreminė šviesa“ | Juvelyrinis darbas",
+        "description": "Žiedas „Kreminė šviesa“ su apvaliu kreminės spalvos centru ir reljefiniu įrėminimu. Peržiūrėkite dizainą ir pateikite užklausą juvelyrui Vilniuje.",
+        "focus": "žiedas su apvaliu šviesiu centru"
+      },
+      "images": [
+        {
+          "id": "e0b0f66d-0620-572b-8d96-248aab957ec1",
+          "source": "/Users/vitalijvirsulo/Documents/MB Vivikiwi/01-Svetainiu kurimas/Juvelyrinis darbas/assets/images/new products/2026.12.09/ziedai/SAM_8932.JPG",
+          "source_sha256": "354691c558e349ff145f85bc664be4a2466174cec87e29c51457b2c460334213",
+          "webp": "project-files/catalog-import/webp/ziedai/ziedas-kremine-sviesa-jd-0102.webp",
+          "webp_sha256": "898c60c8c0c64801a75859f314f7dbcfeef489386b4700e8d4e89dd8517bd381",
+          "alt_lt": "Žiedas „Kreminė šviesa“ – apvalus kreminės spalvos centras reljefiniame įrėminime",
+          "width": 1120,
+          "height": 1400,
+          "quality": 92,
+          "webp_bytes": 40308
+        }
+      ]
+    }
+  ]
+}

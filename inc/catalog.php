@@ -83,7 +83,7 @@ function jd_catalog_stock_badge() {
     if ( ! in_array( $stock, array( 'instock', 'outofstock' ), true ) ) { return; }
     $single = doing_action( 'woocommerce_single_product_summary' );
     $label = 'instock' === $stock ? ( $single ? 'Turime vietoje' : 'Turime' ) : 'Užsakoma';
-    echo '<span class="jd-stock-badge jd-stock-badge--' . esc_attr( $stock ) . '">' . esc_html( $label ) . '</span>';
+    echo '<span class="jd-stock-badge jd-stock-badge--' . esc_attr( $stock ) . '">' . esc_html( jd_t( $label ) ) . '</span>';
 }
 add_action( 'woocommerce_before_shop_loop_item_title', 'jd_catalog_stock_badge', 12 );
 add_action( 'woocommerce_single_product_summary', 'jd_catalog_stock_badge', 21 );
@@ -97,10 +97,10 @@ add_action( 'woocommerce_single_product_summary', function () {
     if ( ! jd_is_catalog_product( $product ) ) {
         return;
     }
-    echo '<p class="jd-model-code">Modelis: ' . esc_html( $product->get_sku() ) . '</p>';
-    echo '<button type="button" class="button jd-inquiry-add" data-product-id="' . esc_attr( $product->get_id() ) . '">Pateikti užklausą</button><p class="jd-inquiry-inline-status" role="status"></p>';
+    echo '<p class="jd-model-code">' . esc_html( jd_t( 'Modelis:' ) ) . ' ' . esc_html( $product->get_sku() ) . '</p>';
+    echo '<button type="button" class="button jd-inquiry-add" data-product-id="' . esc_attr( $product->get_id() ) . '">' . esc_html( jd_t( 'Pateikti užklausą' ) ) . '</button><p class="jd-inquiry-inline-status" role="status"></p>';
     if ( 'yes' === $product->get_meta( '_jd_custom_request' ) ) {
-        echo '<button type="button" class="button jd-preferences-open" aria-haspopup="dialog" aria-controls="jd-preferences-dialog">Užsakyti individualiai</button>';
+        echo '<button type="button" class="button jd-preferences-open" aria-haspopup="dialog" aria-controls="jd-preferences-dialog">' . esc_html( jd_t( 'Užsakyti individualiai' ) ) . '</button>';
     }
 }, 31 );
 
@@ -109,7 +109,7 @@ add_action( 'woocommerce_after_single_product_summary', function () {
     if ( ! jd_is_catalog_product( $product ) || 'yes' !== $product->get_meta( '_jd_custom_request' ) ) {
         return;
     }
-    echo '<dialog id="jd-preferences-dialog" class="jd-custom-request" aria-labelledby="jd-preferences-title"><button type="button" class="jd-preferences-close" aria-label="Uždaryti">×</button><h2 id="jd-preferences-title">Jūsų pageidavimai</h2><p>Aprašykite savo pageidavimus. Galimybes, tikslius parametrus ir kainą patikslinsime atsakydami į užklausą.</p><form class="jd-preferences" data-product-id="' . esc_attr( $product->get_id() ) . '"><div class="jd-preferences-grid">';
+    echo jd_t( '<dialog id="jd-preferences-dialog" class="jd-custom-request" aria-labelledby="jd-preferences-title"><button type="button" class="jd-preferences-close" aria-label="Uždaryti">×</button><h2 id="jd-preferences-title">Jūsų pageidavimai</h2><p>Aprašykite savo pageidavimus. Galimybes, tikslius parametrus ir kainą patikslinsime atsakydami į užklausą.</p><form class="jd-preferences" data-product-id="' . esc_attr( $product->get_id() ) . '"><div class="jd-preferences-grid">' );
     jd_render_preference_inputs( $product );
-    echo '</div><button type="submit" class="button">Tęsti užklausą</button><p role="status" class="jd-inquiry-inline-status"></p></form></dialog>';
+    echo jd_t( '</div><button type="submit" class="button">Tęsti užklausą</button><p role="status" class="jd-inquiry-inline-status"></p></form></dialog>' );
 }, 8 );

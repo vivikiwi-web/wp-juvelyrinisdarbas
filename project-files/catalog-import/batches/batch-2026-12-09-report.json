@@ -1,0 +1,159 @@
+{
+  "batch": "batch-2026-12-09",
+  "products": [
+    {
+      "id": 1716,
+      "sku": "JD-0097",
+      "title": "Auskarai „Švelnus švytėjimas“",
+      "image_id": "1715",
+      "gallery_image_ids": [],
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-svelnus-svytejimas-jd-0097/",
+      "http_status": 200,
+      "seo_title": "Auskarai „Švelnus švytėjimas“ | Juvelyrinis darbas",
+      "meta_description": "Apvalūs auskarai „Švelnus švytėjimas“ su kreminės spalvos centru ir faktūriniu apvadu. Peržiūrėkite modelį ir pateikite užklausą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/auskarai-svelnus-svytejimas-jd-0097/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1714,
+      "sku": "JD-0098",
+      "title": "Pakabukas „Žaliasis kryželis“",
+      "image_id": "1712",
+      "gallery_image_ids": [
+        1713
+      ],
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-zaliasis-kryzelis-jd-0098/",
+      "http_status": 200,
+      "seo_title": "Pakabukas „Žaliasis kryželis“ | Juvelyrinis darbas",
+      "meta_description": "Pakabukas „Žaliasis kryželis“ su ažūriniu ornamentu ir žaliais akcentais. Apžiūrėkite abu to paties modelio vaizdus ir kreipkitės Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/pakabukas-zaliasis-kryzelis-jd-0098/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1718,
+      "sku": "JD-0099",
+      "title": "Sužadėtuvių žiedas „Šviesos tiltas“",
+      "image_id": "1717",
+      "gallery_image_ids": [],
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-tiltas-jd-0099/",
+      "http_status": 200,
+      "seo_title": "Sužadėtuvių žiedas „Šviesos tiltas“ | Juvelyrinis darbas",
+      "meta_description": "Sužadėtuvių žiedas „Šviesos tiltas“ su atviru dviejų linijų siluetu ir skaidriu akcentu. Aptarkite norimą dydį ir individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-tiltas-jd-0099/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1720,
+      "sku": "JD-0100",
+      "title": "Žiedas „Mėlynas žvilgsnis“",
+      "image_id": "1719",
+      "gallery_image_ids": [],
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-melynas-zvilgsnis-jd-0100/",
+      "http_status": 200,
+      "seo_title": "Žiedas „Mėlynas žvilgsnis“ | Juvelyrinis darbas",
+      "meta_description": "Žiedas „Mėlynas žvilgsnis“ su mėlynu centru, dviem šviesiais akcentais ir kampuotais šonais. Peržiūrėkite modelį ir kreipkitės į juvelyrą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/ziedas-melynas-zvilgsnis-jd-0100/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1722,
+      "sku": "JD-0101",
+      "title": "Žiedas „Mažos pėdutės“",
+      "image_id": "1721",
+      "gallery_image_ids": [],
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-mazos-pedutes-jd-0101/",
+      "http_status": 200,
+      "seo_title": "Žiedas „Mažos pėdutės“ | Juvelyrinis darbas",
+      "meta_description": "Žiedas „Mažos pėdutės“ su dviejų pėdučių motyvu ir lygiu šilto atspalvio lankeliu. Aptarkite norimą dydį bei individualų užsakymą Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/ziedas-mazos-pedutes-jd-0101/",
+      "h1_count": 1,
+      "image_http_status": 200
+    },
+    {
+      "id": 1724,
+      "sku": "JD-0102",
+      "title": "Žiedas „Kreminė šviesa“",
+      "image_id": "1723",
+      "gallery_image_ids": [],
+      "url": "http://juvelyrinisdarbas.local/produktas/ziedas-kremine-sviesa-jd-0102/",
+      "http_status": 200,
+      "seo_title": "Žiedas „Kreminė šviesa“ | Juvelyrinis darbas",
+      "meta_description": "Žiedas „Kreminė šviesa“ su apvaliu kreminės spalvos centru ir reljefiniu įrėminimu. Peržiūrėkite dizainą ir pateikite užklausą juvelyrui Vilniuje.",
+      "canonical": "http://juvelyrinisdarbas.local/produktas/ziedas-kremine-sviesa-jd-0102/",
+      "h1_count": 1,
+      "image_http_status": 200
+    }
+  ],
+  "created_products": [
+    1716,
+    1714,
+    1718,
+    1720,
+    1722,
+    1724
+  ],
+  "created_attachments": [
+    1715,
+    1712,
+    1713,
+    1717,
+    1719,
+    1721,
+    1723
+  ],
+  "published_new": 6,
+  "published_total": 102,
+  "existing_products_unchanged": 142,
+  "repeat_import": {
+    "mode": "apply",
+    "created_products": [],
+    "created_attachments": [],
+    "created_terms": [],
+    "items": [
+      {
+        "sku": "JD-0097",
+        "action": "skip_existing",
+        "product_id": 1716,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/auskarai-svelnus-svytejimas-jd-0097/?preview=true"
+      },
+      {
+        "sku": "JD-0098",
+        "action": "skip_existing",
+        "product_id": 1714,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/pakabukas-zaliasis-kryzelis-jd-0098/?preview=true"
+      },
+      {
+        "sku": "JD-0099",
+        "action": "skip_existing",
+        "product_id": 1718,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesos-tiltas-jd-0099/?preview=true"
+      },
+      {
+        "sku": "JD-0100",
+        "action": "skip_existing",
+        "product_id": 1720,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/ziedas-melynas-zvilgsnis-jd-0100/?preview=true"
+      },
+      {
+        "sku": "JD-0101",
+        "action": "skip_existing",
+        "product_id": 1722,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/ziedas-mazos-pedutes-jd-0101/?preview=true"
+      },
+      {
+        "sku": "JD-0102",
+        "action": "skip_existing",
+        "product_id": 1724,
+        "preview_url": "http://juvelyrinisdarbas.local/produktas/ziedas-kremine-sviesa-jd-0102/?preview=true"
+      }
+    ],
+    "errors": []
+  },
+  "all_new_urls_in_sitemap": true,
+  "webp_total_bytes": 425708,
+  "confirmed_owner_updates": []
+}

@@ -1,0 +1,92 @@
+{
+  "trashed": {
+    "1389": {
+      "sku": "JD-0032",
+      "name": "Sužadėtuvių žiedas „Viltis“"
+    },
+    "1429": {
+      "sku": "JD-0056",
+      "name": "Pakabukas „Globa“"
+    },
+    "1375": {
+      "sku": "JD-0025",
+      "name": "Vestuviniai žiedai „Atžala“"
+    },
+    "1345": {
+      "sku": "JD-0010",
+      "name": "Vestuviniai žiedai „Ramybė“"
+    },
+    "1343": {
+      "sku": "JD-0009",
+      "name": "Vestuvinis žiedas „Dvilypis“"
+    },
+    "1403": {
+      "sku": "JD-0040",
+      "name": "Sužadėtuvių žiedas „Šviesa“"
+    },
+    "1431": {
+      "sku": "JD-0057",
+      "name": "Auskarai „Tinklelis“"
+    }
+  },
+  "previous_urls": {
+    "1389": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-viltis-jd-0032/",
+    "1429": "http://juvelyrinisdarbas.local/produktas/pakabukas-globa-jd-0056/",
+    "1375": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-atzala-jd-0025/",
+    "1345": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-ramybe-jd-0010/",
+    "1343": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-dvilypis-jd-0009/",
+    "1403": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesa-jd-0040/",
+    "1431": "http://juvelyrinisdarbas.local/produktas/auskarai-tinklelis-jd-0057/"
+  },
+  "published_before": 102,
+  "published_after": 95,
+  "other_products_unchanged": 141,
+  "media_preserved": [
+    1388,
+    1428,
+    1374,
+    1344,
+    1342,
+    1402,
+    1430
+  ],
+  "recovery": "WooCommerce → Products → Trash → Restore. Images and metadata retained. WordPress may automatically empty old trash according to EMPTY_TRASH_DAYS=30",
+  "http_checks": [
+    {
+      "id": 1389,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-viltis-jd-0032/",
+      "status": 404
+    },
+    {
+      "id": 1429,
+      "url": "http://juvelyrinisdarbas.local/produktas/pakabukas-globa-jd-0056/",
+      "status": 404
+    },
+    {
+      "id": 1375,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-atzala-jd-0025/",
+      "status": 404
+    },
+    {
+      "id": 1345,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuviniai-ziedai-ramybe-jd-0010/",
+      "status": 404
+    },
+    {
+      "id": 1343,
+      "url": "http://juvelyrinisdarbas.local/produktas/vestuvinis-ziedas-dvilypis-jd-0009/",
+      "status": 404
+    },
+    {
+      "id": 1403,
+      "url": "http://juvelyrinisdarbas.local/produktas/suzadetuviu-ziedas-sviesa-jd-0040/",
+      "status": 404
+    },
+    {
+      "id": 1431,
+      "url": "http://juvelyrinisdarbas.local/produktas/auskarai-tinklelis-jd-0057/",
+      "status": 404
+    }
+  ],
+  "absent_from_sitemap": true
+}

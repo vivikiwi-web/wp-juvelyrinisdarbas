@@ -5,6 +5,9 @@ defined( 'ABSPATH' ) || exit;
 function jd_content_source_page_ids() {
     $options = get_option( 'nm_theme_options', array() );
     $ids = array( (int) ( $options['shop_page_id'] ?? 0 ), (int) get_option( 'jd_home_reviews_page_id' ) );
+    foreach ( $ids as $id ) {
+        foreach ( array( 'lt', 'ru' ) as $lang ) { $ids[] = (int) apply_filters( 'wpml_object_id', $id, 'page', false, $lang ); }
+    }
     $public = array( (int) get_option( 'page_on_front' ), (int) get_option( 'woocommerce_shop_page_id' ) );
     return array_values( array_filter( array_unique( $ids ), function ( $id ) use ( $public ) {
         return $id > 0 && ! in_array( $id, $public, true ) && 'page' === get_post_type( $id );

@@ -3,7 +3,17 @@ defined( 'ABSPATH' ) || exit;
 
 /** Shared category priority for Savoy navigation and the default product grid. */
 function jd_catalog_category_priority() {
-    return array( 'vestuviniai-ziedai', 'suzadetuviu-ziedai', 'ziedai', 'juvelyriniai-dirbiniai' );
+    $slugs = array( 'vestuviniai-ziedai', 'suzadetuviu-ziedai', 'ziedai', 'juvelyriniai-dirbiniai' );
+    if ( jd_language() !== 'ru' ) { return $slugs; }
+    static $translated;
+    if ( isset( $translated ) ) { return $translated; }
+    $translated = array_map( function( $slug ) {
+        $term = get_term_by( 'slug', $slug, 'product_cat' );
+        if ( ! $term ) { return $slug; }
+        $current = get_term( jd_language_id( $term->term_id, 'product_cat' ), 'product_cat' );
+        return $current && ! is_wp_error( $current ) ? $current->slug : $slug;
+    }, $slugs );
+    return $translated;
 }
 
 function jd_category_priority_sql( $column ) {

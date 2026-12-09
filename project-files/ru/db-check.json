@@ -1,0 +1,1100 @@
+{
+    "counts": {
+        "page": 13,
+        "wpcf7_contact_form": 1,
+        "product": 95,
+        "post": 16
+    },
+    "urls": [
+        {
+            "source_id": 10,
+            "id": 1744,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/",
+            "title": "Главная",
+            "source_page": false
+        },
+        {
+            "source_id": 21,
+            "id": 1746,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/izbrannoe/",
+            "title": "Избранное",
+            "source_page": false
+        },
+        {
+            "source_id": 358,
+            "id": 1748,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/o-nas/",
+            "title": "О нас",
+            "source_page": false
+        },
+        {
+            "source_id": 544,
+            "id": 1739,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/kontakty/",
+            "title": "Контакты",
+            "source_page": false
+        },
+        {
+            "source_id": 757,
+            "id": 1754,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/glavnaya-kontent/",
+            "title": "Содержимое главной",
+            "source_page": true
+        },
+        {
+            "source_id": 758,
+            "id": 1762,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/sovety/",
+            "title": "Советы",
+            "source_page": false
+        },
+        {
+            "source_id": 1294,
+            "id": 1765,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-garmoniya-jd-0001/",
+            "title": "Обручальные кольца «Гармония»",
+            "source_page": false
+        },
+        {
+            "source_id": 1296,
+            "id": 1767,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-rassvet-jd-0033/",
+            "title": "Помолвочное кольцо «Рассвет»",
+            "source_page": false
+        },
+        {
+            "source_id": 1298,
+            "id": 1769,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-volna-jd-0041/",
+            "title": "Кольцо «Волна»",
+            "source_page": false
+        },
+        {
+            "source_id": 1300,
+            "id": 1771,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-polumesyats-jd-0052/",
+            "title": "Серьги «Полумесяц»",
+            "source_page": false
+        },
+        {
+            "source_id": 1302,
+            "id": 1773,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-bukva-a-jd-0054/",
+            "title": "Подвеска «Буква A»",
+            "source_page": false
+        },
+        {
+            "source_id": 1329,
+            "id": 1775,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-tropy-jd-0002/",
+            "title": "Обручальные кольца «Тропы»",
+            "source_page": false
+        },
+        {
+            "source_id": 1331,
+            "id": 1777,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-pyat-luchey-jd-0003/",
+            "title": "Обручальное кольцо «Пять лучей»",
+            "source_page": false
+        },
+        {
+            "source_id": 1333,
+            "id": 1779,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-techenie-jd-0004/",
+            "title": "Обручальные кольца «Течение»",
+            "source_page": false
+        },
+        {
+            "source_id": 1335,
+            "id": 1781,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-les-jd-0005/",
+            "title": "Обручальное кольцо «Лес»",
+            "source_page": false
+        },
+        {
+            "source_id": 1337,
+            "id": 1783,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-listva-jd-0006/",
+            "title": "Обручальное кольцо «Листва»",
+            "source_page": false
+        },
+        {
+            "source_id": 1339,
+            "id": 1785,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-sozvuchie-jd-0007/",
+            "title": "Обручальные кольца «Созвучие»",
+            "source_page": false
+        },
+        {
+            "source_id": 1341,
+            "id": 1787,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-paralleli-jd-0008/",
+            "title": "Обручальные кольца «Параллели»",
+            "source_page": false
+        },
+        {
+            "source_id": 1347,
+            "id": 1789,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-siyanie-jd-0011/",
+            "title": "Обручальное кольцо «Сияние»",
+            "source_page": false
+        },
+        {
+            "source_id": 1349,
+            "id": 1791,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-edinstvo-jd-0012/",
+            "title": "Обручальные кольца «Единство»",
+            "source_page": false
+        },
+        {
+            "source_id": 1351,
+            "id": 1793,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-blizost-jd-0013/",
+            "title": "Обручальные кольца «Близость»",
+            "source_page": false
+        },
+        {
+            "source_id": 1353,
+            "id": 1795,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-krona-jd-0014/",
+            "title": "Обручальные кольца «Крона»",
+            "source_page": false
+        },
+        {
+            "source_id": 1355,
+            "id": 1797,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-grani-jd-0015/",
+            "title": "Обручальные кольца «Грани»",
+            "source_page": false
+        },
+        {
+            "source_id": 1357,
+            "id": 1799,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-soglasie-jd-0016/",
+            "title": "Обручальные кольца «Согласие»",
+            "source_page": false
+        },
+        {
+            "source_id": 1359,
+            "id": 1801,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-blesk-jd-0017/",
+            "title": "Обручальное кольцо «Блеск»",
+            "source_page": false
+        },
+        {
+            "source_id": 1361,
+            "id": 1803,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-mozaika-jd-0018/",
+            "title": "Обручальные кольца «Мозаика»",
+            "source_page": false
+        },
+        {
+            "source_id": 1363,
+            "id": 1805,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-kvadrat-jd-0019/",
+            "title": "Обручальное кольцо «Квадрат»",
+            "source_page": false
+        },
+        {
+            "source_id": 1365,
+            "id": 1807,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-gorizont-jd-0020/",
+            "title": "Обручальное кольцо «Горизонт»",
+            "source_page": false
+        },
+        {
+            "source_id": 1367,
+            "id": 1809,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-polosa-jd-0021/",
+            "title": "Обручальное кольцо «Полоса»",
+            "source_page": false
+        },
+        {
+            "source_id": 1369,
+            "id": 1811,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-diagonal-jd-0022/",
+            "title": "Обручальное кольцо «Диагональ»",
+            "source_page": false
+        },
+        {
+            "source_id": 1371,
+            "id": 1813,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-trilogiya-jd-0023/",
+            "title": "Обручальное кольцо «Трилогия»",
+            "source_page": false
+        },
+        {
+            "source_id": 1373,
+            "id": 1815,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-duet-jd-0024/",
+            "title": "Обручальные кольца «Дуэт»",
+            "source_page": false
+        },
+        {
+            "source_id": 1377,
+            "id": 1817,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-tri-mgnoveniya-jd-0026/",
+            "title": "Обручальные кольца «Три мгновения»",
+            "source_page": false
+        },
+        {
+            "source_id": 1379,
+            "id": 1819,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-obeschanie-jd-0027/",
+            "title": "Обручальные кольца «Обещание»",
+            "source_page": false
+        },
+        {
+            "source_id": 1381,
+            "id": 1821,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-vechnost-jd-0028/",
+            "title": "Обручальные кольца «Вечность»",
+            "source_page": false
+        },
+        {
+            "source_id": 1383,
+            "id": 1823,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-soedinenie-jd-0029/",
+            "title": "Обручальное кольцо «Соединение»",
+            "source_page": false
+        },
+        {
+            "source_id": 1385,
+            "id": 1825,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-sozvuchnost-jd-0030/",
+            "title": "Обручальные кольца «Созвучность»",
+            "source_page": false
+        },
+        {
+            "source_id": 1387,
+            "id": 1827,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-tri-puti-jd-0031/",
+            "title": "Обручальные кольца «Три пути»",
+            "source_page": false
+        },
+        {
+            "source_id": 1391,
+            "id": 1829,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-sozvezdie-jd-0034/",
+            "title": "Помолвочное кольцо «Созвездие»",
+            "source_page": false
+        },
+        {
+            "source_id": 1393,
+            "id": 1831,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-mgnovenie-jd-0035/",
+            "title": "Помолвочное кольцо «Мгновение»",
+            "source_page": false
+        },
+        {
+            "source_id": 1395,
+            "id": 1833,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-obyatie-jd-0036/",
+            "title": "Помолвочное кольцо «Объятие»",
+            "source_page": false
+        },
+        {
+            "source_id": 1397,
+            "id": 1835,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-vesna-jd-0037/",
+            "title": "Помолвочное кольцо «Весна»",
+            "source_page": false
+        },
+        {
+            "source_id": 1399,
+            "id": 1837,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-sad-jd-0038/",
+            "title": "Помолвочное кольцо «Сад»",
+            "source_page": false
+        },
+        {
+            "source_id": 1401,
+            "id": 1839,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-lepestok-jd-0039/",
+            "title": "Помолвочное кольцо «Лепесток»",
+            "source_page": false
+        },
+        {
+            "source_id": 1405,
+            "id": 1841,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-kaplya-jd-0042/",
+            "title": "Кольцо «Капля»",
+            "source_page": false
+        },
+        {
+            "source_id": 1407,
+            "id": 1843,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-vzglyad-jd-0043/",
+            "title": "Кольцо «Взгляд»",
+            "source_page": false
+        },
+        {
+            "source_id": 1409,
+            "id": 1845,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-laguna-jd-0044/",
+            "title": "Кольцо «Лагуна»",
+            "source_page": false
+        },
+        {
+            "source_id": 1411,
+            "id": 1847,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-vetochka-jd-0045/",
+            "title": "Кольцо «Веточка»",
+            "source_page": false
+        },
+        {
+            "source_id": 1413,
+            "id": 1849,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-trio-jd-0046/",
+            "title": "Кольцо «Трио»",
+            "source_page": false
+        },
+        {
+            "source_id": 1415,
+            "id": 1851,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-lev-jd-0047/",
+            "title": "Кольцо «Лев»",
+            "source_page": false
+        },
+        {
+            "source_id": 1417,
+            "id": 1853,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-mechta-jd-0048/",
+            "title": "Кольцо «Мечта»",
+            "source_page": false
+        },
+        {
+            "source_id": 1419,
+            "id": 1855,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-prizma-jd-0049/",
+            "title": "Кольцо «Призма»",
+            "source_page": false
+        },
+        {
+            "source_id": 1421,
+            "id": 1857,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-iskra-jd-0050/",
+            "title": "Кольцо «Искра»",
+            "source_page": false
+        },
+        {
+            "source_id": 1423,
+            "id": 1859,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-slovo-jd-0051/",
+            "title": "Кольцо «Слово»",
+            "source_page": false
+        },
+        {
+            "source_id": 1425,
+            "id": 1861,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-pletenie-jd-0053/",
+            "title": "Серьги «Плетение»",
+            "source_page": false
+        },
+        {
+            "source_id": 1427,
+            "id": 1863,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-ritm-jd-0055/",
+            "title": "Серьги «Ритм»",
+            "source_page": false
+        },
+        {
+            "source_id": 1433,
+            "id": 1865,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-nefertiti-jd-0058/",
+            "title": "Подвеска «Нефертити»",
+            "source_page": false
+        },
+        {
+            "source_id": 1435,
+            "id": 1867,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-bukva-v-jd-0059/",
+            "title": "Подвеска «Буква V»",
+            "source_page": false
+        },
+        {
+            "source_id": 1437,
+            "id": 1869,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-vechernee-siyanie-jd-0060/",
+            "title": "Серьги «Вечернее сияние»",
+            "source_page": false
+        },
+        {
+            "source_id": 1439,
+            "id": 1871,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-yagoda-jd-0061/",
+            "title": "Серьги «Ягода»",
+            "source_page": false
+        },
+        {
+            "source_id": 1441,
+            "id": 1873,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/imennye-podveski-imya-jd-0062/",
+            "title": "Именные подвески «Имя»",
+            "source_page": false
+        },
+        {
+            "source_id": 1443,
+            "id": 1875,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-svyaz-jd-0063/",
+            "title": "Подвеска «Связь»",
+            "source_page": false
+        },
+        {
+            "source_id": 1445,
+            "id": 1877,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-svod-jd-0064/",
+            "title": "Серьги «Свод»",
+            "source_page": false
+        },
+        {
+            "source_id": 1564,
+            "id": 1879,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-nochnye-kapli-jd-0065/",
+            "title": "Серьги «Ночные капли»",
+            "source_page": false
+        },
+        {
+            "source_id": 1566,
+            "id": 1882,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-solnechnyy-krug-jd-0067/",
+            "title": "Подвеска «Солнечный круг»",
+            "source_page": false
+        },
+        {
+            "source_id": 1568,
+            "id": 1884,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-polosa-luchey-jd-0073/",
+            "title": "Помолвочное кольцо «Полоса лучей»",
+            "source_page": false
+        },
+        {
+            "source_id": 1570,
+            "id": 1886,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-obschiy-put-jd-0077/",
+            "title": "Обручальные кольца «Общий путь»",
+            "source_page": false
+        },
+        {
+            "source_id": 1572,
+            "id": 1888,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-taynaya-tropa-jd-0080/",
+            "title": "Кольцо «Тайная тропа»",
+            "source_page": false
+        },
+        {
+            "source_id": 1574,
+            "id": 1890,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-siniy-vecher-jd-0066/",
+            "title": "Серьги «Синий вечер»",
+            "source_page": false
+        },
+        {
+            "source_id": 1576,
+            "id": 1892,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-izgib-bukvy-jd-0068/",
+            "title": "Подвеска «Изгиб буквы»",
+            "source_page": false
+        },
+        {
+            "source_id": 1578,
+            "id": 1894,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-istoriya-imeni-jd-0069/",
+            "title": "Подвеска «История имени»",
+            "source_page": false
+        },
+        {
+            "source_id": 1580,
+            "id": 1896,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-malinovyy-svet-jd-0070/",
+            "title": "Подвеска «Малиновый свет»",
+            "source_page": false
+        },
+        {
+            "source_id": 1582,
+            "id": 1898,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-malenkiy-znak-jd-0071/",
+            "title": "Подвеска «Маленький знак»",
+            "source_page": false
+        },
+        {
+            "source_id": 1584,
+            "id": 1900,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-tochka-sveta-jd-0072/",
+            "title": "Подвеска «Точка света»",
+            "source_page": false
+        },
+        {
+            "source_id": 1586,
+            "id": 1902,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-utrenniy-iney-jd-0074/",
+            "title": "Помолвочное кольцо «Утренний иней»",
+            "source_page": false
+        },
+        {
+            "source_id": 1588,
+            "id": 1904,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-nezhnoe-mgnovenie-jd-0075/",
+            "title": "Помолвочное кольцо «Нежное мгновение»",
+            "source_page": false
+        },
+        {
+            "source_id": 1590,
+            "id": 1906,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-obeschanie-blizosti-jd-0076/",
+            "title": "Помолвочное кольцо «Обещание близости»",
+            "source_page": false
+        },
+        {
+            "source_id": 1592,
+            "id": 1908,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-ritm-dvoih-jd-0078/",
+            "title": "Обручальные кольца «Ритм двоих»",
+            "source_page": false
+        },
+        {
+            "source_id": 1594,
+            "id": 1910,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-dva-napravleniya-jd-0079/",
+            "title": "Обручальные кольца «Два направления»",
+            "source_page": false
+        },
+        {
+            "source_id": 1596,
+            "id": 1912,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-k-beskonechnosti-jd-0081/",
+            "title": "Кольцо «К бесконечности»",
+            "source_page": false
+        },
+        {
+            "source_id": 1598,
+            "id": 1914,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-glaz-vihrya-jd-0082/",
+            "title": "Кольцо «Глаз вихря»",
+            "source_page": false
+        },
+        {
+            "source_id": 1600,
+            "id": 1916,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-fioletovyy-gorizont-jd-0083/",
+            "title": "Кольцо «Фиолетовый горизонт»",
+            "source_page": false
+        },
+        {
+            "source_id": 1602,
+            "id": 1918,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-tyomnyy-kvadrat-jd-0084/",
+            "title": "Кольцо «Тёмный квадрат»",
+            "source_page": false
+        },
+        {
+            "source_id": 1604,
+            "id": 1920,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-otrazhenie-vechera-jd-0085/",
+            "title": "Кольцо «Отражение вечера»",
+            "source_page": false
+        },
+        {
+            "source_id": 1607,
+            "id": 1922,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/remont-yuvelirnyh-izdeliy/",
+            "title": "Ремонт ювелирных изделий",
+            "source_page": false
+        },
+        {
+            "source_id": 1608,
+            "id": 1925,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/izmenenie-razmera-koltsa/",
+            "title": "Изменение размера кольца",
+            "source_page": false
+        },
+        {
+            "source_id": 1609,
+            "id": 1928,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/remont-oprav-ochkov/",
+            "title": "Ремонт оправ очков",
+            "source_page": false
+        },
+        {
+            "source_id": 1610,
+            "id": 1931,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/individualnoe-izgotovlenie/",
+            "title": "Индивидуальное изготовление украшений",
+            "source_page": false
+        },
+        {
+            "source_id": 1611,
+            "id": 1934,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/mikroplazmennaya-svarka/",
+            "title": "Микроплазменная сварка",
+            "source_page": false
+        },
+        {
+            "source_id": 1612,
+            "id": 1937,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/porvalas-tsepochka-chto-delat/",
+            "title": "Порвалась цепочка: что делать?",
+            "source_page": false
+        },
+        {
+            "source_id": 1613,
+            "id": 1940,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/umenshenie-i-uvelichenie-koltsa/",
+            "title": "Уменьшение и увеличение кольца: когда это возможно?",
+            "source_page": false
+        },
+        {
+            "source_id": 1614,
+            "id": 1943,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/stoimost-remonta-ukrasheniy/",
+            "title": "От чего зависит стоимость ремонта украшений?",
+            "source_page": false
+        },
+        {
+            "source_id": 1615,
+            "id": 1946,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/slomalas-zastezhka-sergi/",
+            "title": "Сломалась застёжка серьги: что делать?",
+            "source_page": false
+        },
+        {
+            "source_id": 1616,
+            "id": 1949,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kamen-v-koltse-shataetsya-ili-vypal/",
+            "title": "Камень в кольце шатается или выпал: что делать?",
+            "source_page": false
+        },
+        {
+            "source_id": 1617,
+            "id": 1952,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/remont-metallicheskoy-opravy-ochkov/",
+            "title": "Сломалась металлическая оправа очков: можно ли её починить?",
+            "source_page": false
+        },
+        {
+            "source_id": 1618,
+            "id": 1955,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kak-vybrat-obruchalnye-koltsa/",
+            "title": "Как выбрать обручальные кольца?",
+            "source_page": false
+        },
+        {
+            "source_id": 1619,
+            "id": 1958,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/stoimost-obruchalnyh-kolets/",
+            "title": "От чего зависит стоимость обручальных колец?",
+            "source_page": false
+        },
+        {
+            "source_id": 1620,
+            "id": 1961,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kak-vybrat-pomolvochnoe-koltso/",
+            "title": "Как выбрать помолвочное кольцо?",
+            "source_page": false
+        },
+        {
+            "source_id": 1621,
+            "id": 1964,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kak-sochetat-pomolvochnoe-i-obruchalnoe-koltsa/",
+            "title": "Как сочетать помолвочное и обручальное кольца?",
+            "source_page": false
+        },
+        {
+            "source_id": 1622,
+            "id": 1967,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kak-uznat-razmer-koltsa/",
+            "title": "Как узнать размер кольца?",
+            "source_page": false
+        },
+        {
+            "source_id": 1623,
+            "id": 1970,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/koltso-na-zakaz-chto-obsudit/",
+            "title": "Кольцо на заказ: что обсудить с ювелиром?",
+            "source_page": false
+        },
+        {
+            "source_id": 1624,
+            "id": 1973,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/zastezhki-sereg-kak-vybrat/",
+            "title": "Застёжки серёг: как выбрать?",
+            "source_page": false
+        },
+        {
+            "source_id": 1625,
+            "id": 1976,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/sergi-na-zakaz/",
+            "title": "Серьги на заказ: от идеи до изделия",
+            "source_page": false
+        },
+        {
+            "source_id": 1626,
+            "id": 1979,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/kak-vybrat-tsepochku-dlya-podveski/",
+            "title": "Как выбрать цепочку для подвески?",
+            "source_page": false
+        },
+        {
+            "source_id": 1627,
+            "id": 1982,
+            "type": "post",
+            "url": "http://juvelyrinisdarbas.local/ru/2026/12/03/podveska-na-zakaz/",
+            "title": "Подвеска на заказ: что обсудить с ювелиром?",
+            "source_page": false
+        },
+        {
+            "source_id": 1677,
+            "id": 1985,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/uslugi/",
+            "title": "Услуги",
+            "source_page": false
+        },
+        {
+            "source_id": 1684,
+            "id": 1987,
+            "type": "page",
+            "url": "http://juvelyrinisdarbas.local/ru/glavnaya-otzyvy/",
+            "title": "Главная — локальный макет отзывов",
+            "source_page": true
+        },
+        {
+            "source_id": 1691,
+            "id": 1742,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-koltsa-jd-0086/",
+            "title": "Серьги «Кольца»",
+            "source_page": false
+        },
+        {
+            "source_id": 1693,
+            "id": 1989,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-list-sveta-jd-0087/",
+            "title": "Помолвочное кольцо «Лист света»",
+            "source_page": false
+        },
+        {
+            "source_id": 1695,
+            "id": 1991,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-komfort-jd-0088/",
+            "title": "Обручальные кольца «Комфорт»",
+            "source_page": false
+        },
+        {
+            "source_id": 1697,
+            "id": 1993,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-chyotkaya-liniya-jd-0089/",
+            "title": "Обручальные кольца «Чёткая линия»",
+            "source_page": false
+        },
+        {
+            "source_id": 1699,
+            "id": 1995,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-volna-blizosti-jd-0090/",
+            "title": "Обручальные кольца «Волна близости»",
+            "source_page": false
+        },
+        {
+            "source_id": 1701,
+            "id": 1997,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-tihoe-sliyanie-jd-0091/",
+            "title": "Обручальные кольца «Тихое слияние»",
+            "source_page": false
+        },
+        {
+            "source_id": 1703,
+            "id": 1999,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-sozvuchie-treugolnikov-jd-0092/",
+            "title": "Обручальные кольца «Созвучие треугольников»",
+            "source_page": false
+        },
+        {
+            "source_id": 1705,
+            "id": 2001,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnye-koltsa-parallelnye-puti-jd-0093/",
+            "title": "Обручальные кольца «Параллельные пути»",
+            "source_page": false
+        },
+        {
+            "source_id": 1707,
+            "id": 2003,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/obruchalnoe-koltso-odno-napravlenie-jd-0094/",
+            "title": "Обручальное кольцо «Одно направление»",
+            "source_page": false
+        },
+        {
+            "source_id": 1709,
+            "id": 2005,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-sinyaya-glubina-jd-0095/",
+            "title": "Кольцо «Синяя глубина»",
+            "source_page": false
+        },
+        {
+            "source_id": 1711,
+            "id": 2007,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-malinovyy-oval-jd-0096/",
+            "title": "Кольцо «Малиновый овал»",
+            "source_page": false
+        },
+        {
+            "source_id": 1714,
+            "id": 2009,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/podveska-zelyonyy-krestik-jd-0098/",
+            "title": "Подвеска «Зелёный крестик»",
+            "source_page": false
+        },
+        {
+            "source_id": 1716,
+            "id": 2012,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/sergi-nezhnoe-siyanie-jd-0097/",
+            "title": "Серьги «Нежное сияние»",
+            "source_page": false
+        },
+        {
+            "source_id": 1718,
+            "id": 2014,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/pomolvochnoe-koltso-most-sveta-jd-0099/",
+            "title": "Помолвочное кольцо «Мост света»",
+            "source_page": false
+        },
+        {
+            "source_id": 1720,
+            "id": 2016,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-siniy-vzglyad-jd-0100/",
+            "title": "Кольцо «Синий взгляд»",
+            "source_page": false
+        },
+        {
+            "source_id": 1722,
+            "id": 2018,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-malenkie-nozhki-jd-0101/",
+            "title": "Кольцо «Маленькие ножки»",
+            "source_page": false
+        },
+        {
+            "source_id": 1724,
+            "id": 2020,
+            "type": "product",
+            "url": "http://juvelyrinisdarbas.local/ru/produktas/koltso-kremovyy-svet-jd-0102/",
+            "title": "Кольцо «Кремовый свет»",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 75,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/obruchalnye-koltsa/",
+            "title": "Обручальные кольца",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 76,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/pomolvochnye-koltsa/",
+            "title": "Помолвочные кольца",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 77,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/koltsa/",
+            "title": "Кольца",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 78,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/yuvelirnye-izdeliya/",
+            "title": "Ювелирные изделия",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 79,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/yuvelirnye-izdeliya/sergi/",
+            "title": "Серьги",
+            "source_page": false
+        },
+        {
+            "type": "product_cat",
+            "id": 80,
+            "url": "http://juvelyrinisdarbas.local/ru/kategorija/yuvelirnye-izdeliya/podveski/",
+            "title": "Подвески",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 81,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/sergi/",
+            "title": "Серьги",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 82,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/podveski/",
+            "title": "Подвески",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 83,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/remont-ukrasheniy/",
+            "title": "Ремонт украшений",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 84,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/pomolvochnye-koltsa/",
+            "title": "Помолвочные кольца",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 74,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/bez-rubriki/",
+            "title": "Без рубрики",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 85,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/obruchalnye-koltsa/",
+            "title": "Обручальные кольца",
+            "source_page": false
+        },
+        {
+            "type": "category",
+            "id": 86,
+            "url": "http://juvelyrinisdarbas.local/ru/naujiena/koltsa/",
+            "title": "Кольца",
+            "source_page": false
+        }
+    ],
+    "issues": [],
+    "menus": {
+        "50": 94,
+        "51": 95,
+        "52": 96
+    },
+    "generated_at": "2026-12-09T18:14:40+00:00"
+}

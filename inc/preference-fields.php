@@ -33,7 +33,13 @@ function jd_preference_fields( $product, $enabled_only = true ) {
         'select' === $fields['material']['type'] && isset( $fields['material']['options']['silver'] ) ) {
         $fields['gold_color']['condition'] = array( 'field' => 'material', 'operator' => 'not_equals', 'value' => 'silver' );
     }
-    foreach ( $fields as &$field ) { $field += array( 'condition' => null ); }
+    foreach ( $fields as &$field ) {
+        $field += array( 'condition' => null );
+        if ( ! is_admin() || wp_doing_ajax() ) {
+            $field['label'] = jd_t( $field['label'] );
+            $field['options'] = array_map( 'jd_t', $field['options'] );
+        }
+    }
     unset( $field );
     return $enabled_only ? array_filter( $fields, function ( $field ) { return ! empty( $field['enabled'] ); } ) : $fields;
 }
@@ -182,7 +188,7 @@ function jd_render_preference_inputs( $product ) {
     foreach ( jd_preference_fields( $product ) as $key => $field ) {
         echo '<label data-jd-field="' . esc_attr( $key ) . '" data-jd-condition="' . esc_attr( wp_json_encode( $field['condition'] ) ) . '"' . ( 'textarea' === $field['type'] ? ' class="jd-preferences-wide"' : '' ) . '>' . esc_html( $field['label'] );
         if ( 'select' === $field['type'] ) {
-            echo '<select name="' . esc_attr( $key ) . '"><option value="">Aptarti su juvelyru</option>';
+            echo '<select name="' . esc_attr( $key ) . '"><option value="">' . esc_html( jd_t( 'Aptarti su juvelyru' ) ) . '</option>';
             foreach ( $field['options'] as $value => $label ) { echo '<option value="' . esc_attr( $value ) . '">' . esc_html( $label ) . '</option>'; }
             echo '</select>';
         } elseif ( 'textarea' === $field['type'] ) {

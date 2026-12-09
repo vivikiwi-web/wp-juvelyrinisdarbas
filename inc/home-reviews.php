@@ -71,7 +71,7 @@ add_action( 'nm_after_shop', function () {
     if ( ! jd_reviews_is_local_mockup() || ! is_front_page() || is_paged() ) {
         return;
     }
-    $page = get_post( (int) get_option( 'jd_home_reviews_page_id' ) );
+    $page = get_post( jd_language_id( (int) get_option( 'jd_home_reviews_page_id' ) ) );
     if ( $page && 'publish' === $page->post_status && 'page' === $page->post_type && get_post_meta( $page->ID, '_jd_reviews_local_mockup', true ) ) {
         echo do_shortcode( $page->post_content ); // Escaped by the shortcode renderer.
     }
@@ -85,15 +85,15 @@ add_action( 'wp_enqueue_scripts', function () {
 } );
 
 add_action( 'admin_bar_menu', function ( $bar ) {
-    $page_id = (int) get_option( 'jd_home_reviews_page_id' );
+    $page_id = jd_language_id( (int) get_option( 'jd_home_reviews_page_id' ) );
     if ( jd_reviews_is_local_mockup() && is_front_page() && $page_id && current_user_can( 'edit_post', $page_id ) ) {
-        $bar->add_node( array( 'id' => 'jd-edit-home-reviews', 'title' => 'Redaguoti atsiliepimus', 'href' => get_edit_post_link( $page_id ) ) );
+        $bar->add_node( array( 'id' => 'jd-edit-home-reviews', 'title' => jd_t( 'Redaguoti atsiliepimus' ), 'href' => get_edit_post_link( $page_id ) ) );
     }
 }, 90 );
 
 add_action( 'admin_notices', function () {
     $screen = get_current_screen();
-    if ( $screen && 'post' === $screen->base && (int) ( $_GET['post'] ?? 0 ) === (int) get_option( 'jd_home_reviews_page_id' ) ) {
+    if ( $screen && 'post' === $screen->base && in_array( (int) ( $_GET['post'] ?? 0 ), array( (int) get_option( 'jd_home_reviews_page_id' ), (int) apply_filters( 'wpml_object_id', (int) get_option( 'jd_home_reviews_page_id' ), 'page', false, 'ru' ) ), true ) ) {
         echo '<div class="notice notice-info"><p>Vietinis dizaino maketas: šeši tekstai yra išgalvoti. Prieš viešinimą pakeiskite juos tikrais klientų atsiliepimais. Šis blokas rodomas tik juvelyrinisdarbas.local; pagrindiniame domene jis automatiškai nerodomas.</p></div>';
     }
 } );
