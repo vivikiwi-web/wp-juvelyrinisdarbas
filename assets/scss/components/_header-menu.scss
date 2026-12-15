@@ -1,3 +1,8 @@
+// Override the background emitted by Savoy's theme settings.
+body .nm-top-bar {
+  background-color: #3c3532;
+}
+
 // Savoy's hover bridge is 4px until its script measures the header.
 // The centered header leaves about 15px between the link and the full-width
 // submenu, so the pointer leaves "Katalogas" before it reaches the panel.

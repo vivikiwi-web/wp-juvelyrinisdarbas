@@ -5,12 +5,15 @@ import html
 import json
 from pathlib import Path
 import re
+import gettext
 from urllib.parse import quote,unquote
 
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'project-files/ru'
 source=json.loads((DIR/'source.json').read_text())
-strings=json.loads((DIR/'site-strings.json').read_text())
+with (ROOT/'languages/jd-interface-ru_RU.mo').open('rb') as catalog_file:
+    catalog=gettext.GNUTranslations(catalog_file)
+strings={key.split('\x04',1)[-1]:value for key,value in catalog._catalog.items() if isinstance(key,str) and key}
 def translate(text):
     # One pass, longest exact Lithuanian phrases first; never translate keys/IDs.
     pattern='|'.join(re.escape(s) for s in sorted(strings,key=len,reverse=True))
