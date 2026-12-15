@@ -31,7 +31,8 @@ foreach ( $jd_ru_source['menus'] as $menu ) {
         do_action( 'wpml_set_element_language_details', array( 'element_id'=>$id,'element_type'=>'post_nav_menu_item','trid'=>apply_filters('wpml_element_trid',null,$item['ID'],'post_nav_menu_item'),'language_code'=>'ru','source_language_code'=>'lt' ) );
     }
 }
-$string_languages=json_decode(file_get_contents($root.'/project-files/ru/string-source-languages.json'),true);
+$string_languages=array();
+foreach ( jd_ru_catalog()->entries as $entry ) { $string_languages[$entry->singular]=$entry->context; }
 foreach ( jd_ru_dictionary() as $original => $translation ) {
     $lang = $string_languages[$original] ?? 'lt';
     $string_id = icl_register_string( 'Juvelyrinis darbas', $original, $original, false, $lang );

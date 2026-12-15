@@ -2,9 +2,27 @@
 /** Language-aware adapters for the site's own components. Stored facts/option keys stay unchanged. */
 defined( 'ABSPATH' ) || exit;
 function jd_language() { return (string) apply_filters( 'wpml_current_language', 'lt' ); }
+/** Bundled runtime translations: independent of development/import files. */
+function jd_ru_catalog() {
+    static $catalog;
+    if ( ! isset( $catalog ) ) {
+        require_once ABSPATH . WPINC . '/pomo/mo.php';
+        $catalog = new MO();
+        $path = get_stylesheet_directory() . '/languages/jd-interface-ru_RU.mo';
+        if ( is_readable( $path ) ) { $catalog->import_from_file( $path ); }
+    }
+    return $catalog;
+}
 function jd_ru_dictionary() {
     static $map;
-    if ( ! isset( $map ) ) { $map = json_decode( file_get_contents( get_stylesheet_directory() . '/project-files/ru/site-strings.json' ), true ) ?: array(); }
+    if ( ! isset( $map ) ) {
+        $map = array();
+        foreach ( jd_ru_catalog()->entries as $entry ) {
+            if ( $entry->singular !== '' && ! empty( $entry->translations[0] ) ) {
+                $map[$entry->singular] = $entry->translations[0];
+            }
+        }
+    }
     return $map;
 }
 function jd_t( $text ) {

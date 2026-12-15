@@ -12,9 +12,9 @@
       margin: 0;
     }
 
-    // Percentage is of the banner, not the padded inner box. Inline max-width:45% stays larger.
+    // Let long headings use the dark area; keep each banner's WPBakery max-width.
     .nm-banner-content-inner.h_left .nm-banner-text {
-      width: min(38%, 560px);
+      width: min(72%, 1050px);
       margin-left: 9%;
       padding: 0;
     }
@@ -44,7 +44,7 @@
     .nm-banner-text.medium .nm-banner-title,
     .nm-banner-text.large .nm-banner-title,
     .nm-banner-text.xlarge .nm-banner-title {
-      max-width: 9.3em;
+      max-width: 18em;
       margin: 0;
       color: #f8f5ef;
       font-weight: 400;
@@ -209,7 +209,7 @@
     }
 
     .nm-banner-content-inner.h_left .nm-banner-text {
-      width: min(44%, 420px);
+      width: min(72%, 720px);
     }
 
     .jd-banner-eyebrow {

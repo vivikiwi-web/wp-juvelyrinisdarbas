@@ -1,0 +1,1211 @@
+# Russian interface translations. Context records the original language for WPML.
+msgid ""
+msgstr "Project-Id-Version: Juvelyrinis darbas\nLanguage: ru_RU\nPO-Revision-Date: 2026-12-15 12:00+0200\nLast-Translator: Juvelyrinis darbas\nLanguage-Team: Russian\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "lt"
+msgid "Pagrindinis"
+msgstr "Главная"
+
+msgctxt "lt"
+msgid "Pagrindinis content"
+msgstr "Содержимое главной"
+
+msgctxt "lt"
+msgid "Pagrindinis — atsiliepimų maketas"
+msgstr "Главная — локальный макет отзывов"
+
+msgctxt "lt"
+msgid "Norų sąrašas"
+msgstr "Избранное"
+
+msgctxt "lt"
+msgid "Apie Mus"
+msgstr "О нас"
+
+msgctxt "lt"
+msgid "Apie mus"
+msgstr "О нас"
+
+msgctxt "lt"
+msgid "Kontaktai"
+msgstr "Контакты"
+
+msgctxt "lt"
+msgid "Patarimai"
+msgstr "Советы"
+
+msgctxt "lt"
+msgid "Paslaugos"
+msgstr "Услуги"
+
+msgctxt "lt"
+msgid "Katalogas"
+msgstr "Каталог"
+
+msgctxt "lt"
+msgid "Juvelyriniai dirbiniai"
+msgstr "Ювелирные изделия"
+
+msgctxt "lt"
+msgid "Vestuviniai žiedai"
+msgstr "Обручальные кольца"
+
+msgctxt "lt"
+msgid "Sužadėtuvių žiedai"
+msgstr "Помолвочные кольца"
+
+msgctxt "lt"
+msgid "Žiedai"
+msgstr "Кольца"
+
+msgctxt "lt"
+msgid "Auskarai"
+msgstr "Серьги"
+
+msgctxt "lt"
+msgid "Pakabukai"
+msgstr "Подвески"
+
+msgctxt "lt"
+msgid "Papuošalų remontas"
+msgstr "Ремонт украшений"
+
+msgctxt "lt"
+msgid "Uncategorized @lt"
+msgstr "Без рубрики"
+
+msgctxt "lt"
+msgid "Individuali gamyba"
+msgstr "Индивидуальное изготовление"
+
+msgctxt "lt"
+msgid "Individuali juvelyrinių dirbinių gamyba"
+msgstr "Индивидуальное изготовление украшений"
+
+msgctxt "lt"
+msgid "Juvelyrinių dirbinių taisymas"
+msgstr "Ремонт ювелирных изделий"
+
+msgctxt "lt"
+msgid "Žiedo dydžio keitimas"
+msgstr "Изменение размера кольца"
+
+msgctxt "lt"
+msgid "Akinių rėmelių taisymas"
+msgstr "Ремонт оправ очков"
+
+msgctxt "lt"
+msgid "Mikroplazminis suvirinimas"
+msgstr "Микроплазменная сварка"
+
+msgctxt "lt"
+msgid "Specializuotos paslaugos"
+msgstr "Специализированные услуги"
+
+msgctxt "lt"
+msgid "Juvelyrika, kuri pasakoja Jūsų istoriją."
+msgstr "Украшения, которые рассказывают вашу историю."
+
+msgctxt "lt"
+msgid "Mūsų paslaugos"
+msgstr "Наши услуги"
+
+msgctxt "lt"
+msgid "Vestuvinių ir sužadėtuvių žiedų bei kitų papuošalų gamyba pagal individualius užsakymus."
+msgstr "Изготовление обручальных и помолвочных колец и других украшений по индивидуальным заказам."
+
+msgctxt "lt"
+msgid "Papuošalų restauravimas, taisymas, žiedų dydžio keitimas ir atnaujinimas."
+msgstr "Реставрация и ремонт украшений, изменение размера и обновление колец."
+
+msgctxt "lt"
+msgid "Šaltasis mikroplazminis suvirinimas ir metalinių akinių rėmelių taisymas."
+msgstr "Холодная микроплазменная сварка и ремонт металлических оправ очков."
+
+msgctxt "lt"
+msgid "Juvelyrinis darbas – tai individualių juvelyrinių dirbinių gamyba ir taisymas Vilniuje nuo 2000 metų."
+msgstr "Juvelyrinis darbas — индивидуальное изготовление и ремонт ювелирных изделий в Вильнюсе с 2000 года."
+
+msgctxt "lt"
+msgid "Kiekvienas papuošalas kuriamas atsižvelgiant į individualius kliento pageidavimus, skiriant ypatingą dėmesį kokybei, detalėms ir ilgaamžiškumui."
+msgstr "Каждое украшение создаётся с учётом индивидуальных пожеланий клиента и особым вниманием к качеству, деталям и долговечности."
+
+msgctxt "lt"
+msgid "Gaminame vestuvinius ir sužadėtuvių žiedus, auskarus, pakabukus bei kitus juvelyrinius dirbinius pagal individualius užsakymus."
+msgstr "Изготавливаем обручальные и помолвочные кольца, серьги, подвески и другие ювелирные изделия по индивидуальным заказам."
+
+msgctxt "lt"
+msgid "Meistriškumas ir kokybė"
+msgstr "Мастерство и качество"
+
+msgctxt "lt"
+msgid "Juvelyrinių dirbinių gamyboje taikome tradicinius tauriųjų metalų apdirbimo metodus. Gaminius formuojame valcuodami tauriuosius metalus, o ne naudodami liejimo technologiją."
+msgstr "При изготовлении украшений используем традиционные методы обработки драгоценных металлов. Формируем изделия методом прокатки, а не литья."
+
+msgctxt "lt"
+msgid "Šis gamybos būdas leidžia išgauti tvirtą metalo struktūrą, užtikrinti gaminių kokybę ir ilgaamžiškumą."
+msgstr "Такой способ изготовления позволяет получить прочную структуру металла, обеспечить качество и долговечность изделий."
+
+msgctxt "lt"
+msgid "Tikime, kad papuošalas turi būti ne tik gražus, bet ir prasmingas, išsaugantis svarbiausių gyvenimo akimirkų prisiminimus."
+msgstr "Мы верим, что украшение должно быть не только красивым, но и значимым, сохраняя память о важных мгновениях жизни."
+
+msgctxt "lt"
+msgid "INDIVIDUALŪS UŽSAKYMAI"
+msgstr "ИНДИВИДУАЛЬНЫЕ ЗАКАЗЫ"
+
+msgctxt "lt"
+msgid "Sukurkime papuošalą, kuris bus tik Jūsų."
+msgstr "Создадим украшение, которое будет только вашим."
+
+msgctxt "lt"
+msgid "Turite idėją, norimo papuošalo nuotrauką ar eskizą? Pasidalinkite su mumis savo vizija, o mes padėsime ją įgyvendinti."
+msgstr "Есть идея, фотография или эскиз желаемого украшения? Расскажите нам о своей задумке — мы поможем её воплотить."
+
+msgctxt "lt"
+msgid "Apsilankykite mūsų dirbtuvėse."
+msgstr "Посетите нашу мастерскую."
+
+msgctxt "lt"
+msgid "Kviečiame apsilankyti mūsų juvelyrikos dirbtuvėse Vilniuje, kur galėsite aptarti savo idėjas, susipažinti su mūsų darbais ir užsisakyti individualų juvelyrinį dirbinį."
+msgstr "Приглашаем в нашу ювелирную мастерскую в Вильнюсе: обсудим ваши идеи, покажем работы и возможности индивидуального изготовления."
+
+msgctxt "lt"
+msgid "Susisiekite"
+msgstr "Свяжитесь с нами"
+
+msgctxt "lt"
+msgid "Telefonas"
+msgstr "Телефон"
+
+msgctxt "lt"
+msgid "El. paštas"
+msgstr "Эл. почта"
+
+msgctxt "lt"
+msgid "Apsilankykite pas mus"
+msgstr "Приходите к нам"
+
+msgctxt "lt"
+msgid "Sodų g. 22, Vilnius"
+msgstr "Sodų g. 22, Вильнюс"
+
+msgctxt "lt"
+msgid "Vilniaus autobusų stotis, 1 aukštas."
+msgstr "Вильнюсский автовокзал, 1-й этаж."
+
+msgctxt "lt"
+msgid "Darbo laikas"
+msgstr "Время работы"
+
+msgctxt "lt"
+msgid "I: 11:00–17:00"
+msgstr "Пн: 11:00–17:00"
+
+msgctxt "lt"
+msgid "II–IV: 09:00–18:00"
+msgstr "Вт–Чт: 09:00–18:00"
+
+msgctxt "lt"
+msgid "V: 09:00–17:00"
+msgstr "Пт: 09:00–17:00"
+
+msgctxt "lt"
+msgid "VI: 10:00–14:00"
+msgstr "Сб: 10:00–14:00"
+
+msgctxt "lt"
+msgid "Jūsų istorijai sukurti žiedai"
+msgstr "Кольца для вашей истории"
+
+msgctxt "lt"
+msgid "Peržiūrėti žiedus"
+msgstr "Посмотреть кольца"
+
+msgctxt "lt"
+msgid "Atrasti žiedus"
+msgstr "Выбрать кольца"
+
+msgctxt "lt"
+msgid "Vestuvinių žiedų gamyba pagal jūsų individualius pageidavimus."
+msgstr "Изготовление обручальных колец с учётом ваших пожеланий."
+
+msgctxt "lt"
+msgid "Juvelyro paslaugos Vilniuje"
+msgstr "Услуги ювелира в Вильнюсе"
+
+msgctxt "lt"
+msgid "Juvelyrinių dirbinių gamyba ir taisymas Vilniuje. Pasirinkite paslaugą, sužinokite, ką verta aptarti su juvelyru, ir susisiekite dėl savo idėjos arba dirbinio pažeidimo."
+msgstr "Изготовление и ремонт ювелирных изделий в Вильнюсе. Выберите услугу, узнайте, что обсудить с ювелиром, и расскажите о своей идее или повреждении изделия."
+
+msgctxt "lt"
+msgid "Vestuvinių ir sužadėtuvių žiedų, auskarų bei pakabukų gamybos galimybės pagal Jūsų idėją."
+msgstr "Возможности изготовления обручальных и помолвочных колец, серёг и подвесок по вашей идее."
+
+msgctxt "lt"
+msgid "Papuošalo pažeidimo įvertinimas ir konkretaus dirbinio taisymo galimybių aptarimas."
+msgstr "Оценка повреждения и обсуждение возможностей ремонта конкретного украшения."
+
+msgctxt "lt"
+msgid "Žiedo mažinimo ir didinimo galimybės, atsižvelgiant į jo konstrukciją ir medžiagą."
+msgstr "Возможности уменьшения и увеличения кольца с учётом конструкции и материала."
+
+msgctxt "lt"
+msgid "Metalinių, įskaitant titaninius, akinių rėmelių pažeidimų taisymo galimybių įvertinimas."
+msgstr "Оценка возможностей ремонта металлических, в том числе титановых, оправ очков."
+
+msgctxt "lt"
+msgid "Mikroplazminio suvirinimo tinkamumo konkrečiam dirbinio pažeidimui įvertinimas."
+msgstr "Оценка применимости микроплазменной сварки к конкретному повреждению."
+
+msgctxt "lt"
+msgid "PASLAUGOS VILNIUJE"
+msgstr "УСЛУГИ В ВИЛЬНЮСЕ"
+
+msgctxt "lt"
+msgid "Aptarkime Jūsų užklausą."
+msgstr "Обсудим ваш запрос."
+
+msgctxt "lt"
+msgid "Aprašykite savo idėją arba dirbinio pažeidimą. Susisiekite ir aptarkite tinkamą tolesnį žingsnį."
+msgstr "Опишите идею или повреждение изделия. Свяжитесь с нами, чтобы обсудить следующий шаг."
+
+msgctxt "lt"
+msgid "Pateikti užklausą"
+msgstr "Отправить запрос"
+
+msgctxt "lt"
+msgid "Plačiau"
+msgstr "Подробнее"
+
+msgctxt "lt"
+msgid "Visos paslaugos"
+msgstr "Все услуги"
+
+msgctxt "lt"
+msgid "Individuali juvelyrinių dirbinių gamyba ir taisymas Vilniuje!"
+msgstr "Индивидуальное изготовление и ремонт ювелирных изделий в Вильнюсе!"
+
+msgctxt "lt"
+msgid "Klientų atsiliepimai"
+msgstr "Отзывы клиентов"
+
+msgctxt "lt"
+msgid "Atsiliepimų kortelės"
+msgstr "Карточки отзывов"
+
+msgctxt "lt"
+msgid "Atsiliepimas %d iš %d"
+msgstr "Отзыв %d из %d"
+
+msgctxt "lt"
+msgid "Ankstesni atsiliepimai"
+msgstr "Предыдущие отзывы"
+
+msgctxt "lt"
+msgid "Kiti atsiliepimai"
+msgstr "Следующие отзывы"
+
+msgctxt "lt"
+msgid "Atsiliepimų puslapiai"
+msgstr "Страницы отзывов"
+
+msgctxt "lt"
+msgid "Redaguoti atsiliepimus"
+msgstr "Редактировать отзывы"
+
+msgctxt "lt"
+msgid "Turime vietoje"
+msgstr "Есть в мастерской"
+
+msgctxt "lt"
+msgid "Turime"
+msgstr "В наличии"
+
+msgctxt "lt"
+msgid "Užsakoma"
+msgstr "Под заказ"
+
+msgctxt "lt"
+msgid "Modelis:"
+msgstr "Модель:"
+
+msgctxt "lt"
+msgid "Užsakyti individualiai"
+msgstr "Заказать индивидуально"
+
+msgctxt "lt"
+msgid "Uždaryti"
+msgstr "Закрыть"
+
+msgctxt "lt"
+msgid "Jūsų pageidavimai"
+msgstr "Ваши пожелания"
+
+msgctxt "lt"
+msgid "Aprašykite savo pageidavimus. Galimybes, tikslius parametrus ir kainą patikslinsime atsakydami į užklausą."
+msgstr "Опишите пожелания. Возможности, точные параметры и цену уточним в ответе на запрос."
+
+msgctxt "lt"
+msgid "Tęsti užklausą"
+msgstr "Продолжить запрос"
+
+msgctxt "lt"
+msgid "Jūsų užklausa"
+msgstr "Ваш запрос"
+
+msgctxt "lt"
+msgid "Ačiū, jūsų užklausa gauta!"
+msgstr "Спасибо, ваш запрос получен!"
+
+msgctxt "lt"
+msgid "Peržiūrėsime jūsų pageidavimus ir susisieksime su jumis nurodytais kontaktais."
+msgstr "Рассмотрим ваши пожелания и свяжемся с вами по указанным контактам."
+
+msgctxt "lt"
+msgid "Grįžti į katalogą"
+msgstr "Вернуться в каталог"
+
+msgctxt "lt"
+msgid "Kontaktiniai duomenys"
+msgstr "Контактные данные"
+
+msgctxt "lt"
+msgid "Užklausa nėra pirkimas ar rezervacija. Kainą ir galimybes patikslinsime susisiekę."
+msgstr "Запрос не является покупкой или резервированием. Цену и возможности уточним при общении."
+
+msgctxt "lt"
+msgid "Užklausos forma ruošiama."
+msgstr "Форма запроса готовится."
+
+msgctxt "lt"
+msgid "Pageidaujamas vidinis žiedo skersmuo (mm)"
+msgstr "Желаемый внутренний диаметр кольца (мм)"
+
+msgctxt "lt"
+msgid "Antro žiedo skersmuo (mm)"
+msgstr "Диаметр второго кольца (мм)"
+
+msgctxt "lt"
+msgid "Žiedo skersmuo (mm)"
+msgstr "Диаметр кольца (мм)"
+
+msgctxt "lt"
+msgid "Pageidaujama medžiaga"
+msgstr "Желаемый материал"
+
+msgctxt "lt"
+msgid "Pageidaujama aukso spalva"
+msgstr "Желаемый цвет золота"
+
+msgctxt "lt"
+msgid "Pageidaujamas akmuo"
+msgstr "Желаемый камень"
+
+msgctxt "lt"
+msgid "Pageidaujamas akmens svoris (ct)"
+msgstr "Желаемый вес камня (кт)"
+
+msgctxt "lt"
+msgid "Pageidaujamas svoris (ct)"
+msgstr "Желаемый вес (кт)"
+
+msgctxt "lt"
+msgid "Papildomi pageidavimai"
+msgstr "Дополнительные пожелания"
+
+msgctxt "lt"
+msgid "Pageidavimai"
+msgstr "Пожелания"
+
+msgctxt "lt"
+msgid "Aptarti su juvelyru"
+msgstr "Обсудить с ювелиром"
+
+msgctxt "lt"
+msgid "Auksas"
+msgstr "Золото"
+
+msgctxt "lt"
+msgid "Sidabras"
+msgstr "Серебро"
+
+msgctxt "lt"
+msgid "Geltonas"
+msgstr "Жёлтый"
+
+msgctxt "lt"
+msgid "Baltas"
+msgstr "Белый"
+
+msgctxt "lt"
+msgid "Raudonas"
+msgstr "Красный"
+
+msgctxt "lt"
+msgid "Deimantas"
+msgstr "Бриллиант"
+
+msgctxt "lt"
+msgid "Safyras"
+msgstr "Сапфир"
+
+msgctxt "lt"
+msgid "Rubinas"
+msgstr "Рубин"
+
+msgctxt "lt"
+msgid "Smaragdas"
+msgstr "Изумруд"
+
+msgctxt "lt"
+msgid "Ametistas"
+msgstr "Аметист"
+
+msgctxt "lt"
+msgid "Topazas"
+msgstr "Топаз"
+
+msgctxt "lt"
+msgid "Cirkonis"
+msgstr "Циркон"
+
+msgctxt "lt"
+msgid "Kitas akmuo"
+msgstr "Другой камень"
+
+msgctxt "lt"
+msgid "Medžiaga"
+msgstr "Материал"
+
+msgctxt "lt"
+msgid "Praba"
+msgstr "Проба"
+
+msgctxt "lt"
+msgid "Aukso spalva"
+msgstr "Цвет золота"
+
+msgctxt "lt"
+msgid "Gaminio svoris (g)"
+msgstr "Вес изделия (г)"
+
+msgctxt "lt"
+msgid "Vidinis žiedo skersmuo (mm)"
+msgstr "Внутренний диаметр кольца (мм)"
+
+msgctxt "lt"
+msgid "Akmuo"
+msgstr "Камень"
+
+msgctxt "lt"
+msgid "Akmens svoris (ct)"
+msgstr "Вес камня (кт)"
+
+msgctxt "lt"
+msgid "Akmens spalva"
+msgstr "Цвет камня"
+
+msgctxt "lt"
+msgid "Akmens švarumas"
+msgstr "Чистота камня"
+
+msgctxt "lt"
+msgid "Sertifikatas"
+msgstr "Сертификат"
+
+msgctxt "lt"
+msgid "Užklausos sąrašas tuščias."
+msgstr "Список запроса пуст."
+
+msgctxt "lt"
+msgid "Pageidavimas kitokiam variantui"
+msgstr "Пожелания к другому варианту"
+
+msgctxt "lt"
+msgid "Užklausa apie šį modelį"
+msgstr "Запрос по этой модели"
+
+msgctxt "lt"
+msgid "Pašalinti"
+msgstr "Удалить"
+
+msgctxt "lt"
+msgid "Vienoje užklausoje galima pateikti iki dešimties gaminių."
+msgstr "В одном запросе можно указать до десяти изделий."
+
+msgctxt "lt"
+msgid "Pridedama…"
+msgstr "Добавляем…"
+
+msgctxt "lt"
+msgid "Nepavyko pridėti gaminio. Atnaujinkite puslapį."
+msgstr "Не удалось добавить изделие. Обновите страницу."
+
+msgctxt "lt"
+msgid "Ryšio klaida. Bandykite dar kartą."
+msgstr "Ошибка связи. Попробуйте ещё раз."
+
+msgctxt "lt"
+msgid "Pirmiausia pridėkite gaminį."
+msgstr "Сначала добавьте изделие."
+
+msgctxt "lt"
+msgid "Pridėkite nuo vieno iki dešimties gaminių."
+msgstr "Добавьте от одного до десяти изделий."
+
+msgctxt "lt"
+msgid "Netinkamas gaminys."
+msgstr "Некорректное изделие."
+
+msgctxt "lt"
+msgid "Šis gaminys nepasiekiamas. Atnaujinkite užklausą."
+msgstr "Изделие недоступно. Обновите запрос."
+
+msgctxt "lt"
+msgid "Šiam modeliui negalima pateikti tokių pageidavimų."
+msgstr "Для этой модели такие пожелания недоступны."
+
+msgctxt "lt"
+msgid "Netinkami pageidavimai."
+msgstr "Некорректные пожелания."
+
+msgctxt "lt"
+msgid "Užklausoje yra neleistinų laukų."
+msgstr "В запросе есть недопустимые поля."
+
+msgctxt "lt"
+msgid "Pageidavimo tekstas per ilgas."
+msgstr "Текст пожелания слишком длинный."
+
+msgctxt "lt"
+msgid "Patikrinkite lauką „"
+msgstr "Проверьте поле «"
+
+msgctxt "lt"
+msgid "Pasirinkimas lauke „"
+msgstr "Выбор в поле «"
+
+msgctxt "lt"
+msgid "“ pasikeitė. Atnaujinkite užklausą."
+msgstr "» изменился. Обновите запрос."
+
+msgctxt "lt"
+msgid "Laukas „"
+msgstr "Поле «"
+
+msgctxt "lt"
+msgid "“ šiam pasirinkimui netaikomas. Atnaujinkite pageidavimus."
+msgstr "» недоступно при этом выборе. Обновите пожелания."
+
+msgctxt "lt"
+msgid "Patikrinkite kontaktinius duomenis ir bandykite dar kartą."
+msgstr "Проверьте контактные данные и попробуйте ещё раз."
+
+msgctxt "lt"
+msgid "Užklausos turinys pasikeitė. Pradėkite naują užklausą."
+msgstr "Содержимое запроса изменилось. Начните новый запрос."
+
+msgctxt "lt"
+msgid "Užklausa jau apdorojama. Pabandykite po kelių sekundžių."
+msgstr "Запрос уже обрабатывается. Попробуйте через несколько секунд."
+
+msgctxt "lt"
+msgid "Nepavyko išsaugoti užklausos. Pabandykite dar kartą."
+msgstr "Не удалось сохранить запрос. Попробуйте ещё раз."
+
+msgctxt "lt"
+msgid "Atnaujinkite puslapį ir patikrinkite užklausos duomenis."
+msgstr "Обновите страницу и проверьте данные запроса."
+
+msgctxt "lt"
+msgid "Vardas"
+msgstr "Имя"
+
+msgctxt "lt"
+msgid "Komentaras"
+msgstr "Комментарий"
+
+msgctxt "lt"
+msgid "Siųsti užklausą"
+msgstr "Отправить запрос"
+
+msgctxt "lt"
+msgid "Gaminio užklausa"
+msgstr "Запрос об изделии"
+
+msgctxt "lt"
+msgid "Nauja gaminio užklausa"
+msgstr "Новый запрос об изделии"
+
+msgctxt "lt"
+msgid "Ačiū! Jūsų užklausa gauta. Susisieksime su jumis."
+msgstr "Спасибо! Ваш запрос получен. Мы свяжемся с вами."
+
+msgctxt "lt"
+msgid "Užklausa išsaugota, tačiau pranešimo nepavyko išsiųsti. Bandykite dar kartą – užklausa nebus dubliuojama."
+msgstr "Запрос сохранён, но уведомление не отправлено. Повторите попытку — запрос не продублируется."
+
+msgctxt "lt"
+msgid "Patikrinkite pažymėtus laukus."
+msgstr "Проверьте отмеченные поля."
+
+msgctxt "lt"
+msgid "Užpildykite šį lauką."
+msgstr "Заполните это поле."
+
+msgctxt "lt"
+msgid "Įveskite tinkamą el. pašto adresą."
+msgstr "Укажите корректный адрес электронной почты."
+
+msgctxt "lt"
+msgid "Patikrinkite telefono numerį."
+msgstr "Проверьте номер телефона."
+
+msgctxt "lt"
+msgid "Bandant siųsti Jūsų pranešimą įvyko klaida. Pabandykite dar kartą vėliau."
+msgstr "При отправке произошла ошибка. Попробуйте позже."
+
+msgctxt "lt"
+msgid "Turite sutikti su sąlygomis ir taisyklėmis prieš siųsdami žinutę."
+msgstr "Перед отправкой необходимо принять условия."
+
+msgctxt "lt"
+msgid "Šiame lauke įvesta per ilga reikšmė"
+msgstr "В этом поле слишком длинное значение."
+
+msgctxt "lt"
+msgid "Šiame lauke įvesta per trumpa reikšmė"
+msgstr "В этом поле слишком короткое значение."
+
+msgctxt "lt"
+msgid "Nežinoma klaida įkeliant failą."
+msgstr "Неизвестная ошибка загрузки файла."
+
+msgctxt "lt"
+msgid "Tokio tipo failų įkėlimas nėra leidžiamas."
+msgstr "Этот тип файлов не разрешён."
+
+msgctxt "lt"
+msgid "Įkeliamas failas per didelis"
+msgstr "Файл слишком большой."
+
+msgctxt "lt"
+msgid "Įkeliant failą įvyko klaida."
+msgstr "Ошибка загрузки файла."
+
+msgctxt "lt"
+msgid "Įveskite datą formatu YYYY-MM-DD"
+msgstr "Введите дату в формате ГГГГ-ММ-ДД."
+
+msgctxt "lt"
+msgid "Įvesta per anksti esanti data"
+msgstr "Указана слишком ранняя дата."
+
+msgctxt "lt"
+msgid "Įvesta per vėlai esanti data"
+msgstr "Указана слишком поздняя дата."
+
+msgctxt "lt"
+msgid "Įveskite skaičių"
+msgstr "Введите число."
+
+msgctxt "lt"
+msgid "Šiame lauke įvestas per mažas skaičius."
+msgstr "Число в этом поле слишком маленькое."
+
+msgctxt "lt"
+msgid "Šiame lauke įvestas per didelis skaičius."
+msgstr "Число в этом поле слишком большое."
+
+msgctxt "lt"
+msgid "Užduoties atsakymas neteisingas."
+msgstr "Неверный ответ на контрольный вопрос."
+
+msgctxt "lt"
+msgid "Įveskite URL"
+msgstr "Введите URL."
+
+msgctxt "lt"
+msgid "Jūsų įvestas kodas yra neteisingas."
+msgstr "Введён неверный код."
+
+msgctxt "lt"
+msgid "Gavote naują užklausą iš %s:"
+msgstr "Вы получили новый запрос от %s:"
+
+msgctxt "lt"
+msgid "Užklausa #%s"
+msgstr "Запрос №%s"
+
+msgctxt "lt"
+msgid "Užklausos suvestinė"
+msgstr "Сводка запроса"
+
+msgctxt "lt"
+msgid "Rodyti daugiau"
+msgstr "Показать ещё"
+
+msgctxt "lt"
+msgid "Mėgstamiausi"
+msgstr "Избранное"
+
+msgctxt "lt"
+msgid "Parduotuvė"
+msgstr "Каталог"
+
+msgctxt "lt"
+msgid "Paieška"
+msgstr "Поиск"
+
+msgctxt "lt"
+msgid "Aprašymas"
+msgstr "Описание"
+
+msgctxt "lt"
+msgid "Panašūs produktai"
+msgstr "Похожие изделия"
+
+msgctxt "lt"
+msgid "Produkto kodas:"
+msgstr "Артикул:"
+
+msgctxt "lt"
+msgid "Kategorijos:"
+msgstr "Категории:"
+
+msgctxt "lt"
+msgid "Kategorija:"
+msgstr "Категория:"
+
+msgctxt "en"
+msgid "All"
+msgstr "Все"
+
+msgctxt "lt"
+msgid "Rūšiuoti pagal"
+msgstr "Сортировать по"
+
+msgctxt "en"
+msgid "Default"
+msgstr "По умолчанию"
+
+msgctxt "en"
+msgid "Popularity"
+msgstr "По популярности"
+
+msgctxt "en"
+msgid "Average rating"
+msgstr "По оценке"
+
+msgctxt "en"
+msgid "Newness"
+msgstr "По новизне"
+
+msgctxt "en"
+msgid "Price: Low to High"
+msgstr "Цена: по возрастанию"
+
+msgctxt "en"
+msgid "Price: High to Low"
+msgstr "Цена: по убыванию"
+
+msgctxt "en"
+msgid "Load more"
+msgstr "Показать ещё"
+
+msgctxt "en"
+msgid "Description"
+msgstr "Описание"
+
+msgctxt "en"
+msgid "Additional information"
+msgstr "Характеристики"
+
+msgctxt "en"
+msgid "Related products"
+msgstr "Похожие изделия"
+
+msgctxt "en"
+msgid "SKU:"
+msgstr "Артикул:"
+
+msgctxt "en"
+msgid "Category:"
+msgstr "Категория:"
+
+msgctxt "en"
+msgid "Categories:"
+msgstr "Категории:"
+
+msgctxt "en"
+msgid "Wishlist"
+msgstr "Избранное"
+
+msgctxt "en"
+msgid "Share"
+msgstr "Поделиться"
+
+msgctxt "en"
+msgid "Search"
+msgstr "Поиск"
+
+msgctxt "en"
+msgid "Search products…"
+msgstr "Поиск изделий…"
+
+msgctxt "en"
+msgid "Search products&hellip;"
+msgstr "Поиск изделий…"
+
+msgctxt "en"
+msgid "Read more"
+msgstr "Читать далее"
+
+msgctxt "en"
+msgid "Previous"
+msgstr "Назад"
+
+msgctxt "en"
+msgid "Next"
+msgstr "Далее"
+
+msgctxt "en"
+msgid "Back to shop"
+msgstr "Вернуться в каталог"
+
+msgctxt "en"
+msgid "No products were found matching your selection."
+msgstr "По вашему запросу изделий не найдено."
+
+msgctxt "en"
+msgid "Cookie Consent"
+msgstr "Согласие на использование cookies"
+
+msgctxt "lt"
+msgid "Naudojame slapukus, kad pagerintume jūsų patirtį mūsų svetainėje. Naudodamiesi mūsų svetaine, jūs sutinkate su slapukų naudojimu."
+msgstr "Мы используем файлы cookies для удобства работы с сайтом. Вы можете принять их, отклонить необязательные или настроить предпочтения."
+
+msgctxt "lt"
+msgid "Nuostatos"
+msgstr "Настройки"
+
+msgctxt "lt"
+msgid "Atmesti"
+msgstr "Отклонить"
+
+msgctxt "lt"
+msgid "Priimti visus"
+msgstr "Принять все"
+
+msgctxt "lt"
+msgid "Slapukų nuostatos"
+msgstr "Настройки cookies"
+
+msgctxt "en"
+msgid "Powered by"
+msgstr "Работает на"
+
+msgctxt "en"
+msgid "(opens in a new window)"
+msgstr "(открывается в новом окне)"
+
+msgctxt "en"
+msgid "Save My Preferences"
+msgstr "Сохранить настройки"
+
+msgctxt "lt"
+msgid "Išsaugoti nuostatas"
+msgstr "Сохранить настройки"
+
+msgctxt "en"
+msgid "Always Active"
+msgstr "Всегда включены"
+
+msgctxt "lt"
+msgid "Visada aktyvūs"
+msgstr "Всегда включены"
+
+msgctxt "en"
+msgid "Essential"
+msgstr "Необходимые"
+
+msgctxt "en"
+msgid "Statistics"
+msgstr "Статистика"
+
+msgctxt "en"
+msgid "Marketing"
+msgstr "Маркетинг"
+
+msgctxt "en"
+msgid "Preferences"
+msgstr "Предпочтения"
+
+msgctxt "en"
+msgid "Close"
+msgstr "Закрыть"
+
+msgctxt "en"
+msgid "Enabled"
+msgstr "Включено"
+
+msgctxt "en"
+msgid "Disabled"
+msgstr "Отключено"
+
+msgctxt "en"
+msgid "Cookie Name"
+msgstr "Название cookie"
+
+msgctxt "en"
+msgid "Expiration"
+msgstr "Срок хранения"
+
+msgctxt "en"
+msgid "Provider"
+msgstr "Поставщик"
+
+msgctxt "en"
+msgid "Purpose"
+msgstr "Назначение"
+
+msgctxt "en"
+msgid "Cookie Policy"
+msgstr "Политика cookies"
+
+msgctxt "en"
+msgid "Privacy Policy"
+msgstr "Политика конфиденциальности"
+
+msgctxt "en"
+msgid "Show more"
+msgstr "Показать больше"
+
+msgctxt "en"
+msgid "Show less"
+msgstr "Свернуть"
+
+msgctxt "en"
+msgid "Required"
+msgstr "Обязательно"
+
+msgctxt "en"
+msgid "Reject"
+msgstr "Отклонить"
+
+msgctxt "en"
+msgid "Accept All"
+msgstr "Принять все"
+
+msgctxt "en"
+msgid "Save Preferences"
+msgstr "Сохранить настройки"
+
+msgctxt "en"
+msgid "Updating"
+msgstr "Обновление"
+
+msgctxt "lt"
+msgid "Išsaugoti ir uždaryti"
+msgstr "Сохранить и закрыть"
+
+msgctxt "en"
+msgid "Manage your cookie preferences below:"
+msgstr "Настройте предпочтения использования cookies:"
+
+msgctxt "en"
+msgid "Toggle %s"
+msgstr "Переключить: %s"
+
+msgctxt "en"
+msgid "Name"
+msgstr "Название"
+
+msgctxt "en"
+msgid "Duration"
+msgstr "Срок хранения"
+
+msgctxt "en"
+msgid "30 days"
+msgstr "30 дней"
+
+msgctxt "en"
+msgid "30 minutes"
+msgstr "30 минут"
+
+msgctxt "en"
+msgid "session"
+msgstr "до конца сеанса"
+
+msgctxt "en"
+msgid "Cookie Preferences"
+msgstr "Настройки cookies"
+
+msgctxt "en"
+msgid "This cookie is used to store the user's cookie consent preferences."
+msgstr "Этот файл cookie сохраняет ваши настройки согласия на использование cookies."
+
+msgctxt "en"
+msgid "Essential cookies enable basic functions and are necessary for the proper function of the website."
+msgstr "Необходимые файлы cookies обеспечивают основные функции и корректную работу сайта."
+
+msgctxt "en"
+msgid "Statistics cookies collect information anonymously. This information helps us understand how visitors use our website."
+msgstr "Статистические cookies собирают анонимную информацию и помогают понять, как посетители используют сайт."
+
+msgctxt "en"
+msgid "SourceBuster is used by WooCommerce for order attribution based on user source."
+msgstr "WooCommerce использует SourceBuster для определения источника перехода посетителя."
+
+msgctxt "en"
+msgid "The number of page views in this session and the current page path"
+msgstr "Количество просмотренных страниц в этом сеансе и адрес текущей страницы"
+
+msgctxt "en"
+msgid "Information about the visitor’s user agent, such as IP, the browser, and the device type"
+msgstr "Технические сведения о посетителе: IP-адрес, браузер и тип устройства"
+
+msgctxt "en"
+msgid "Traffic origin information for the visitor’s first visit to your store (only applicable if the visitor returns before the session expires)"
+msgstr "Источник перехода при первом посещении каталога; применяется при повторном посещении до завершения сеанса"
+
+msgctxt "en"
+msgid "Traffic origin information for the visitor’s current visit to your store"
+msgstr "Источник перехода при текущем посещении каталога"
+
+msgctxt "en"
+msgid "Timestamp, referring URL, and entry page for your visitor’s first visit to your store (only applicable if the visitor returns before the session expires)"
+msgstr "Время, адрес источника и первая страница при первом посещении; применяется при повторном посещении до завершения сеанса"
+
+msgctxt "en"
+msgid "Timestamp, referring URL, and entry page for your visitor’s current visit to your store"
+msgstr "Время, адрес источника и первая страница при текущем посещении каталога"
+
+msgctxt "en"
+msgid "Technical data to help with migrations between different versions of the tracking feature"
+msgstr "Технические данные для перехода между версиями функции отслеживания"
+
+msgctxt "en"
+msgid "remove this banner"
+msgstr "убрать это уведомление"
+
+msgctxt "lt"
+msgid "Užklausa Nr. "
+msgstr "Запрос № "
+
+msgctxt "lt"
+msgid "Modelio kodas"
+msgstr "Артикул модели"
+
+msgctxt "lt"
+msgid "Užklausos tipas"
+msgstr "Тип запроса"
+
+msgctxt "lt"
+msgid "Gaminys"
+msgstr "Изделие"
+
+msgctxt "lt"
+msgid "“."
+msgstr "»."
+
+msgctxt "lt"
+msgid "Atsiliepimas "
+msgstr "Отзыв "
+
+msgctxt "lt"
+msgid " iš "
+msgstr " из "
+
+msgctxt "lt"
+msgid "Žiedo skersmuo"
+msgstr "Диаметр кольца"
+
+msgctxt "lt"
+msgid "Antro žiedo skersmuo"
+msgstr "Диаметр второго кольца"
+
+msgctxt "en"
+msgid "Add to Wishlist"
+msgstr "Добавить в избранное"
+
+msgctxt "en"
+msgid "Add to Избранное"
+msgstr "Добавить в избранное"
+
+msgctxt "en"
+msgid "Remove from Wishlist"
+msgstr "Удалить из избранного"
+
+msgctxt "en"
+msgid "Share on Facebook"
+msgstr "Поделиться в Facebook"
+
+msgctxt "en"
+msgid "Share on Twitter"
+msgstr "Поделиться в Twitter"
+
+msgctxt "en"
+msgid "Pin on Pinterest"
+msgstr "Сохранить в Pinterest"
+
+msgctxt "lt"
+msgid "Kitoks variantas"
+msgstr "Другой вариант"
+
+msgctxt "lt"
+msgid "Apie šį modelį"
+msgstr "Об этой модели"
+
+msgctxt "en"
+msgid "By"
+msgstr "Автор:"
+
+msgctxt "en"
+msgid "on"
+msgstr "·"
+
+msgctxt "en"
+msgid "Related Posts"
+msgstr "Похожие статьи"
+
+msgctxt "en"
+msgid "Continue reading"
+msgstr "Читать далее"
+
+msgctxt "en"
+msgid "Older Posts"
+msgstr "Предыдущие статьи"
+
+msgctxt "en"
+msgid "Newer Posts"
+msgstr "Новые статьи"
+
+msgctxt "en"
+msgid "The wishlist is currently empty."
+msgstr "В избранном пока нет изделий."
+
+msgctxt "en"
+msgid "Click the %s icons to add products"
+msgstr "Нажмите на значок %s, чтобы добавить изделие в избранное"
+
+msgctxt "en"
+msgid "Return to Shop"
+msgstr "Вернуться в каталог"
+
+msgctxt "en"
+msgid "Share via Email"
+msgstr "Отправить по электронной почте"
+
+msgctxt "en"
+msgid "Posted in "
+msgstr "Рубрика: "
+
+msgctxt "en"
+msgid "&larr;&nbsp; Newer"
+msgstr "&larr;&nbsp; Новые"
+
+msgctxt "en"
+msgid "Older &nbsp;&rarr;"
+msgstr "Предыдущие &nbsp;&rarr;"
